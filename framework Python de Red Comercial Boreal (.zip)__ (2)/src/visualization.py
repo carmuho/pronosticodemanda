@@ -2,7 +2,7 @@ import logging
 from collections.abc import Callable
 from pathlib import Path
 from typing import Any
-
+        
 import matplotlib
 
 # Selecciona un backend sin interfaz grafica antes de importar pyplot.
@@ -76,3 +76,68 @@ class Visualization:
         finally:
             # Cerrar también ante fallos evita acumular figuras en memoria.
             plt.close(figure)
+
+    def plot_predictions(self, predictions, folder):
+
+
+
+        folder = Path(folder)
+        folder.mkdir(parents=True, exist_ok=True)
+
+        categories = sorted(predictions["categoria"].unique())
+
+        fig, axes = plt.subplots(
+            2, 2,
+            figsize=(14, 9)
+        )
+
+        for ax, category in zip(axes.flatten(), categories):
+
+            data = predictions[
+                predictions["categoria"] == category
+            ].copy()
+
+            data["mes"] = pd.to_datetime(data["mes"])
+
+            actual = data.drop_duplicates("mes")
+
+            sns.lineplot(
+                data=actual,
+                x="mes",
+                y="real",
+                ax=ax,
+                label="Ventas reales",
+                color="black",
+                marker="o"
+            )
+
+            sns.lineplot(
+                data=data,
+                x="mes",
+                y="estimado",
+                hue="modelo",
+                style="modelo",
+                markers=True,
+                dashes=True,
+                ax=ax
+            )
+
+            ax.set_title(category)
+            ax.set_xlabel("Mes")
+            ax.set_ylabel("Unidades vendidas")
+            ax.tick_params(axis="x", rotation=30)
+
+        fig.suptitle(
+            "Comparación de ventas reales y pronosticadas",
+            fontsize=16
+        )
+
+        fig.tight_layout()
+
+        fig.savefig(
+            folder / "real_vs_predicho.png",
+            dpi=300,
+            bbox_inches="tight"
+        )
+
+        plt.close(fig)

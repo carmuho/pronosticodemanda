@@ -12,7 +12,7 @@ class Reporting:
     """Guarda tablas, visualizaciones y el reporte final del pronóstico."""
 
     @ErrorLogging.log_errors("Saving forecast reports")
-    def save(self, history, metrics, forecast, actuals, quality, output):
+    def save(self, history, metrics, forecast, actuals, quality, output, recursive_metrics=None, recursive_predictions=None, recursive_by_step=None):
         """Exporta los resultados del modelo en el directorio indicado."""
         logger.info("Saving forecast reports to %s", output)
         output_dir = Path(output)
@@ -29,7 +29,12 @@ class Reporting:
             table.to_csv(output_dir / f"{file_name}.csv", index=False)
 
         # Acompañar las tablas con gráficos y una interpretación en Markdown.
-        Visualization().plot(history, metrics, output_dir)
+        self.visualizer.plot(history, metrics, output_dir)
+        if actuals is not None and not actuals.empty:
+            self.visualizer.plot_predictions(actuals, output_dir)
+        if recursive_metrics is not None and not recursive_metrics.empty:
+            self.visualizer.plot_recursive_horizons(recursive_metrics, output_dir)
+        best = metrics.sort_values('MAE').drop_duplicates('categoria')
         report_lines = [
             "# Reporte final de pronostico por categoria",
             "",
