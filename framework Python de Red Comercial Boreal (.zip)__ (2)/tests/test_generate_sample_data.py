@@ -2,25 +2,92 @@ import pandas as pd
 import pytest
 from sklearn.dummy import DummyRegressor
 
-from boreal.Featurebuilder import FeatureBuilder
-from boreal.cleaning import Cleaning
-from boreal.quality import Quality
-from boreal.recursive_backtesting import RecursiveBacktester
+from src.Featurebuilder import FeatureBuilder
+from src.cleaning import Cleaning
+from src.quality import Quality
+from src.recursive_backtesting import RecursiveBacktester
 from generate_sample_data import (
     SampleDataConfig,
     generate_sample_data,
+    main,
     save_sample_data,
 )
 
 
 def test_shape_schema_and_months():
-    data = generate_sample_data(SampleDataConfig(months=36))
+    config = SampleDataConfig(
+        months=36,
+        missing_rate=0,
+        duplicate_rate=0,
+        outlier_rate=0,
+        invalid_category_rate=0,
+        invalid_date_rate=0,
+    )
+    data = generate_sample_data(config)
+    expected_dates = pd.date_range(
+        config.start,
+        periods=config.months,
+        freq="MS",
+    )
+    last_day = expected_dates[-1] + pd.offsets.MonthEnd(0)
+    expected_day_count = (last_day - expected_dates[0]).days + 1
 
-    assert data.shape == (144, 3)
+    assert data.shape == (expected_day_count * 4, 3)
     assert set(data.columns) == {"fecha", "categoria", "unidades"}
-    assert data.groupby("categoria").size().eq(36).all()
+    assert data.groupby("categoria").size().eq(expected_day_count).all()
+    for _, category_data in data.groupby("categoria"):
+        dates = pd.to_datetime(category_data["fecha"])
+        assert dates.diff().dropna().eq(pd.Timedelta(days=1)).all()
     assert (data.unidades >= 0).all()
     assert Quality().check(data)["duplicados"] == 0
+
+
+def test_daily_units_keep_monthly_volume_scale():
+    config = SampleDataConfig(
+        months=27,
+        noise=0,
+        trend=0,
+        seasonal_amplitude=0,
+        missing_rate=0,
+        duplicate_rate=0,
+        outlier_rate=0,
+        invalid_category_rate=0,
+        invalid_date_rate=0,
+    )
+    data = generate_sample_data(config)
+    first_month = data[
+        (data["categoria"] == "Abarrotes")
+        & (data["fecha"].str.startswith("2022-01"))
+    ]
+
+    # El redondeo diario permite una diferencia menor a medio día de volumen.
+    assert abs(first_month["unidades"].sum() - 500) <= 16
+
+
+def test_cli_can_generate_invalid_categories(tmp_path):
+    output_path = tmp_path / "daily_sales.csv"
+    main(
+        [
+            "--output",
+            str(output_path),
+            "--months",
+            "27",
+            "--missing-rate",
+            "0",
+            "--duplicate-rate",
+            "0",
+            "--outlier-rate",
+            "0",
+            "--invalid-category-rate",
+            "0.05",
+            "--invalid-date-rate",
+            "0.05",
+        ]
+    )
+
+    data = pd.read_csv(output_path)
+    assert Quality().check(data)["categorias_invalidas"] > 0
+    assert Quality().check(data)["fechas_invalidas"] > 0
 
 
 def test_seed_reproducibility_and_variation():
@@ -39,15 +106,26 @@ def test_injected_quality_problems():
             missing_rate=0.05,
             duplicate_rate=0.05,
             outlier_rate=0.05,
+            invalid_category_rate=0.05,
+            invalid_date_rate=0.05,
         )
     )
     report = Quality().check(data)
 
     assert report["duplicados"] > 0
     assert report["unidades_no_numericas_o_faltantes"] > 0
+    assert report["categorias_invalidas"] > 0
+    assert report["fechas_invalidas"] > 0
+    assert data["categoria"].isna().any()
+    assert data["categoria"].eq("").any()
+    assert data["fecha"].isna().any()
+    assert data["fecha"].eq("fecha-invalida").any()
 
     cleaned = Cleaning().run(data)
+    assert cleaned.fecha.notna().all()
     assert cleaned.unidades.notna().all()
+    assert cleaned.categoria.notna().all()
+    assert cleaned.categoria.str.strip().ne("").all()
     assert cleaned.atipico.any()
 
 
@@ -87,6 +165,8 @@ def test_parquet_output_when_dependency_available(tmp_path):
         {"duplicate_rate": -0.1},
         {"outlier_rate": 1.5},
         {"noise": -1},
+        {"invalid_category_rate": 1},
+        {"invalid_date_rate": 1},
     ],
 )
 def test_invalid_configuration(kwargs):

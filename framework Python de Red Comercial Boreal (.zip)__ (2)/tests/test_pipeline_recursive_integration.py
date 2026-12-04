@@ -1,6 +1,6 @@
 import pandas as pd
-from boreal.config import Config
-from boreal.pipeline import Pipeline
+from src.config import Config
+from src.pipeline import Pipeline
 
 def fixture(tmp_path,months=36):
     path=tmp_path/'historico.csv'

@@ -3,8 +3,8 @@
 import argparse
 import logging
 
-from boreal import Pipeline
-from boreal.config import Config
+from src import Pipeline
+from src.config import Config
 from generate_sample_data import save_sample_data
 
 logger = logging.getLogger(__name__)

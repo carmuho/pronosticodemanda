@@ -3,8 +3,8 @@ import pandas as pd
 import pytest
 from sklearn.dummy import DummyRegressor
 from sklearn.base import BaseEstimator,RegressorMixin
-from boreal.Featurebuilder import FeatureBuilder
-from boreal.recursive_backtesting import RecursiveBacktester
+from src.Featurebuilder import FeatureBuilder
+from src.recursive_backtesting import RecursiveBacktester
 
 def historical(n=42):
     months=pd.date_range('2022-01-01',periods=n,freq='MS')

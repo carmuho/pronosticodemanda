@@ -4,7 +4,7 @@ import sqlite3
 import pandas as pd
 import pytest
 
-from boreal.data_loader import (
+from src.data_loader import (
     CsvReader,
     DataLoader,
     DataReaderFactory,

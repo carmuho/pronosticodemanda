@@ -3,9 +3,9 @@ import numpy as np
 import pandas as pd
 import pytest
 from sklearn.dummy import DummyRegressor
-from boreal.Featurebuilder import FeatureBuilder
-from boreal.backtesting import HistoricalBacktester
-from boreal.evaluation import Evaluation
+from src.Featurebuilder import FeatureBuilder
+from src.backtesting import HistoricalBacktester
+from src.evaluation import Evaluation
 
 def historical_series():
     dates=pd.date_range('2021-01-01',periods=40,freq='MS')

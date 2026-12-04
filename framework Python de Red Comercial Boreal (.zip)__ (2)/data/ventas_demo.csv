@@ -1,212 +1,6137 @@
 fecha,categoria,unidades
-2022-01-01,Abarrotes,512.0
-2022-02-01,Abarrotes,
-2022-03-01,Abarrotes,3025.0
-2022-04-01,Abarrotes,
-2022-05-01,Abarrotes,491.0
-2022-06-01,Abarrotes,494.0
-2022-07-01,Abarrotes,517.0
-2022-08-01,Abarrotes,2320.0
-2022-09-01,Abarrotes,448.0
-2022-10-01,Abarrotes,
-2022-11-01,Abarrotes,485.0
-2022-12-01,Abarrotes,642.0
-2023-01-01,Abarrotes,
-2023-02-01,Abarrotes,619.0
-2023-03-01,Abarrotes,619.0
+2022-01-01,Abarrotes,17.0
+2022-01-02,Abarrotes,15.0
+2022-01-03,Abarrotes,85.0
+2022-01-04,Abarrotes,17.0
+2022-01-05,Abarrotes,14.0
+2022-01-06,Abarrotes,15.0
+2022-01-07,Abarrotes,16.0
+2022-01-08,Abarrotes,16.0
+2022-01-09,Abarrotes,16.0
+2022-01-10,Abarrotes,15.0
+2022-01-11,Abarrotes,17.0
+2022-01-12,Abarrotes,17.0
+2022-01-13,Abarrotes,16.0
+2022-01-14,Abarrotes,18.0
+2022-01-15,Abarrotes,
+2022-01-16,Abarrotes,15.0
+2022-01-17,,17.0
+2022-01-18,Abarrotes,15.0
+2022-01-19,Abarrotes,17.0
+2022-01-20,,16.0
+2022-01-21,Abarrotes,16.0
+2022-01-22,Abarrotes,15.0
+2022-01-23,Abarrotes,18.0
+2022-01-24,Abarrotes,16.0
+2022-01-25,Abarrotes,16.0
+2022-01-26,Abarrotes,16.0
+2022-01-27,Abarrotes,17.0
+2022-01-28,Abarrotes,17.0
+2022-01-29,Abarrotes,17.0
+2022-01-30,Abarrotes,17.0
+2022-01-31,Abarrotes,19.0
+2022-02-01,Abarrotes,95.0
+2022-02-02,Abarrotes,18.0
+2022-02-03,Abarrotes,18.0
+2022-02-04,Abarrotes,20.0
+2022-02-05,Abarrotes,21.0
+2022-02-06,Abarrotes,19.0
+2022-02-07,Abarrotes,18.0
+2022-02-08,Abarrotes,18.0
+2022-02-09,Abarrotes,20.0
+2022-02-10,Abarrotes,20.0
+2022-02-11,Abarrotes,20.0
+2022-02-12,Abarrotes,18.0
+2022-02-13,Abarrotes,20.0
+2022-02-14,Abarrotes,19.0
+2022-02-15,Abarrotes,20.0
+2022-02-16,Abarrotes,21.0
+2022-02-17,Abarrotes,20.0
+2022-02-18,Abarrotes,20.0
+2022-02-19,Abarrotes,19.0
+2022-02-20,Abarrotes,20.0
+2022-02-21,Abarrotes,20.0
+2022-02-22,Abarrotes,17.0
+2022-02-23,Abarrotes,19.0
+2022-02-24,Abarrotes,19.0
+2022-02-25,Abarrotes,18.0
+2022-02-26,Abarrotes,
+2022-02-27,,22.0
+2022-02-28,Abarrotes,18.0
+2022-03-01,Abarrotes,20.0
+2022-03-02,Abarrotes,16.0
+2022-03-03,Abarrotes,18.0
+2022-03-04,Abarrotes,19.0
+2022-03-05,,19.0
+2022-03-06,Abarrotes,19.0
+2022-03-07,Abarrotes,20.0
+2022-03-08,Abarrotes,18.0
+2022-03-09,Abarrotes,18.0
+2022-03-10,Abarrotes,20.0
+2022-03-11,Abarrotes,18.0
+2022-03-12,Abarrotes,17.0
+2022-03-13,,17.0
+2022-03-14,Abarrotes,17.0
+2022-03-15,Abarrotes,95.0
+2022-03-16,Abarrotes,19.0
+2022-03-17,Abarrotes,19.0
+2022-03-18,Abarrotes,18.0
+2022-03-19,,19.0
+2022-03-20,Abarrotes,19.0
+2022-03-21,,18.0
+2022-03-22,Abarrotes,19.0
+2022-03-23,Abarrotes,17.0
+2022-03-24,Abarrotes,18.0
+2022-03-25,Abarrotes,18.0
+2022-03-26,Abarrotes,17.0
+2022-03-27,Abarrotes,19.0
+2022-03-28,,18.0
+2022-03-29,Abarrotes,18.0
+2022-03-30,Abarrotes,19.0
+2022-03-31,Abarrotes,19.0
+2022-04-01,Abarrotes,20.0
+2022-04-02,Abarrotes,19.0
+2022-04-03,Abarrotes,19.0
+2022-04-04,,19.0
+2022-04-05,Abarrotes,17.0
+2022-04-06,Abarrotes,17.0
+2022-04-07,Abarrotes,17.0
+2022-04-08,,18.0
+2022-04-09,Abarrotes,20.0
+2022-04-10,Abarrotes,18.0
+2022-04-11,Abarrotes,19.0
+2022-04-12,Abarrotes,22.0
+2022-04-13,Abarrotes,19.0
+2022-04-14,Abarrotes,21.0
+2022-04-15,Abarrotes,
+2022-04-16,Abarrotes,19.0
+2022-04-17,Abarrotes,18.0
+2022-04-18,Abarrotes,19.0
+2022-04-19,Abarrotes,21.0
+2022-04-20,Abarrotes,17.0
+2022-04-21,Abarrotes,20.0
+2022-04-22,Abarrotes,20.0
+2022-04-23,Abarrotes,18.0
+2022-04-24,Abarrotes,17.0
+2022-04-25,Abarrotes,20.0
+2022-04-26,Abarrotes,19.0
+2022-04-27,Abarrotes,100.0
+2022-04-28,Abarrotes,19.0
+2022-04-29,Abarrotes,22.0
+2022-04-30,Abarrotes,19.0
+2022-05-01,Abarrotes,17.0
+2022-05-02,Abarrotes,19.0
+2022-05-03,Abarrotes,19.0
+2022-05-04,Abarrotes,21.0
+2022-05-05,Abarrotes,
+2022-05-06,Abarrotes,19.0
+2022-05-07,Abarrotes,21.0
+2022-05-08,Abarrotes,17.0
+2022-05-09,Abarrotes,18.0
+2022-05-10,Abarrotes,17.0
+2022-05-11,Abarrotes,18.0
+2022-05-12,Abarrotes,85.0
+2022-05-13,Abarrotes,19.0
+2022-05-14,Abarrotes,18.0
+2022-05-15,Abarrotes,16.0
+2022-05-16,,85.0
+2022-05-17,Abarrotes,19.0
+2022-05-18,Abarrotes,20.0
+2022-05-19,Abarrotes,22.0
+2022-05-20,Abarrotes,23.0
+2022-05-21,Abarrotes,19.0
+2022-05-22,Abarrotes,17.0
+2022-05-23,Abarrotes,16.0
+2022-05-24,Abarrotes,
+2022-05-25,Abarrotes,17.0
+2022-05-26,Abarrotes,18.0
+2022-05-27,,18.0
+2022-05-28,Abarrotes,18.0
+2022-05-29,Abarrotes,20.0
+2022-05-30,Abarrotes,19.0
+2022-05-31,Abarrotes,18.0
+2022-06-01,Abarrotes,17.0
+2022-06-02,Abarrotes,16.0
+2022-06-03,Abarrotes,18.0
+2022-06-04,Abarrotes,18.0
+2022-06-05,Abarrotes,21.0
+2022-06-06,,18.0
+2022-06-07,Abarrotes,100.0
+2022-06-08,Abarrotes,18.0
+2022-06-09,Abarrotes,85.0
+2022-06-10,Abarrotes,17.0
+2022-06-11,Abarrotes,17.0
+2022-06-12,Abarrotes,22.0
+2022-06-13,Abarrotes,17.0
+2022-06-14,Abarrotes,20.0
+2022-06-15,Abarrotes,17.0
+2022-06-16,Abarrotes,20.0
+2022-06-17,Abarrotes,19.0
+2022-06-18,Abarrotes,18.0
+2022-06-19,Abarrotes,18.0
+2022-06-20,Abarrotes,17.0
+2022-06-21,Abarrotes,19.0
+2022-06-22,Abarrotes,18.0
+2022-06-23,,17.0
+2022-06-24,Abarrotes,16.0
+2022-06-25,Abarrotes,19.0
+2022-06-26,,21.0
+2022-06-27,Abarrotes,19.0
+2022-06-28,Abarrotes,18.0
+2022-06-29,Abarrotes,19.0
+2022-06-30,Abarrotes,20.0
+2022-07-01,Abarrotes,17.0
+2022-07-02,Abarrotes,16.0
+2022-07-03,Abarrotes,18.0
+2022-07-04,Abarrotes,17.0
+2022-07-05,Abarrotes,19.0
+2022-07-06,Abarrotes,17.0
+2022-07-07,Abarrotes,15.0
+2022-07-08,Abarrotes,15.0
+2022-07-09,Abarrotes,19.0
+2022-07-10,Abarrotes,95.0
+2022-07-11,Abarrotes,16.0
+2022-07-12,Abarrotes,16.0
+2022-07-13,Abarrotes,19.0
+2022-07-14,Abarrotes,15.0
+2022-07-15,Abarrotes,15.0
+2022-07-16,Abarrotes,
+2022-07-17,Abarrotes,16.0
+2022-07-18,Abarrotes,85.0
+2022-07-19,Abarrotes,
+2022-07-20,Abarrotes,17.0
+2022-07-21,Abarrotes,18.0
+2022-07-22,Abarrotes,17.0
+2022-07-23,Abarrotes,17.0
+2022-07-24,Abarrotes,14.0
+2022-07-25,Abarrotes,16.0
+2022-07-26,Abarrotes,15.0
+2022-07-27,Abarrotes,15.0
+2022-07-28,,15.0
+2022-07-29,Abarrotes,16.0
+2022-07-30,Abarrotes,18.0
+2022-07-31,Abarrotes,15.0
+2022-08-01,Abarrotes,15.0
+2022-08-02,Abarrotes,15.0
+2022-08-03,Abarrotes,15.0
+2022-08-04,Abarrotes,17.0
+2022-08-05,Abarrotes,16.0
+2022-08-06,Abarrotes,85.0
+2022-08-07,Abarrotes,15.0
+2022-08-08,Abarrotes,15.0
+2022-08-09,Abarrotes,15.0
+2022-08-10,Abarrotes,16.0
+2022-08-11,Abarrotes,16.0
+2022-08-12,Abarrotes,14.0
+2022-08-13,Abarrotes,15.0
+2022-08-14,Abarrotes,16.0
+2022-08-15,Abarrotes,19.0
+2022-08-16,,18.0
+2022-08-17,Abarrotes,14.0
+2022-08-18,Abarrotes,15.0
+2022-08-19,Abarrotes,14.0
+2022-08-20,Abarrotes,15.0
+2022-08-21,Abarrotes,16.0
+2022-08-22,Abarrotes,
+2022-08-23,Abarrotes,14.0
+2022-08-24,Abarrotes,15.0
+2022-08-25,Abarrotes,13.0
+2022-08-26,Abarrotes,75.0
+2022-08-27,Abarrotes,14.0
+2022-08-28,Abarrotes,15.0
+2022-08-29,Abarrotes,14.0
+2022-08-30,Abarrotes,15.0
+2022-08-31,Abarrotes,13.0
+2022-09-01,Abarrotes,13.0
+2022-09-02,Abarrotes,18.0
+2022-09-03,Abarrotes,14.0
+2022-09-04,Abarrotes,14.0
+2022-09-05,Abarrotes,17.0
+2022-09-06,Abarrotes,19.0
+2022-09-07,Abarrotes,14.0
+2022-09-08,,75.0
+2022-09-09,Abarrotes,15.0
+2022-09-10,Abarrotes,17.0
+2022-09-11,Abarrotes,14.0
+2022-09-12,Abarrotes,15.0
+2022-09-13,Abarrotes,16.0
+2022-09-14,Abarrotes,15.0
+2022-09-15,Abarrotes,15.0
+2022-09-16,Abarrotes,15.0
+2022-09-17,Abarrotes,13.0
+2022-09-18,Abarrotes,15.0
+2022-09-19,Abarrotes,15.0
+2022-09-20,Abarrotes,15.0
+2022-09-21,Abarrotes,14.0
+2022-09-22,Abarrotes,16.0
+2022-09-23,Abarrotes,16.0
+2022-09-24,Abarrotes,15.0
+2022-09-25,Abarrotes,15.0
+2022-09-26,Abarrotes,15.0
+2022-09-27,Abarrotes,15.0
+2022-09-28,Abarrotes,14.0
+2022-09-29,Abarrotes,15.0
+2022-09-30,Abarrotes,15.0
+2022-10-01,Abarrotes,85.0
+2022-10-02,Abarrotes,16.0
+2022-10-03,Abarrotes,15.0
+2022-10-04,Abarrotes,13.0
+2022-10-05,Abarrotes,13.0
+2022-10-06,Abarrotes,16.0
+2022-10-07,Abarrotes,15.0
+2022-10-08,Abarrotes,15.0
+2022-10-09,Abarrotes,12.0
+2022-10-10,Abarrotes,15.0
+2022-10-11,Abarrotes,15.0
+2022-10-12,Abarrotes,13.0
+2022-10-13,Abarrotes,14.0
+2022-10-14,Abarrotes,15.0
+2022-10-15,Abarrotes,14.0
+2022-10-16,Abarrotes,70.0
+2022-10-17,Abarrotes,14.0
+2022-10-18,Abarrotes,14.0
+2022-10-19,Abarrotes,14.0
+2022-10-20,Abarrotes,16.0
+2022-10-21,Abarrotes,60.0
+2022-10-22,Abarrotes,70.0
+2022-10-23,Abarrotes,14.0
+2022-10-24,Abarrotes,
+2022-10-25,Abarrotes,14.0
+2022-10-26,Abarrotes,12.0
+2022-10-27,Abarrotes,15.0
+2022-10-28,Abarrotes,16.0
+2022-10-29,Abarrotes,13.0
+2022-10-30,Abarrotes,15.0
+2022-10-31,Abarrotes,14.0
+2022-11-01,Abarrotes,15.0
+2022-11-02,Abarrotes,14.0
+2022-11-03,Abarrotes,15.0
+2022-11-04,Abarrotes,17.0
+2022-11-05,,16.0
+2022-11-06,Abarrotes,17.0
+2022-11-07,Abarrotes,17.0
+2022-11-08,Abarrotes,80.0
+2022-11-09,Abarrotes,17.0
+2022-11-10,Abarrotes,16.0
+2022-11-11,Abarrotes,16.0
+2022-11-12,Abarrotes,15.0
+2022-11-13,Abarrotes,15.0
+2022-11-14,Abarrotes,70.0
+2022-11-15,Abarrotes,16.0
+2022-11-16,Abarrotes,14.0
+2022-11-17,Abarrotes,16.0
+2022-11-18,Abarrotes,15.0
+2022-11-19,Abarrotes,17.0
+2022-11-20,Abarrotes,16.0
+2022-11-21,Abarrotes,17.0
+2022-11-22,Abarrotes,16.0
+2022-11-23,Abarrotes,65.0
+2022-11-24,Abarrotes,15.0
+2022-11-25,Abarrotes,14.0
+2022-11-26,Abarrotes,70.0
+2022-11-27,Abarrotes,
+2022-11-28,Abarrotes,16.0
+2022-11-29,Abarrotes,14.0
+2022-11-30,Abarrotes,14.0
+2022-12-01,Abarrotes,20.0
+2022-12-02,Abarrotes,18.0
+2022-12-03,Abarrotes,18.0
+2022-12-04,Abarrotes,20.0
+2022-12-05,Abarrotes,21.0
+2022-12-06,Abarrotes,20.0
+2022-12-07,Abarrotes,16.0
+2022-12-08,,100.0
+2022-12-09,Abarrotes,20.0
+2022-12-10,,20.0
+2022-12-11,Abarrotes,22.0
+2022-12-12,Abarrotes,17.0
+2022-12-13,Abarrotes,19.0
+2022-12-14,,20.0
+2022-12-15,Abarrotes,17.0
+2022-12-16,Abarrotes,22.0
+2022-12-17,Abarrotes,20.0
+2022-12-18,Abarrotes,21.0
+2022-12-19,Abarrotes,19.0
+2022-12-20,Abarrotes,105.0
+2022-12-21,Abarrotes,21.0
+2022-12-22,Abarrotes,20.0
+2022-12-23,Abarrotes,20.0
+2022-12-24,Abarrotes,20.0
+2022-12-25,Abarrotes,18.0
+2022-12-26,Abarrotes,19.0
+2022-12-27,Abarrotes,19.0
+2022-12-28,Abarrotes,20.0
+2022-12-29,Abarrotes,21.0
+2022-12-30,Abarrotes,18.0
+2022-12-31,Abarrotes,19.0
+2023-01-01,Abarrotes,19.0
+2023-01-02,Abarrotes,16.0
+2023-01-03,Abarrotes,16.0
+2023-01-04,Abarrotes,17.0
+2023-01-05,Abarrotes,18.0
+2023-01-06,Abarrotes,17.0
+2023-01-07,Abarrotes,
+2023-01-08,Abarrotes,18.0
+2023-01-09,Abarrotes,18.0
+2023-01-10,Abarrotes,18.0
+2023-01-11,Abarrotes,20.0
+2023-01-12,Abarrotes,85.0
+2023-01-13,Abarrotes,14.0
+2023-01-14,Abarrotes,19.0
+2023-01-15,Abarrotes,16.0
+2023-01-16,Abarrotes,17.0
+2023-01-17,Abarrotes,19.0
+2023-01-18,Abarrotes,75.0
+2023-01-19,Abarrotes,
+2023-01-20,Abarrotes,15.0
+2023-01-21,Abarrotes,
+2023-01-22,Abarrotes,
+2023-01-23,Abarrotes,
+2023-01-24,Abarrotes,17.0
+2023-01-25,Abarrotes,15.0
+2023-01-26,Abarrotes,14.0
+2023-01-27,Abarrotes,17.0
+2023-01-28,Abarrotes,80.0
+2023-01-29,Abarrotes,18.0
+2023-01-30,Abarrotes,90.0
+2023-01-31,Abarrotes,17.0
+2023-02-01,Abarrotes,21.0
+2023-02-02,Abarrotes,21.0
+2023-02-03,Abarrotes,21.0
+2023-02-04,Abarrotes,19.0
+2023-02-05,Abarrotes,20.0
+2023-02-06,Abarrotes,21.0
+2023-02-07,Abarrotes,22.0
+2023-02-08,Abarrotes,20.0
+2023-02-09,Abarrotes,21.0
+2023-02-10,Abarrotes,100.0
+2023-02-11,Abarrotes,20.0
+2023-02-12,Abarrotes,22.0
+2023-02-13,Abarrotes,17.0
+2023-02-14,Abarrotes,18.0
+2023-02-15,Abarrotes,18.0
+2023-02-16,,17.0
+2023-02-17,Abarrotes,19.0
+2023-02-18,Abarrotes,21.0
+2023-02-19,Abarrotes,20.0
+2023-02-20,Abarrotes,21.0
+2023-02-21,Abarrotes,22.0
+2023-02-22,Abarrotes,22.0
+2023-02-23,Abarrotes,20.0
+2023-02-24,Abarrotes,23.0
+2023-02-25,Abarrotes,20.0
+2023-02-26,Abarrotes,19.0
+2023-02-27,Abarrotes,19.0
+2023-02-28,Abarrotes,18.0
+2023-03-01,Abarrotes,18.0
+2023-03-02,Abarrotes,19.0
+2023-03-03,Abarrotes,21.0
+2023-03-04,Abarrotes,22.0
+2023-03-05,Abarrotes,17.0
+2023-03-06,Abarrotes,100.0
+2023-03-07,Abarrotes,90.0
+2023-03-08,Abarrotes,
+2023-03-09,Abarrotes,19.0
+2023-03-10,Abarrotes,17.0
+2023-03-11,Abarrotes,21.0
+2023-03-12,Abarrotes,18.0
+2023-03-13,Abarrotes,18.0
+2023-03-14,,18.0
+2023-03-15,Abarrotes,18.0
+2023-03-16,Abarrotes,20.0
+2023-03-17,Abarrotes,19.0
+2023-03-18,Abarrotes,20.0
+2023-03-19,,20.0
+2023-03-20,Abarrotes,21.0
+2023-03-21,Abarrotes,19.0
+2023-03-22,Abarrotes,17.0
+2023-03-23,Abarrotes,21.0
+2023-03-24,Abarrotes,19.0
+2023-03-25,Abarrotes,21.0
+2023-03-26,Abarrotes,20.0
+2023-03-27,Abarrotes,19.0
+2023-03-28,Abarrotes,20.0
+2023-03-29,Abarrotes,22.0
+2023-03-30,Abarrotes,23.0
+2023-03-31,Abarrotes,19.0
 2023-04-01,Abarrotes,
-2023-05-01,Abarrotes,
-2023-06-01,Abarrotes,532.0
-2023-07-01,Abarrotes,
-2023-08-01,Abarrotes,
-2023-09-01,Abarrotes,463.0
-2023-10-01,Abarrotes,436.0
-2023-11-01,Abarrotes,
-2023-12-01,Abarrotes,3120.0
-2024-01-01,Abarrotes,2650.0
-2024-02-01,Abarrotes,
+2023-04-02,Abarrotes,22.0
+2023-04-03,,19.0
+2023-04-04,Abarrotes,21.0
+2023-04-05,Abarrotes,20.0
+2023-04-06,Abarrotes,21.0
+2023-04-07,Abarrotes,19.0
+2023-04-08,Abarrotes,18.0
+2023-04-09,Abarrotes,17.0
+2023-04-10,Abarrotes,19.0
+2023-04-11,Abarrotes,20.0
+2023-04-12,Abarrotes,20.0
+2023-04-13,Abarrotes,24.0
+2023-04-14,Abarrotes,22.0
+2023-04-15,Abarrotes,19.0
+2023-04-16,Abarrotes,21.0
+2023-04-17,Abarrotes,20.0
+2023-04-18,Abarrotes,20.0
+2023-04-19,Abarrotes,21.0
+2023-04-20,Abarrotes,21.0
+2023-04-21,Abarrotes,20.0
+2023-04-22,Abarrotes,22.0
+2023-04-23,Abarrotes,19.0
+2023-04-24,Abarrotes,
+2023-04-25,Abarrotes,125.0
+2023-04-26,Abarrotes,21.0
+2023-04-27,Abarrotes,23.0
+2023-04-28,Abarrotes,
+2023-04-29,Abarrotes,21.0
+2023-04-30,Abarrotes,20.0
+2023-05-01,Abarrotes,19.0
+2023-05-02,Abarrotes,18.0
+2023-05-03,Abarrotes,20.0
+2023-05-04,Abarrotes,18.0
+2023-05-05,Abarrotes,20.0
+2023-05-06,Abarrotes,21.0
+2023-05-07,Abarrotes,20.0
+2023-05-08,Abarrotes,95.0
+2023-05-09,Abarrotes,20.0
+2023-05-10,Abarrotes,19.0
+2023-05-11,Abarrotes,21.0
+2023-05-12,Abarrotes,17.0
+2023-05-13,Abarrotes,19.0
+2023-05-14,Abarrotes,17.0
+2023-05-15,Abarrotes,
+2023-05-16,Abarrotes,22.0
+2023-05-17,Abarrotes,21.0
+2023-05-18,Abarrotes,18.0
+2023-05-19,Abarrotes,17.0
+2023-05-20,Abarrotes,15.0
+2023-05-21,Abarrotes,19.0
+2023-05-22,Abarrotes,24.0
+2023-05-23,Abarrotes,20.0
+2023-05-24,Abarrotes,19.0
+2023-05-25,Abarrotes,20.0
+2023-05-26,Abarrotes,85.0
+2023-05-27,Abarrotes,19.0
+2023-05-28,Abarrotes,20.0
+2023-05-29,Abarrotes,19.0
+2023-05-30,Abarrotes,21.0
+2023-05-31,Abarrotes,20.0
+2023-06-01,Abarrotes,20.0
+2023-06-02,Abarrotes,18.0
+2023-06-03,Abarrotes,21.0
+2023-06-04,Abarrotes,22.0
+2023-06-05,Abarrotes,18.0
+2023-06-06,Abarrotes,18.0
+2023-06-07,Abarrotes,21.0
+2023-06-08,Abarrotes,19.0
+2023-06-09,,21.0
+2023-06-10,Abarrotes,18.0
+2023-06-11,Abarrotes,21.0
+2023-06-12,Abarrotes,19.0
+2023-06-13,Abarrotes,20.0
+2023-06-14,Abarrotes,
+2023-06-15,Abarrotes,19.0
+2023-06-16,Abarrotes,18.0
+2023-06-17,Abarrotes,18.0
+2023-06-18,,20.0
+2023-06-19,Abarrotes,17.0
+2023-06-20,Abarrotes,20.0
+2023-06-21,Abarrotes,90.0
+2023-06-22,Abarrotes,21.0
+2023-06-23,Abarrotes,16.0
+2023-06-24,Abarrotes,18.0
+2023-06-25,Abarrotes,17.0
+2023-06-26,Abarrotes,18.0
+2023-06-27,Abarrotes,20.0
+2023-06-28,Abarrotes,19.0
+2023-06-29,Abarrotes,19.0
+2023-06-30,Abarrotes,19.0
+2023-07-01,Abarrotes,90.0
+2023-07-02,Abarrotes,16.0
+2023-07-03,Abarrotes,18.0
+2023-07-04,Abarrotes,18.0
+2023-07-05,Abarrotes,18.0
+2023-07-06,Abarrotes,90.0
+2023-07-07,Abarrotes,18.0
+2023-07-08,Abarrotes,20.0
+2023-07-09,Abarrotes,17.0
+2023-07-10,Abarrotes,17.0
+2023-07-11,Abarrotes,16.0
+2023-07-12,Abarrotes,16.0
+2023-07-13,Abarrotes,16.0
+2023-07-14,Abarrotes,16.0
+2023-07-15,Abarrotes,
+2023-07-16,Abarrotes,18.0
+2023-07-17,Abarrotes,17.0
+2023-07-18,Abarrotes,16.0
+2023-07-19,Abarrotes,19.0
+2023-07-20,Abarrotes,18.0
+2023-07-21,Abarrotes,17.0
+2023-07-22,Abarrotes,16.0
+2023-07-23,Abarrotes,18.0
+2023-07-24,Abarrotes,18.0
+2023-07-25,Abarrotes,15.0
+2023-07-26,,17.0
+2023-07-27,Abarrotes,18.0
+2023-07-28,Abarrotes,16.0
+2023-07-29,Abarrotes,18.0
+2023-07-30,Abarrotes,15.0
+2023-07-31,Abarrotes,19.0
+2023-08-01,Abarrotes,18.0
+2023-08-02,Abarrotes,16.0
+2023-08-03,Abarrotes,17.0
+2023-08-04,Abarrotes,13.0
+2023-08-05,Abarrotes,15.0
+2023-08-06,,16.0
+2023-08-07,Abarrotes,15.0
+2023-08-08,Abarrotes,
+2023-08-09,Abarrotes,19.0
+2023-08-10,Abarrotes,75.0
+2023-08-11,Abarrotes,
+2023-08-12,Abarrotes,16.0
+2023-08-13,Abarrotes,18.0
+2023-08-14,Abarrotes,15.0
+2023-08-15,Abarrotes,16.0
+2023-08-16,Abarrotes,19.0
+2023-08-17,Abarrotes,14.0
+2023-08-18,,70.0
+2023-08-19,Abarrotes,16.0
+2023-08-20,Abarrotes,15.0
+2023-08-21,Abarrotes,17.0
+2023-08-22,Abarrotes,16.0
+2023-08-23,Abarrotes,14.0
+2023-08-24,Abarrotes,17.0
+2023-08-25,Abarrotes,15.0
+2023-08-26,Abarrotes,90.0
+2023-08-27,Abarrotes,15.0
+2023-08-28,Abarrotes,15.0
+2023-08-29,Abarrotes,17.0
+2023-08-30,Abarrotes,17.0
+2023-08-31,Abarrotes,17.0
+2023-09-01,Abarrotes,14.0
+2023-09-02,Abarrotes,16.0
+2023-09-03,Abarrotes,14.0
+2023-09-04,Abarrotes,16.0
+2023-09-05,,14.0
+2023-09-06,Abarrotes,16.0
+2023-09-07,Abarrotes,15.0
+2023-09-08,Abarrotes,14.0
+2023-09-09,Abarrotes,85.0
+2023-09-10,Abarrotes,16.0
+2023-09-11,Abarrotes,15.0
+2023-09-12,,18.0
+2023-09-13,Abarrotes,
+2023-09-14,Abarrotes,
+2023-09-15,Abarrotes,16.0
+2023-09-16,Abarrotes,15.0
+2023-09-17,Abarrotes,16.0
+2023-09-18,Abarrotes,15.0
+2023-09-19,Abarrotes,15.0
+2023-09-20,Abarrotes,17.0
+2023-09-21,Abarrotes,70.0
+2023-09-22,Abarrotes,13.0
+2023-09-23,,18.0
+2023-09-24,Abarrotes,19.0
+2023-09-25,Abarrotes,15.0
+2023-09-26,Abarrotes,13.0
+2023-09-27,Abarrotes,
+2023-09-28,Abarrotes,15.0
+2023-09-29,Abarrotes,15.0
+2023-09-30,Abarrotes,14.0
+2023-10-01,Abarrotes,16.0
+2023-10-02,Abarrotes,15.0
+2023-10-03,Abarrotes,13.0
+2023-10-04,Abarrotes,16.0
+2023-10-05,Abarrotes,18.0
+2023-10-06,,15.0
+2023-10-07,Abarrotes,14.0
+2023-10-08,Abarrotes,15.0
+2023-10-09,Abarrotes,16.0
+2023-10-10,Abarrotes,13.0
+2023-10-11,Abarrotes,
+2023-10-12,Abarrotes,14.0
+2023-10-13,Abarrotes,17.0
+2023-10-14,Abarrotes,15.0
+2023-10-15,Abarrotes,17.0
+2023-10-16,Abarrotes,14.0
+2023-10-17,Abarrotes,16.0
+2023-10-18,Abarrotes,15.0
+2023-10-19,Abarrotes,14.0
+2023-10-20,Abarrotes,15.0
+2023-10-21,Abarrotes,16.0
+2023-10-22,Abarrotes,70.0
+2023-10-23,Abarrotes,13.0
+2023-10-24,Abarrotes,15.0
+2023-10-25,Abarrotes,14.0
+2023-10-26,Abarrotes,14.0
+2023-10-27,Abarrotes,75.0
+2023-10-28,Abarrotes,13.0
+2023-10-29,Abarrotes,13.0
+2023-10-30,Abarrotes,15.0
+2023-10-31,Abarrotes,14.0
+2023-11-01,Abarrotes,13.0
+2023-11-02,Abarrotes,17.0
+2023-11-03,Abarrotes,16.0
+2023-11-04,Abarrotes,75.0
+2023-11-05,Abarrotes,70.0
+2023-11-06,Abarrotes,17.0
+2023-11-07,Abarrotes,16.0
+2023-11-08,Abarrotes,95.0
+2023-11-09,Abarrotes,16.0
+2023-11-10,Abarrotes,16.0
+2023-11-11,Abarrotes,16.0
+2023-11-12,Abarrotes,17.0
+2023-11-13,Abarrotes,17.0
+2023-11-14,Abarrotes,17.0
+2023-11-15,Abarrotes,15.0
+2023-11-16,Abarrotes,15.0
+2023-11-17,Abarrotes,
+2023-11-18,Abarrotes,17.0
+2023-11-19,Abarrotes,18.0
+2023-11-20,Abarrotes,15.0
+2023-11-21,Abarrotes,15.0
+2023-11-22,Abarrotes,16.0
+2023-11-23,Abarrotes,15.0
+2023-11-24,Abarrotes,17.0
+2023-11-25,Abarrotes,13.0
+2023-11-26,Abarrotes,15.0
+2023-11-27,,15.0
+2023-11-28,Abarrotes,13.0
+2023-11-29,Abarrotes,15.0
+2023-11-30,Abarrotes,
+2023-12-01,Abarrotes,20.0
+2023-12-02,Abarrotes,
+2023-12-03,Abarrotes,20.0
+2023-12-04,Abarrotes,19.0
+2023-12-05,Abarrotes,100.0
+2023-12-06,Abarrotes,110.0
+2023-12-07,Abarrotes,19.0
+2023-12-08,Abarrotes,19.0
+2023-12-09,Abarrotes,21.0
+2023-12-10,,20.0
+2023-12-11,Abarrotes,21.0
+2023-12-12,Abarrotes,20.0
+2023-12-13,Abarrotes,22.0
+2023-12-14,Abarrotes,19.0
+2023-12-15,,20.0
+2023-12-16,Abarrotes,20.0
+2023-12-17,Abarrotes,18.0
+2023-12-18,,18.0
+2023-12-19,Abarrotes,22.0
+2023-12-20,Abarrotes,20.0
+2023-12-21,Abarrotes,19.0
+2023-12-22,Abarrotes,20.0
+2023-12-23,Abarrotes,22.0
+2023-12-24,Abarrotes,17.0
+2023-12-25,Abarrotes,90.0
+2023-12-26,Abarrotes,19.0
+2023-12-27,Abarrotes,23.0
+2023-12-28,Abarrotes,21.0
+2023-12-29,Abarrotes,22.0
+2023-12-30,Abarrotes,19.0
+2023-12-31,Abarrotes,19.0
+2024-01-01,Abarrotes,18.0
+2024-01-02,Abarrotes,18.0
+2024-01-03,Abarrotes,18.0
+2024-01-04,Abarrotes,17.0
+2024-01-05,Abarrotes,18.0
+2024-01-06,Abarrotes,18.0
+2024-01-07,Abarrotes,
+2024-01-08,Abarrotes,19.0
+2024-01-09,Abarrotes,16.0
+2024-01-10,Abarrotes,
+2024-01-11,Abarrotes,19.0
+2024-01-12,Abarrotes,19.0
+2024-01-13,Abarrotes,
+2024-01-14,Abarrotes,15.0
+2024-01-15,Abarrotes,18.0
+2024-01-16,Abarrotes,19.0
+2024-01-17,Abarrotes,20.0
+2024-01-18,Abarrotes,18.0
+2024-01-19,Abarrotes,85.0
+2024-01-20,Abarrotes,16.0
+2024-01-21,Abarrotes,90.0
+2024-01-22,Abarrotes,17.0
+2024-01-23,Abarrotes,16.0
+2024-01-24,Abarrotes,21.0
+2024-01-25,Abarrotes,20.0
+2024-01-26,Abarrotes,19.0
+2024-01-27,Abarrotes,16.0
+2024-01-28,Abarrotes,
+2024-01-29,Abarrotes,19.0
+2024-01-30,Abarrotes,18.0
+2024-01-31,Abarrotes,20.0
+2024-02-01,Abarrotes,21.0
+2024-02-02,Abarrotes,22.0
+2024-02-03,Abarrotes,21.0
+2024-02-04,,21.0
+2024-02-05,Abarrotes,90.0
+2024-02-06,Abarrotes,21.0
+2024-02-07,Abarrotes,100.0
+2024-02-08,Abarrotes,18.0
+2024-02-09,Abarrotes,23.0
+2024-02-10,Abarrotes,23.0
+2024-02-11,Abarrotes,23.0
+2024-02-12,Abarrotes,
+2024-02-13,Abarrotes,23.0
+2024-02-14,Abarrotes,20.0
+2024-02-15,Abarrotes,21.0
+2024-02-16,Abarrotes,19.0
+2024-02-17,Abarrotes,21.0
+2024-02-18,Abarrotes,20.0
+2024-02-19,Abarrotes,18.0
+2024-02-20,,
+2024-02-21,Abarrotes,100.0
+2024-02-22,Abarrotes,
+2024-02-23,Abarrotes,22.0
+2024-02-24,Abarrotes,20.0
+2024-02-25,Abarrotes,21.0
+2024-02-26,Abarrotes,20.0
+2024-02-27,Abarrotes,20.0
+2024-02-28,Abarrotes,19.0
+2024-02-29,Abarrotes,20.0
 2024-03-01,Abarrotes,
-2024-04-01,Abarrotes,
-2024-05-01,Abarrotes,
+2024-03-02,Abarrotes,18.0
+2024-03-03,,21.0
+2024-03-04,Abarrotes,
+2024-03-05,Abarrotes,17.0
+2024-03-06,Abarrotes,20.0
+2024-03-07,Abarrotes,22.0
+2024-03-08,Abarrotes,22.0
+2024-03-09,Abarrotes,22.0
+2024-03-10,Abarrotes,20.0
+2024-03-11,Abarrotes,19.0
+2024-03-12,Abarrotes,18.0
+2024-03-13,Abarrotes,21.0
+2024-03-14,Abarrotes,21.0
+2024-03-15,Abarrotes,22.0
+2024-03-16,Abarrotes,22.0
+2024-03-17,Abarrotes,20.0
+2024-03-18,Abarrotes,90.0
+2024-03-19,Abarrotes,100.0
+2024-03-20,Abarrotes,20.0
+2024-03-21,Abarrotes,20.0
+2024-03-22,Abarrotes,19.0
+2024-03-23,Abarrotes,21.0
+2024-03-24,Abarrotes,19.0
+2024-03-25,Abarrotes,19.0
+2024-03-26,Abarrotes,21.0
+2024-03-27,Abarrotes,19.0
+2024-03-28,Abarrotes,21.0
+2024-03-29,Abarrotes,21.0
+2024-03-30,Abarrotes,18.0
+2024-03-31,Abarrotes,19.0
+2024-04-01,,24.0
+2024-04-02,Abarrotes,19.0
+2024-04-03,Abarrotes,18.0
+2024-04-04,Abarrotes,18.0
+2024-04-05,Abarrotes,21.0
+2024-04-06,Abarrotes,21.0
+2024-04-07,Abarrotes,21.0
+2024-04-08,Abarrotes,
+2024-04-09,Abarrotes,17.0
+2024-04-10,Abarrotes,22.0
+2024-04-11,Abarrotes,24.0
+2024-04-12,Abarrotes,19.0
+2024-04-13,Abarrotes,21.0
+2024-04-14,Abarrotes,20.0
+2024-04-15,Abarrotes,20.0
+2024-04-16,Abarrotes,21.0
+2024-04-17,Abarrotes,24.0
+2024-04-18,Abarrotes,25.0
+2024-04-19,Abarrotes,21.0
+2024-04-20,Abarrotes,25.0
+2024-04-21,Abarrotes,21.0
+2024-04-22,Abarrotes,24.0
+2024-04-23,Abarrotes,21.0
+2024-04-24,Abarrotes,21.0
+2024-04-25,Abarrotes,22.0
+2024-04-26,Abarrotes,27.0
+2024-04-27,Abarrotes,23.0
+2024-04-28,Abarrotes,20.0
+2024-04-29,Abarrotes,23.0
+2024-04-30,Abarrotes,21.0
+2024-05-01,Abarrotes,19.0
+2024-05-02,Abarrotes,22.0
+2024-05-03,Abarrotes,20.0
+2024-05-04,Abarrotes,21.0
+2024-05-05,Abarrotes,100.0
+2024-05-06,Abarrotes,21.0
+2024-05-07,Abarrotes,
+2024-05-08,Abarrotes,17.0
+2024-05-09,Abarrotes,21.0
+2024-05-10,Abarrotes,
+2024-05-11,Abarrotes,18.0
+2024-05-12,Abarrotes,20.0
+2024-05-13,Abarrotes,20.0
+2024-05-14,Abarrotes,19.0
+2024-05-15,Abarrotes,22.0
+2024-05-16,Abarrotes,18.0
+2024-05-17,Abarrotes,20.0
+2024-05-18,Abarrotes,19.0
+2024-05-19,Abarrotes,20.0
+2024-05-20,Abarrotes,21.0
+2024-05-21,Abarrotes,19.0
+2024-05-22,Abarrotes,21.0
+2024-05-23,Abarrotes,20.0
+2024-05-24,Abarrotes,17.0
+2024-05-25,Abarrotes,85.0
+2024-05-26,Abarrotes,20.0
+2024-05-27,Abarrotes,20.0
+2024-05-28,Abarrotes,20.0
+2024-05-29,Abarrotes,100.0
+2024-05-30,Abarrotes,21.0
+2024-05-31,Abarrotes,22.0
 2024-06-01,Abarrotes,
-2024-07-01,Abarrotes,
-2024-08-01,Abarrotes,2515.0
-2024-09-01,Abarrotes,
-2024-10-01,Abarrotes,
-2024-11-01,Abarrotes,
-2024-12-01,Abarrotes,721.0
-2025-01-01,Abarrotes,
-2025-02-01,Abarrotes,
-2025-03-01,Abarrotes,609.0
-2025-04-01,Abarrotes,
-2025-05-01,Abarrotes,3475.0
-2025-06-01,Abarrotes,653.0
-2025-07-01,Abarrotes,554.0
-2025-08-01,Abarrotes,552.0
-2025-09-01,Abarrotes,
-2025-10-01,Abarrotes,2550.0
-2025-11-01,Abarrotes,
-2025-12-01,Abarrotes,699.0
-2022-01-01,Bebidas,
-2022-02-01,Bebidas,
-2022-03-01,Bebidas,2040.0
-2022-04-01,Bebidas,428.0
-2022-05-01,Bebidas,
-2022-06-01,Bebidas,
-2022-07-01,Bebidas,
-2022-08-01,Bebidas,
-2022-09-01,Bebidas,307.0
-2022-10-01,Bebidas,1735.0
-2022-11-01,Bebidas,
-2022-12-01,Bebidas,
-2023-01-01,Bebidas,321.0
-2023-02-01,Bebidas,385.0
-2023-03-01,Bebidas,
-2023-04-01,Bebidas,
-2023-05-01,Bebidas,445.0
-2023-06-01,Bebidas,428.0
-2023-07-01,Bebidas,365.0
-2023-08-01,Bebidas,
-2023-09-01,Bebidas,352.0
-2023-10-01,Bebidas,318.0
-2023-11-01,Bebidas,299.0
-2023-12-01,Bebidas,
-2024-01-01,Bebidas,
-2024-02-01,Bebidas,
-2024-03-01,Bebidas,2210.0
+2024-06-02,Abarrotes,18.0
+2024-06-03,Abarrotes,18.0
+2024-06-04,Abarrotes,20.0
+2024-06-05,Abarrotes,22.0
+2024-06-06,Abarrotes,19.0
+2024-06-07,Abarrotes,16.0
+2024-06-08,Abarrotes,17.0
+2024-06-09,Abarrotes,19.0
+2024-06-10,Abarrotes,19.0
+2024-06-11,,19.0
+2024-06-12,Abarrotes,20.0
+2024-06-13,Abarrotes,20.0
+2024-06-14,Abarrotes,22.0
+2024-06-15,Abarrotes,19.0
+2024-06-16,Abarrotes,19.0
+2024-06-17,Abarrotes,21.0
+2024-06-18,Abarrotes,18.0
+2024-06-19,,21.0
+2024-06-20,Abarrotes,20.0
+2024-06-21,Abarrotes,
+2024-06-22,Abarrotes,23.0
+2024-06-23,,19.0
+2024-06-24,Abarrotes,24.0
+2024-06-25,Abarrotes,20.0
+2024-06-26,Abarrotes,18.0
+2024-06-27,Abarrotes,
+2024-06-28,Abarrotes,18.0
+2024-06-29,Abarrotes,19.0
+2024-06-30,Abarrotes,21.0
+2024-07-01,Abarrotes,19.0
+2024-07-02,Abarrotes,17.0
+2024-07-03,Abarrotes,20.0
+2024-07-04,Abarrotes,20.0
+2024-07-05,Abarrotes,20.0
+2024-07-06,Abarrotes,19.0
+2024-07-07,Abarrotes,20.0
+2024-07-08,,
+2024-07-09,Abarrotes,18.0
+2024-07-10,Abarrotes,17.0
+2024-07-11,Abarrotes,18.0
+2024-07-12,Abarrotes,17.0
+2024-07-13,Abarrotes,18.0
+2024-07-14,Abarrotes,21.0
+2024-07-15,Abarrotes,18.0
+2024-07-16,Abarrotes,19.0
+2024-07-17,Abarrotes,18.0
+2024-07-18,Abarrotes,18.0
+2024-07-19,Abarrotes,18.0
+2024-07-20,Abarrotes,19.0
+2024-07-21,Abarrotes,20.0
+2024-07-22,Abarrotes,21.0
+2024-07-23,Abarrotes,19.0
+2024-07-24,Abarrotes,
+2024-07-25,,16.0
+2024-07-26,Abarrotes,18.0
+2024-07-27,Abarrotes,19.0
+2024-07-28,Abarrotes,19.0
+2024-07-29,Abarrotes,18.0
+2024-07-30,Abarrotes,19.0
+2024-07-31,Abarrotes,19.0
+2024-08-01,Abarrotes,18.0
+2024-08-02,Abarrotes,17.0
+2024-08-03,Abarrotes,16.0
+2024-08-04,Abarrotes,17.0
+2024-08-05,Abarrotes,13.0
+2024-08-06,Abarrotes,17.0
+2024-08-07,Abarrotes,13.0
+2024-08-08,Abarrotes,15.0
+2024-08-09,Abarrotes,17.0
+2024-08-10,Abarrotes,17.0
+2024-08-11,Abarrotes,15.0
+2024-08-12,Abarrotes,16.0
+2024-08-13,Abarrotes,19.0
+2024-08-14,Abarrotes,16.0
+2024-08-15,Abarrotes,100.0
+2024-08-16,Abarrotes,17.0
+2024-08-17,Abarrotes,17.0
+2024-08-18,Abarrotes,19.0
+2024-08-19,Abarrotes,17.0
+2024-08-20,Abarrotes,15.0
+2024-08-21,Abarrotes,17.0
+2024-08-22,Abarrotes,17.0
+2024-08-23,Abarrotes,15.0
+2024-08-24,Abarrotes,16.0
+2024-08-25,Abarrotes,16.0
+2024-08-26,Abarrotes,18.0
+2024-08-27,Abarrotes,17.0
+2024-08-28,Abarrotes,16.0
+2024-08-29,Abarrotes,17.0
+2024-08-30,Abarrotes,17.0
+2024-08-31,,18.0
+2024-09-01,Abarrotes,15.0
+2024-09-02,Abarrotes,15.0
+2024-09-03,Abarrotes,18.0
+2024-09-04,Abarrotes,16.0
+2024-09-05,Abarrotes,15.0
+2024-09-06,Abarrotes,17.0
+2024-09-07,Abarrotes,85.0
+2024-09-08,Abarrotes,70.0
+2024-09-09,Abarrotes,17.0
+2024-09-10,Abarrotes,17.0
+2024-09-11,Abarrotes,17.0
+2024-09-12,Abarrotes,17.0
+2024-09-13,Abarrotes,15.0
+2024-09-14,,17.0
+2024-09-15,Abarrotes,16.0
+2024-09-16,Abarrotes,16.0
+2024-09-17,Abarrotes,18.0
+2024-09-18,Abarrotes,18.0
+2024-09-19,Abarrotes,19.0
+2024-09-20,Abarrotes,18.0
+2024-09-21,Abarrotes,16.0
+2024-09-22,,85.0
+2024-09-23,Abarrotes,17.0
+2024-09-24,Abarrotes,17.0
+2024-09-25,Abarrotes,17.0
+2024-09-26,Abarrotes,17.0
+2024-09-27,Abarrotes,
+2024-09-28,Abarrotes,15.0
+2024-09-29,Abarrotes,16.0
+2024-09-30,Abarrotes,17.0
+2024-10-01,Abarrotes,16.0
+2024-10-02,Abarrotes,16.0
+2024-10-03,Abarrotes,16.0
+2024-10-04,Abarrotes,15.0
+2024-10-05,Abarrotes,16.0
+2024-10-06,Abarrotes,16.0
+2024-10-07,Abarrotes,14.0
+2024-10-08,Abarrotes,17.0
+2024-10-09,Abarrotes,15.0
+2024-10-10,Abarrotes,14.0
+2024-10-11,Abarrotes,14.0
+2024-10-12,Abarrotes,14.0
+2024-10-13,Abarrotes,16.0
+2024-10-14,Abarrotes,75.0
+2024-10-15,Abarrotes,15.0
+2024-10-16,Abarrotes,16.0
+2024-10-17,Abarrotes,16.0
+2024-10-18,Abarrotes,16.0
+2024-10-19,Abarrotes,16.0
+2024-10-20,Abarrotes,16.0
+2024-10-21,Abarrotes,13.0
+2024-10-22,,15.0
+2024-10-23,Abarrotes,13.0
+2024-10-24,,16.0
+2024-10-25,Abarrotes,16.0
+2024-10-26,Abarrotes,17.0
+2024-10-27,Abarrotes,85.0
+2024-10-28,Abarrotes,16.0
+2024-10-29,Abarrotes,15.0
+2024-10-30,Abarrotes,16.0
+2024-10-31,Abarrotes,15.0
+2024-11-01,Abarrotes,16.0
+2024-11-02,Abarrotes,18.0
+2024-11-03,Abarrotes,16.0
+2024-11-04,Abarrotes,18.0
+2024-11-05,Abarrotes,17.0
+2024-11-06,Abarrotes,15.0
+2024-11-07,Abarrotes,18.0
+2024-11-08,Abarrotes,
+2024-11-09,Abarrotes,17.0
+2024-11-10,Abarrotes,15.0
+2024-11-11,Abarrotes,15.0
+2024-11-12,Abarrotes,16.0
+2024-11-13,Abarrotes,17.0
+2024-11-14,Abarrotes,15.0
+2024-11-15,Abarrotes,85.0
+2024-11-16,Abarrotes,15.0
+2024-11-17,Abarrotes,16.0
+2024-11-18,Abarrotes,17.0
+2024-11-19,Abarrotes,20.0
+2024-11-20,Abarrotes,15.0
+2024-11-21,Abarrotes,19.0
+2024-11-22,Abarrotes,17.0
+2024-11-23,Abarrotes,17.0
+2024-11-24,Abarrotes,17.0
+2024-11-25,Abarrotes,17.0
+2024-11-26,Abarrotes,16.0
+2024-11-27,Abarrotes,19.0
+2024-11-28,Abarrotes,16.0
+2024-11-29,Abarrotes,18.0
+2024-11-30,Abarrotes,
+2024-12-01,Abarrotes,21.0
+2024-12-02,Abarrotes,20.0
+2024-12-03,Abarrotes,22.0
+2024-12-04,Abarrotes,24.0
+2024-12-05,Abarrotes,21.0
+2024-12-06,Abarrotes,21.0
+2024-12-07,Abarrotes,19.0
+2024-12-08,Abarrotes,21.0
+2024-12-09,Abarrotes,19.0
+2024-12-10,Abarrotes,20.0
+2024-12-11,Abarrotes,22.0
+2024-12-12,Abarrotes,24.0
+2024-12-13,Abarrotes,27.0
+2024-12-14,Abarrotes,20.0
+2024-12-15,Abarrotes,24.0
+2024-12-16,Abarrotes,22.0
+2024-12-17,Abarrotes,21.0
+2024-12-18,Abarrotes,22.0
+2024-12-19,Abarrotes,21.0
+2024-12-20,Abarrotes,
+2024-12-21,Abarrotes,21.0
+2024-12-22,Abarrotes,
+2024-12-23,Abarrotes,19.0
+2024-12-24,Abarrotes,22.0
+2024-12-25,Abarrotes,21.0
+2024-12-26,Abarrotes,20.0
+2024-12-27,Abarrotes,21.0
+2024-12-28,Abarrotes,23.0
+2024-12-29,Abarrotes,22.0
+2024-12-30,Abarrotes,20.0
+2024-12-31,Abarrotes,23.0
+2025-01-01,Abarrotes,21.0
+2025-01-02,Abarrotes,19.0
+2025-01-03,Abarrotes,20.0
+2025-01-04,Abarrotes,20.0
+2025-01-05,Abarrotes,20.0
+2025-01-06,Abarrotes,19.0
+2025-01-07,Abarrotes,19.0
+2025-01-08,Abarrotes,95.0
+2025-01-09,Abarrotes,17.0
+2025-01-10,,20.0
+2025-01-11,Abarrotes,17.0
+2025-01-12,,17.0
+2025-01-13,Abarrotes,20.0
+2025-01-14,Abarrotes,20.0
+2025-01-15,Abarrotes,21.0
+2025-01-16,Abarrotes,18.0
+2025-01-17,Abarrotes,17.0
+2025-01-18,Abarrotes,18.0
+2025-01-19,Abarrotes,19.0
+2025-01-20,Abarrotes,19.0
+2025-01-21,Abarrotes,20.0
+2025-01-22,Abarrotes,18.0
+2025-01-23,,19.0
+2025-01-24,Abarrotes,17.0
+2025-01-25,Abarrotes,19.0
+2025-01-26,Abarrotes,18.0
+2025-01-27,Abarrotes,17.0
+2025-01-28,Abarrotes,18.0
+2025-01-29,Abarrotes,18.0
+2025-01-30,Abarrotes,18.0
+2025-01-31,Abarrotes,21.0
+2025-02-01,Abarrotes,22.0
+2025-02-02,Abarrotes,22.0
+2025-02-03,Abarrotes,19.0
+2025-02-04,Abarrotes,21.0
+2025-02-05,Abarrotes,22.0
+2025-02-06,Abarrotes,
+2025-02-07,Abarrotes,25.0
+2025-02-08,Abarrotes,22.0
+2025-02-09,Abarrotes,24.0
+2025-02-10,,22.0
+2025-02-11,Abarrotes,22.0
+2025-02-12,Abarrotes,22.0
+2025-02-13,Abarrotes,22.0
+2025-02-14,Abarrotes,25.0
+2025-02-15,Abarrotes,18.0
+2025-02-16,Abarrotes,19.0
+2025-02-17,Abarrotes,21.0
+2025-02-18,Abarrotes,22.0
+2025-02-19,,
+2025-02-20,Abarrotes,
+2025-02-21,Abarrotes,21.0
+2025-02-22,Abarrotes,24.0
+2025-02-23,Abarrotes,24.0
+2025-02-24,Abarrotes,22.0
+2025-02-25,Abarrotes,24.0
+2025-02-26,Abarrotes,23.0
+2025-02-27,Abarrotes,21.0
+2025-02-28,Abarrotes,23.0
+2025-03-01,Abarrotes,21.0
+2025-03-02,Abarrotes,21.0
+2025-03-03,Abarrotes,24.0
+2025-03-04,Abarrotes,17.0
+2025-03-05,Abarrotes,19.0
+2025-03-06,Abarrotes,19.0
+2025-03-07,Abarrotes,20.0
+2025-03-08,Abarrotes,21.0
+2025-03-09,Abarrotes,95.0
+2025-03-10,Abarrotes,19.0
+2025-03-11,Abarrotes,20.0
+2025-03-12,Abarrotes,
+2025-03-13,Abarrotes,24.0
+2025-03-14,Abarrotes,
+2025-03-15,Abarrotes,20.0
+2025-03-16,Abarrotes,19.0
+2025-03-17,Abarrotes,18.0
+2025-03-18,Abarrotes,105.0
+2025-03-19,Abarrotes,19.0
+2025-03-20,Abarrotes,21.0
+2025-03-21,Abarrotes,18.0
+2025-03-22,,
+2025-03-23,Abarrotes,
+2025-03-24,Abarrotes,22.0
+2025-03-25,Abarrotes,22.0
+2025-03-26,Abarrotes,
+2025-03-27,Abarrotes,22.0
+2025-03-28,Abarrotes,20.0
+2025-03-29,Abarrotes,22.0
+2025-03-30,Abarrotes,21.0
+2025-03-31,Abarrotes,
+2025-04-01,Abarrotes,22.0
+2025-04-02,Abarrotes,23.0
+2025-04-03,Abarrotes,23.0
+2025-04-04,Abarrotes,22.0
+2025-04-05,Abarrotes,25.0
+2025-04-06,Abarrotes,24.0
+2025-04-07,Abarrotes,22.0
+2025-04-08,Abarrotes,24.0
+2025-04-09,Abarrotes,26.0
+2025-04-10,Abarrotes,26.0
+2025-04-11,Abarrotes,20.0
+2025-04-12,Abarrotes,21.0
+2025-04-13,Abarrotes,25.0
+2025-04-14,Abarrotes,20.0
+2025-04-15,Abarrotes,20.0
+2025-04-16,Abarrotes,21.0
+2025-04-17,Abarrotes,23.0
+2025-04-18,Abarrotes,22.0
+2025-04-19,Abarrotes,21.0
+2025-04-20,Abarrotes,21.0
+2025-04-21,Abarrotes,
+2025-04-22,Abarrotes,21.0
+2025-04-23,Abarrotes,27.0
+2025-04-24,Abarrotes,23.0
+2025-04-25,Abarrotes,24.0
+2025-04-26,Abarrotes,21.0
+2025-04-27,Abarrotes,22.0
+2025-04-28,Abarrotes,21.0
+2025-04-29,Abarrotes,18.0
+2025-04-30,Abarrotes,
+2025-05-01,Abarrotes,18.0
+2025-05-02,Abarrotes,18.0
+2025-05-03,Abarrotes,19.0
+2025-05-04,Abarrotes,24.0
+2025-05-05,Abarrotes,21.0
+2025-05-06,Abarrotes,23.0
+2025-05-07,Abarrotes,22.0
+2025-05-08,Abarrotes,23.0
+2025-05-09,Abarrotes,20.0
+2025-05-10,Abarrotes,22.0
+2025-05-11,Abarrotes,22.0
+2025-05-12,Abarrotes,20.0
+2025-05-13,Abarrotes,22.0
+2025-05-14,Abarrotes,22.0
+2025-05-15,Abarrotes,20.0
+2025-05-16,Abarrotes,19.0
+2025-05-17,Abarrotes,19.0
+2025-05-18,Abarrotes,
+2025-05-19,Abarrotes,22.0
+2025-05-20,Abarrotes,20.0
+2025-05-21,Abarrotes,21.0
+2025-05-22,Abarrotes,22.0
+2025-05-23,Abarrotes,22.0
+2025-05-24,Abarrotes,24.0
+2025-05-25,Abarrotes,23.0
+2025-05-26,Abarrotes,20.0
+2025-05-27,Abarrotes,24.0
+2025-05-28,Abarrotes,20.0
+2025-05-29,Abarrotes,23.0
+2025-05-30,Abarrotes,21.0
+2025-05-31,,20.0
+2025-06-01,Abarrotes,90.0
+2025-06-02,Abarrotes,21.0
+2025-06-03,Abarrotes,18.0
+2025-06-04,Abarrotes,23.0
+2025-06-05,Abarrotes,24.0
+2025-06-06,Abarrotes,20.0
+2025-06-07,Abarrotes,21.0
+2025-06-08,Abarrotes,20.0
+2025-06-09,Abarrotes,20.0
+2025-06-10,Abarrotes,22.0
+2025-06-11,Abarrotes,21.0
+2025-06-12,Abarrotes,24.0
+2025-06-13,Abarrotes,20.0
+2025-06-14,Abarrotes,23.0
+2025-06-15,Abarrotes,21.0
+2025-06-16,Abarrotes,22.0
+2025-06-17,Abarrotes,20.0
+2025-06-18,Abarrotes,21.0
+2025-06-19,Abarrotes,21.0
+2025-06-20,Abarrotes,20.0
+2025-06-21,Abarrotes,22.0
+2025-06-22,Abarrotes,22.0
+2025-06-23,Abarrotes,22.0
+2025-06-24,Abarrotes,24.0
+2025-06-25,,23.0
+2025-06-26,Abarrotes,20.0
+2025-06-27,Abarrotes,21.0
+2025-06-28,,20.0
+2025-06-29,Abarrotes,21.0
+2025-06-30,Abarrotes,20.0
+2025-07-01,Abarrotes,21.0
+2025-07-02,Abarrotes,19.0
+2025-07-03,Abarrotes,19.0
+2025-07-04,Abarrotes,21.0
+2025-07-05,Abarrotes,16.0
+2025-07-06,Abarrotes,80.0
+2025-07-07,Abarrotes,20.0
+2025-07-08,Abarrotes,19.0
+2025-07-09,Abarrotes,19.0
+2025-07-10,Abarrotes,17.0
+2025-07-11,Abarrotes,19.0
+2025-07-12,Abarrotes,22.0
+2025-07-13,,20.0
+2025-07-14,Abarrotes,19.0
+2025-07-15,Abarrotes,18.0
+2025-07-16,Abarrotes,18.0
+2025-07-17,Abarrotes,16.0
+2025-07-18,Abarrotes,95.0
+2025-07-19,Abarrotes,20.0
+2025-07-20,Abarrotes,17.0
+2025-07-21,Abarrotes,18.0
+2025-07-22,Abarrotes,17.0
+2025-07-23,Abarrotes,17.0
+2025-07-24,Abarrotes,19.0
+2025-07-25,Abarrotes,16.0
+2025-07-26,Abarrotes,20.0
+2025-07-27,Abarrotes,
+2025-07-28,Abarrotes,18.0
+2025-07-29,Abarrotes,15.0
+2025-07-30,Abarrotes,17.0
+2025-07-31,Abarrotes,21.0
+2025-08-01,Abarrotes,14.0
+2025-08-02,Abarrotes,17.0
+2025-08-03,Abarrotes,16.0
+2025-08-04,Abarrotes,19.0
+2025-08-05,Abarrotes,17.0
+2025-08-06,Abarrotes,18.0
+2025-08-07,Abarrotes,18.0
+2025-08-08,Abarrotes,20.0
+2025-08-09,Abarrotes,17.0
+2025-08-10,Abarrotes,18.0
+2025-08-11,Abarrotes,16.0
+2025-08-12,Abarrotes,19.0
+2025-08-13,Abarrotes,16.0
+2025-08-14,Abarrotes,17.0
+2025-08-15,Abarrotes,17.0
+2025-08-16,Abarrotes,15.0
+2025-08-17,Abarrotes,18.0
+2025-08-18,Abarrotes,19.0
+2025-08-19,Abarrotes,18.0
+2025-08-20,Abarrotes,15.0
+2025-08-21,Abarrotes,17.0
+2025-08-22,Abarrotes,19.0
+2025-08-23,Abarrotes,15.0
+2025-08-24,Abarrotes,16.0
+2025-08-25,Abarrotes,19.0
+2025-08-26,Abarrotes,18.0
+2025-08-27,Abarrotes,18.0
+2025-08-28,Abarrotes,20.0
+2025-08-29,Abarrotes,18.0
+2025-08-30,Abarrotes,18.0
+2025-08-31,Abarrotes,22.0
+2025-09-01,,17.0
+2025-09-02,Abarrotes,80.0
+2025-09-03,Abarrotes,18.0
+2025-09-04,Abarrotes,18.0
+2025-09-05,Abarrotes,16.0
+2025-09-06,Abarrotes,16.0
+2025-09-07,Abarrotes,21.0
+2025-09-08,Abarrotes,
+2025-09-09,Abarrotes,16.0
+2025-09-10,Abarrotes,18.0
+2025-09-11,Abarrotes,
+2025-09-12,Abarrotes,17.0
+2025-09-13,Abarrotes,90.0
+2025-09-14,Abarrotes,15.0
+2025-09-15,Abarrotes,18.0
+2025-09-16,Abarrotes,20.0
+2025-09-17,Abarrotes,18.0
+2025-09-18,Abarrotes,17.0
+2025-09-19,Abarrotes,16.0
+2025-09-20,Abarrotes,17.0
+2025-09-21,Abarrotes,17.0
+2025-09-22,Abarrotes,17.0
+2025-09-23,Abarrotes,18.0
+2025-09-24,Abarrotes,15.0
+2025-09-25,,18.0
+2025-09-26,Abarrotes,17.0
+2025-09-27,Abarrotes,18.0
+2025-09-28,Abarrotes,16.0
+2025-09-29,Abarrotes,19.0
+2025-09-30,Abarrotes,19.0
+2025-10-01,Abarrotes,17.0
+2025-10-02,Abarrotes,14.0
+2025-10-03,Abarrotes,17.0
+2025-10-04,,17.0
+2025-10-05,Abarrotes,70.0
+2025-10-06,Abarrotes,16.0
+2025-10-07,Abarrotes,17.0
+2025-10-08,Abarrotes,17.0
+2025-10-09,Abarrotes,16.0
+2025-10-10,Abarrotes,17.0
+2025-10-11,Abarrotes,18.0
+2025-10-12,Abarrotes,18.0
+2025-10-13,Abarrotes,13.0
+2025-10-14,Abarrotes,16.0
+2025-10-15,Abarrotes,16.0
+2025-10-16,Abarrotes,14.0
+2025-10-17,Abarrotes,16.0
+2025-10-18,,18.0
+2025-10-19,Abarrotes,15.0
+2025-10-20,Abarrotes,17.0
+2025-10-21,Abarrotes,15.0
+2025-10-22,Abarrotes,15.0
+2025-10-23,Abarrotes,18.0
+2025-10-24,Abarrotes,75.0
+2025-10-25,Abarrotes,17.0
+2025-10-26,Abarrotes,14.0
+2025-10-27,Abarrotes,19.0
+2025-10-28,Abarrotes,17.0
+2025-10-29,Abarrotes,16.0
+2025-10-30,Abarrotes,85.0
+2025-10-31,Abarrotes,14.0
+2025-11-01,Abarrotes,19.0
+2025-11-02,Abarrotes,17.0
+2025-11-03,Abarrotes,17.0
+2025-11-04,Abarrotes,17.0
+2025-11-05,Abarrotes,16.0
+2025-11-06,Abarrotes,18.0
+2025-11-07,Abarrotes,18.0
+2025-11-08,Abarrotes,18.0
+2025-11-09,Abarrotes,17.0
+2025-11-10,Abarrotes,18.0
+2025-11-11,,17.0
+2025-11-12,Abarrotes,21.0
+2025-11-13,Abarrotes,15.0
+2025-11-14,,19.0
+2025-11-15,Abarrotes,19.0
+2025-11-16,Abarrotes,
+2025-11-17,Abarrotes,21.0
+2025-11-18,Abarrotes,19.0
+2025-11-19,Abarrotes,19.0
+2025-11-20,Abarrotes,17.0
+2025-11-21,Abarrotes,17.0
+2025-11-22,Abarrotes,17.0
+2025-11-23,Abarrotes,18.0
+2025-11-24,Abarrotes,19.0
+2025-11-25,,17.0
+2025-11-26,Abarrotes,16.0
+2025-11-27,Abarrotes,18.0
+2025-11-28,Abarrotes,18.0
+2025-11-29,Abarrotes,18.0
+2025-11-30,Abarrotes,18.0
+2025-12-01,Abarrotes,22.0
+2025-12-02,Abarrotes,105.0
+2025-12-03,Abarrotes,21.0
+2025-12-04,Abarrotes,19.0
+2025-12-05,Abarrotes,23.0
+2025-12-06,Abarrotes,22.0
+2025-12-07,Abarrotes,21.0
+2025-12-08,,17.0
+2025-12-09,Abarrotes,20.0
+2025-12-10,,24.0
+2025-12-11,Abarrotes,21.0
+2025-12-12,Abarrotes,23.0
+2025-12-13,Abarrotes,20.0
+2025-12-14,Abarrotes,25.0
+2025-12-15,Abarrotes,22.0
+2025-12-16,Abarrotes,23.0
+2025-12-17,Abarrotes,135.0
+2025-12-18,Abarrotes,25.0
+2025-12-19,,22.0
+2025-12-20,Abarrotes,21.0
+2025-12-21,Abarrotes,22.0
+2025-12-22,Abarrotes,23.0
+2025-12-23,Abarrotes,22.0
+2025-12-24,Abarrotes,21.0
+2025-12-25,Abarrotes,
+2025-12-26,Abarrotes,22.0
+2025-12-27,Abarrotes,27.0
+2025-12-28,Abarrotes,22.0
+2025-12-29,Abarrotes,26.0
+2025-12-30,Abarrotes,23.0
+2025-12-31,Abarrotes,24.0
+2022-01-01,Bebidas,11.0
+2022-01-02,Bebidas,11.0
+2022-01-03,Bebidas,12.0
+2022-01-04,Bebidas,12.0
+2022-01-05,Bebidas,11.0
+2022-01-06,Bebidas,10.0
+2022-01-07,,50.0
+2022-01-08,Bebidas,10.0
+2022-01-09,Bebidas,10.0
+2022-01-10,Bebidas,11.0
+2022-01-11,Bebidas,12.0
+2022-01-12,Bebidas,11.0
+2022-01-13,Bebidas,9.0
+2022-01-14,Bebidas,11.0
+2022-01-15,Bebidas,11.0
+2022-01-16,Bebidas,13.0
+2022-01-17,Bebidas,10.0
+2022-01-18,Bebidas,11.0
+2022-01-19,Bebidas,13.0
+2022-01-20,Bebidas,
+2022-01-21,Bebidas,12.0
+2022-01-22,Bebidas,11.0
+2022-01-23,Bebidas,12.0
+2022-01-24,Bebidas,12.0
+2022-01-25,Bebidas,11.0
+2022-01-26,Bebidas,12.0
+2022-01-27,Bebidas,10.0
+2022-01-28,Bebidas,12.0
+2022-01-29,Bebidas,11.0
+2022-01-30,,11.0
+2022-01-31,Bebidas,11.0
+2022-02-01,Bebidas,13.0
+2022-02-02,Bebidas,12.0
+2022-02-03,Bebidas,
+2022-02-04,Bebidas,12.0
+2022-02-05,Bebidas,14.0
+2022-02-06,,12.0
+2022-02-07,Bebidas,14.0
+2022-02-08,Bebidas,60.0
+2022-02-09,Bebidas,
+2022-02-10,Bebidas,13.0
+2022-02-11,,15.0
+2022-02-12,Bebidas,14.0
+2022-02-13,Bebidas,13.0
+2022-02-14,Bebidas,
+2022-02-15,Bebidas,11.0
+2022-02-16,Bebidas,13.0
+2022-02-17,Bebidas,16.0
+2022-02-18,Bebidas,14.0
+2022-02-19,Bebidas,14.0
+2022-02-20,,14.0
+2022-02-21,Bebidas,14.0
+2022-02-22,Bebidas,55.0
+2022-02-23,Bebidas,12.0
+2022-02-24,Bebidas,14.0
+2022-02-25,Bebidas,13.0
+2022-02-26,Bebidas,15.0
+2022-02-27,Bebidas,65.0
+2022-02-28,Bebidas,12.0
+2022-03-01,Bebidas,
+2022-03-02,Bebidas,10.0
+2022-03-03,Bebidas,13.0
+2022-03-04,Bebidas,13.0
+2022-03-05,Bebidas,12.0
+2022-03-06,Bebidas,14.0
+2022-03-07,Bebidas,14.0
+2022-03-08,Bebidas,13.0
+2022-03-09,Bebidas,11.0
+2022-03-10,,14.0
+2022-03-11,Bebidas,13.0
+2022-03-12,Bebidas,13.0
+2022-03-13,Bebidas,14.0
+2022-03-14,Bebidas,12.0
+2022-03-15,Bebidas,15.0
+2022-03-16,Bebidas,12.0
+2022-03-17,Bebidas,14.0
+2022-03-18,Bebidas,11.0
+2022-03-19,Bebidas,12.0
+2022-03-20,Bebidas,15.0
+2022-03-21,Bebidas,13.0
+2022-03-22,Bebidas,14.0
+2022-03-23,Bebidas,13.0
+2022-03-24,Bebidas,13.0
+2022-03-25,Bebidas,14.0
+2022-03-26,Bebidas,13.0
+2022-03-27,Bebidas,11.0
+2022-03-28,Bebidas,12.0
+2022-03-29,,13.0
+2022-03-30,Bebidas,13.0
+2022-03-31,Bebidas,11.0
+2022-04-01,Bebidas,13.0
+2022-04-02,Bebidas,13.0
+2022-04-03,Bebidas,13.0
+2022-04-04,Bebidas,12.0
+2022-04-05,Bebidas,13.0
+2022-04-06,Bebidas,13.0
+2022-04-07,Bebidas,14.0
+2022-04-08,Bebidas,14.0
+2022-04-09,Bebidas,13.0
+2022-04-10,Bebidas,65.0
+2022-04-11,Bebidas,14.0
+2022-04-12,Bebidas,
+2022-04-13,Bebidas,
+2022-04-14,Bebidas,65.0
+2022-04-15,Bebidas,13.0
+2022-04-16,Bebidas,12.0
+2022-04-17,Bebidas,14.0
+2022-04-18,Bebidas,14.0
+2022-04-19,Bebidas,12.0
+2022-04-20,Bebidas,14.0
+2022-04-21,Bebidas,
+2022-04-22,Bebidas,14.0
+2022-04-23,Bebidas,14.0
+2022-04-24,Bebidas,12.0
+2022-04-25,Bebidas,12.0
+2022-04-26,Bebidas,14.0
+2022-04-27,Bebidas,15.0
+2022-04-28,Bebidas,11.0
+2022-04-29,Bebidas,14.0
+2022-04-30,Bebidas,15.0
+2022-05-01,Bebidas,13.0
+2022-05-02,Bebidas,14.0
+2022-05-03,Bebidas,12.0
+2022-05-04,Bebidas,13.0
+2022-05-05,Bebidas,11.0
+2022-05-06,Bebidas,11.0
+2022-05-07,Bebidas,14.0
+2022-05-08,Bebidas,12.0
+2022-05-09,Bebidas,12.0
+2022-05-10,Bebidas,12.0
+2022-05-11,Bebidas,12.0
+2022-05-12,Bebidas,13.0
+2022-05-13,Bebidas,
+2022-05-14,Bebidas,13.0
+2022-05-15,Bebidas,13.0
+2022-05-16,Bebidas,13.0
+2022-05-17,Bebidas,13.0
+2022-05-18,Bebidas,15.0
+2022-05-19,Bebidas,12.0
+2022-05-20,Bebidas,13.0
+2022-05-21,Bebidas,14.0
+2022-05-22,Bebidas,
+2022-05-23,Bebidas,12.0
+2022-05-24,Bebidas,13.0
+2022-05-25,Bebidas,14.0
+2022-05-26,Bebidas,13.0
+2022-05-27,Bebidas,13.0
+2022-05-28,Bebidas,65.0
+2022-05-29,Bebidas,13.0
+2022-05-30,Bebidas,13.0
+2022-05-31,Bebidas,65.0
+2022-06-01,Bebidas,13.0
+2022-06-02,Bebidas,13.0
+2022-06-03,Bebidas,12.0
+2022-06-04,Bebidas,13.0
+2022-06-05,Bebidas,16.0
+2022-06-06,Bebidas,
+2022-06-07,Bebidas,13.0
+2022-06-08,Bebidas,12.0
+2022-06-09,Bebidas,13.0
+2022-06-10,Bebidas,13.0
+2022-06-11,Bebidas,14.0
+2022-06-12,Bebidas,14.0
+2022-06-13,,13.0
+2022-06-14,Bebidas,14.0
+2022-06-15,Bebidas,11.0
+2022-06-16,Bebidas,15.0
+2022-06-17,Bebidas,13.0
+2022-06-18,Bebidas,14.0
+2022-06-19,Bebidas,12.0
+2022-06-20,Bebidas,12.0
+2022-06-21,Bebidas,13.0
+2022-06-22,Bebidas,13.0
+2022-06-23,Bebidas,13.0
+2022-06-24,Bebidas,14.0
+2022-06-25,Bebidas,
+2022-06-26,,14.0
+2022-06-27,Bebidas,13.0
+2022-06-28,Bebidas,13.0
+2022-06-29,Bebidas,11.0
+2022-06-30,Bebidas,13.0
+2022-07-01,Bebidas,10.0
+2022-07-02,Bebidas,12.0
+2022-07-03,Bebidas,10.0
+2022-07-04,Bebidas,12.0
+2022-07-05,Bebidas,11.0
+2022-07-06,Bebidas,13.0
+2022-07-07,Bebidas,11.0
+2022-07-08,Bebidas,11.0
+2022-07-09,Bebidas,11.0
+2022-07-10,Bebidas,13.0
+2022-07-11,Bebidas,12.0
+2022-07-12,Bebidas,55.0
+2022-07-13,Bebidas,11.0
+2022-07-14,Bebidas,10.0
+2022-07-15,Bebidas,12.0
+2022-07-16,Bebidas,10.0
+2022-07-17,Bebidas,12.0
+2022-07-18,Bebidas,12.0
+2022-07-19,Bebidas,14.0
+2022-07-20,Bebidas,11.0
+2022-07-21,Bebidas,11.0
+2022-07-22,Bebidas,13.0
+2022-07-23,Bebidas,13.0
+2022-07-24,Bebidas,11.0
+2022-07-25,Bebidas,12.0
+2022-07-26,,12.0
+2022-07-27,Bebidas,12.0
+2022-07-28,Bebidas,11.0
+2022-07-29,Bebidas,11.0
+2022-07-30,Bebidas,10.0
+2022-07-31,Bebidas,12.0
+2022-08-01,Bebidas,11.0
+2022-08-02,Bebidas,11.0
+2022-08-03,Bebidas,9.0
+2022-08-04,Bebidas,12.0
+2022-08-05,Bebidas,11.0
+2022-08-06,Bebidas,10.0
+2022-08-07,Bebidas,
+2022-08-08,Bebidas,10.0
+2022-08-09,Bebidas,10.0
+2022-08-10,Bebidas,10.0
+2022-08-11,Bebidas,12.0
+2022-08-12,Bebidas,10.0
+2022-08-13,Bebidas,11.0
+2022-08-14,Bebidas,10.0
+2022-08-15,Bebidas,11.0
+2022-08-16,Bebidas,11.0
+2022-08-17,Bebidas,12.0
+2022-08-18,Bebidas,10.0
+2022-08-19,Bebidas,9.0
+2022-08-20,Bebidas,10.0
+2022-08-21,Bebidas,10.0
+2022-08-22,Bebidas,10.0
+2022-08-23,Bebidas,11.0
+2022-08-24,Bebidas,10.0
+2022-08-25,Bebidas,13.0
+2022-08-26,Bebidas,9.0
+2022-08-27,Bebidas,11.0
+2022-08-28,Bebidas,10.0
+2022-08-29,Bebidas,10.0
+2022-08-30,Bebidas,11.0
+2022-08-31,Bebidas,9.0
+2022-09-01,,11.0
+2022-09-02,Bebidas,
+2022-09-03,Bebidas,10.0
+2022-09-04,Bebidas,11.0
+2022-09-05,Bebidas,11.0
+2022-09-06,Bebidas,10.0
+2022-09-07,Bebidas,10.0
+2022-09-08,Bebidas,9.0
+2022-09-09,Bebidas,11.0
+2022-09-10,,10.0
+2022-09-11,Bebidas,10.0
+2022-09-12,Bebidas,11.0
+2022-09-13,Bebidas,10.0
+2022-09-14,Bebidas,10.0
+2022-09-15,,11.0
+2022-09-16,Bebidas,9.0
+2022-09-17,Bebidas,11.0
+2022-09-18,Bebidas,9.0
+2022-09-19,Bebidas,10.0
+2022-09-20,,12.0
+2022-09-21,Bebidas,11.0
+2022-09-22,Bebidas,11.0
+2022-09-23,Bebidas,10.0
+2022-09-24,Bebidas,10.0
+2022-09-25,Bebidas,11.0
+2022-09-26,Bebidas,11.0
+2022-09-27,Bebidas,10.0
+2022-09-28,Bebidas,10.0
+2022-09-29,Bebidas,10.0
+2022-09-30,Bebidas,9.0
+2022-10-01,Bebidas,10.0
+2022-10-02,Bebidas,11.0
+2022-10-03,Bebidas,9.0
+2022-10-04,Bebidas,10.0
+2022-10-05,Bebidas,9.0
+2022-10-06,Bebidas,10.0
+2022-10-07,Bebidas,10.0
+2022-10-08,Bebidas,11.0
+2022-10-09,Bebidas,10.0
+2022-10-10,Bebidas,9.0
+2022-10-11,,10.0
+2022-10-12,Bebidas,9.0
+2022-10-13,Bebidas,9.0
+2022-10-14,Bebidas,10.0
+2022-10-15,Bebidas,10.0
+2022-10-16,Bebidas,11.0
+2022-10-17,Bebidas,9.0
+2022-10-18,Bebidas,9.0
+2022-10-19,Bebidas,9.0
+2022-10-20,Bebidas,10.0
+2022-10-21,Bebidas,11.0
+2022-10-22,Bebidas,10.0
+2022-10-23,Bebidas,11.0
+2022-10-24,Bebidas,12.0
+2022-10-25,Bebidas,9.0
+2022-10-26,Bebidas,10.0
+2022-10-27,Bebidas,9.0
+2022-10-28,Bebidas,9.0
+2022-10-29,Bebidas,45.0
+2022-10-30,Bebidas,9.0
+2022-10-31,Bebidas,9.0
+2022-11-01,Bebidas,10.0
+2022-11-02,Bebidas,10.0
+2022-11-03,Bebidas,11.0
+2022-11-04,Bebidas,10.0
+2022-11-05,Bebidas,
+2022-11-06,Bebidas,10.0
+2022-11-07,Bebidas,11.0
+2022-11-08,Bebidas,10.0
+2022-11-09,Bebidas,12.0
+2022-11-10,Bebidas,12.0
+2022-11-11,Bebidas,11.0
+2022-11-12,Bebidas,9.0
+2022-11-13,Bebidas,11.0
+2022-11-14,Bebidas,10.0
+2022-11-15,Bebidas,12.0
+2022-11-16,Bebidas,11.0
+2022-11-17,,11.0
+2022-11-18,Bebidas,9.0
+2022-11-19,Bebidas,10.0
+2022-11-20,Bebidas,11.0
+2022-11-21,Bebidas,12.0
+2022-11-22,Bebidas,12.0
+2022-11-23,Bebidas,9.0
+2022-11-24,Bebidas,11.0
+2022-11-25,Bebidas,11.0
+2022-11-26,Bebidas,9.0
+2022-11-27,Bebidas,11.0
+2022-11-28,Bebidas,11.0
+2022-11-29,Bebidas,10.0
+2022-11-30,Bebidas,
+2022-12-01,Bebidas,13.0
+2022-12-02,Bebidas,13.0
+2022-12-03,Bebidas,13.0
+2022-12-04,Bebidas,13.0
+2022-12-05,Bebidas,13.0
+2022-12-06,Bebidas,14.0
+2022-12-07,Bebidas,14.0
+2022-12-08,Bebidas,13.0
+2022-12-09,Bebidas,65.0
+2022-12-10,Bebidas,14.0
+2022-12-11,Bebidas,12.0
+2022-12-12,Bebidas,14.0
+2022-12-13,Bebidas,14.0
+2022-12-14,Bebidas,14.0
+2022-12-15,Bebidas,15.0
+2022-12-16,Bebidas,12.0
+2022-12-17,Bebidas,12.0
+2022-12-18,Bebidas,14.0
+2022-12-19,Bebidas,14.0
+2022-12-20,Bebidas,14.0
+2022-12-21,Bebidas,13.0
+2022-12-22,Bebidas,14.0
+2022-12-23,Bebidas,15.0
+2022-12-24,Bebidas,14.0
+2022-12-25,Bebidas,13.0
+2022-12-26,Bebidas,12.0
+2022-12-27,Bebidas,14.0
+2022-12-28,Bebidas,15.0
+2022-12-29,Bebidas,
+2022-12-30,Bebidas,13.0
+2022-12-31,Bebidas,14.0
+2023-01-01,Bebidas,13.0
+2023-01-02,Bebidas,
+2023-01-03,Bebidas,11.0
+2023-01-04,Bebidas,12.0
+2023-01-05,Bebidas,13.0
+2023-01-06,Bebidas,12.0
+2023-01-07,Bebidas,11.0
+2023-01-08,Bebidas,12.0
+2023-01-09,Bebidas,12.0
+2023-01-10,Bebidas,12.0
+2023-01-11,Bebidas,12.0
+2023-01-12,Bebidas,12.0
+2023-01-13,Bebidas,13.0
+2023-01-14,Bebidas,11.0
+2023-01-15,Bebidas,11.0
+2023-01-16,,12.0
+2023-01-17,Bebidas,13.0
+2023-01-18,Bebidas,10.0
+2023-01-19,Bebidas,11.0
+2023-01-20,Bebidas,10.0
+2023-01-21,Bebidas,
+2023-01-22,,11.0
+2023-01-23,Bebidas,11.0
+2023-01-24,,12.0
+2023-01-25,Bebidas,11.0
+2023-01-26,Bebidas,12.0
+2023-01-27,Bebidas,
+2023-01-28,Bebidas,12.0
+2023-01-29,Bebidas,12.0
+2023-01-30,Bebidas,11.0
+2023-01-31,Bebidas,60.0
+2023-02-01,Bebidas,15.0
+2023-02-02,Bebidas,15.0
+2023-02-03,Bebidas,13.0
+2023-02-04,Bebidas,
+2023-02-05,,13.0
+2023-02-06,Bebidas,16.0
+2023-02-07,Bebidas,15.0
+2023-02-08,Bebidas,14.0
+2023-02-09,Bebidas,14.0
+2023-02-10,Bebidas,14.0
+2023-02-11,Bebidas,
+2023-02-12,Bebidas,14.0
+2023-02-13,Bebidas,70.0
+2023-02-14,Bebidas,15.0
+2023-02-15,Bebidas,14.0
+2023-02-16,Bebidas,13.0
+2023-02-17,Bebidas,13.0
+2023-02-18,Bebidas,13.0
+2023-02-19,Bebidas,12.0
+2023-02-20,,
+2023-02-21,Bebidas,16.0
+2023-02-22,Bebidas,16.0
+2023-02-23,Bebidas,12.0
+2023-02-24,Bebidas,15.0
+2023-02-25,Bebidas,16.0
+2023-02-26,Bebidas,14.0
+2023-02-27,Bebidas,14.0
+2023-02-28,Bebidas,12.0
+2023-03-01,Bebidas,14.0
+2023-03-02,Bebidas,12.0
+2023-03-03,Bebidas,14.0
+2023-03-04,Bebidas,12.0
+2023-03-05,Bebidas,14.0
+2023-03-06,Bebidas,15.0
+2023-03-07,Bebidas,13.0
+2023-03-08,Bebidas,12.0
+2023-03-09,Bebidas,11.0
+2023-03-10,Bebidas,13.0
+2023-03-11,Bebidas,13.0
+2023-03-12,Bebidas,12.0
+2023-03-13,Bebidas,14.0
+2023-03-14,Bebidas,13.0
+2023-03-15,Bebidas,
+2023-03-16,Bebidas,65.0
+2023-03-17,Bebidas,
+2023-03-18,Bebidas,14.0
+2023-03-19,Bebidas,13.0
+2023-03-20,Bebidas,14.0
+2023-03-21,Bebidas,12.0
+2023-03-22,Bebidas,14.0
+2023-03-23,Bebidas,14.0
+2023-03-24,Bebidas,13.0
+2023-03-25,,14.0
+2023-03-26,Bebidas,65.0
+2023-03-27,Bebidas,14.0
+2023-03-28,Bebidas,14.0
+2023-03-29,Bebidas,11.0
+2023-03-30,Bebidas,
+2023-03-31,Bebidas,11.0
+2023-04-01,Bebidas,14.0
+2023-04-02,Bebidas,15.0
+2023-04-03,Bebidas,14.0
+2023-04-04,Bebidas,13.0
+2023-04-05,Bebidas,13.0
+2023-04-06,,15.0
+2023-04-07,Bebidas,12.0
+2023-04-08,,16.0
+2023-04-09,Bebidas,14.0
+2023-04-10,Bebidas,13.0
+2023-04-11,Bebidas,14.0
+2023-04-12,Bebidas,13.0
+2023-04-13,Bebidas,15.0
+2023-04-14,Bebidas,15.0
+2023-04-15,Bebidas,12.0
+2023-04-16,Bebidas,14.0
+2023-04-17,Bebidas,13.0
+2023-04-18,Bebidas,16.0
+2023-04-19,Bebidas,13.0
+2023-04-20,,16.0
+2023-04-21,Bebidas,14.0
+2023-04-22,Bebidas,13.0
+2023-04-23,Bebidas,13.0
+2023-04-24,Bebidas,13.0
+2023-04-25,Bebidas,13.0
+2023-04-26,Bebidas,14.0
+2023-04-27,Bebidas,13.0
+2023-04-28,Bebidas,12.0
+2023-04-29,Bebidas,14.0
+2023-04-30,Bebidas,12.0
+2023-05-01,Bebidas,13.0
+2023-05-02,Bebidas,13.0
+2023-05-03,Bebidas,13.0
+2023-05-04,Bebidas,16.0
+2023-05-05,Bebidas,14.0
+2023-05-06,Bebidas,14.0
+2023-05-07,Bebidas,12.0
+2023-05-08,Bebidas,13.0
+2023-05-09,Bebidas,14.0
+2023-05-10,Bebidas,13.0
+2023-05-11,Bebidas,15.0
+2023-05-12,Bebidas,12.0
+2023-05-13,Bebidas,13.0
+2023-05-14,,13.0
+2023-05-15,Bebidas,14.0
+2023-05-16,Bebidas,13.0
+2023-05-17,Bebidas,13.0
+2023-05-18,Bebidas,13.0
+2023-05-19,Bebidas,
+2023-05-20,,14.0
+2023-05-21,Bebidas,14.0
+2023-05-22,Bebidas,13.0
+2023-05-23,Bebidas,13.0
+2023-05-24,Bebidas,14.0
+2023-05-25,,13.0
+2023-05-26,Bebidas,13.0
+2023-05-27,Bebidas,14.0
+2023-05-28,Bebidas,16.0
+2023-05-29,Bebidas,12.0
+2023-05-30,Bebidas,
+2023-05-31,Bebidas,12.0
+2023-06-01,Bebidas,14.0
+2023-06-02,Bebidas,15.0
+2023-06-03,Bebidas,14.0
+2023-06-04,Bebidas,14.0
+2023-06-05,Bebidas,13.0
+2023-06-06,Bebidas,13.0
+2023-06-07,Bebidas,13.0
+2023-06-08,Bebidas,13.0
+2023-06-09,Bebidas,13.0
+2023-06-10,Bebidas,14.0
+2023-06-11,Bebidas,13.0
+2023-06-12,Bebidas,13.0
+2023-06-13,Bebidas,12.0
+2023-06-14,Bebidas,14.0
+2023-06-15,Bebidas,14.0
+2023-06-16,Bebidas,14.0
+2023-06-17,,14.0
+2023-06-18,,
+2023-06-19,Bebidas,
+2023-06-20,Bebidas,70.0
+2023-06-21,Bebidas,13.0
+2023-06-22,Bebidas,13.0
+2023-06-23,Bebidas,16.0
+2023-06-24,Bebidas,13.0
+2023-06-25,Bebidas,13.0
+2023-06-26,Bebidas,14.0
+2023-06-27,Bebidas,14.0
+2023-06-28,Bebidas,12.0
+2023-06-29,Bebidas,15.0
+2023-06-30,Bebidas,13.0
+2023-07-01,Bebidas,11.0
+2023-07-02,Bebidas,13.0
+2023-07-03,Bebidas,13.0
+2023-07-04,Bebidas,55.0
+2023-07-05,Bebidas,14.0
+2023-07-06,Bebidas,13.0
+2023-07-07,Bebidas,12.0
+2023-07-08,Bebidas,14.0
+2023-07-09,Bebidas,12.0
+2023-07-10,Bebidas,12.0
+2023-07-11,Bebidas,11.0
+2023-07-12,Bebidas,13.0
+2023-07-13,Bebidas,13.0
+2023-07-14,Bebidas,12.0
+2023-07-15,Bebidas,11.0
+2023-07-16,Bebidas,12.0
+2023-07-17,Bebidas,12.0
+2023-07-18,Bebidas,11.0
+2023-07-19,Bebidas,11.0
+2023-07-20,Bebidas,13.0
+2023-07-21,Bebidas,10.0
+2023-07-22,Bebidas,12.0
+2023-07-23,Bebidas,12.0
+2023-07-24,Bebidas,13.0
+2023-07-25,Bebidas,12.0
+2023-07-26,Bebidas,13.0
+2023-07-27,Bebidas,12.0
+2023-07-28,Bebidas,12.0
+2023-07-29,Bebidas,13.0
+2023-07-30,Bebidas,60.0
+2023-07-31,Bebidas,13.0
+2023-08-01,Bebidas,10.0
+2023-08-02,Bebidas,12.0
+2023-08-03,Bebidas,12.0
+2023-08-04,Bebidas,12.0
+2023-08-05,Bebidas,13.0
+2023-08-06,Bebidas,11.0
+2023-08-07,,10.0
+2023-08-08,Bebidas,10.0
+2023-08-09,Bebidas,12.0
+2023-08-10,Bebidas,12.0
+2023-08-11,Bebidas,11.0
+2023-08-12,Bebidas,10.0
+2023-08-13,,12.0
+2023-08-14,Bebidas,10.0
+2023-08-15,Bebidas,12.0
+2023-08-16,Bebidas,14.0
+2023-08-17,Bebidas,60.0
+2023-08-18,Bebidas,12.0
+2023-08-19,Bebidas,11.0
+2023-08-20,Bebidas,10.0
+2023-08-21,Bebidas,11.0
+2023-08-22,Bebidas,
+2023-08-23,Bebidas,10.0
+2023-08-24,Bebidas,13.0
+2023-08-25,Bebidas,11.0
+2023-08-26,Bebidas,12.0
+2023-08-27,Bebidas,11.0
+2023-08-28,Bebidas,11.0
+2023-08-29,Bebidas,12.0
+2023-08-30,Bebidas,11.0
+2023-08-31,Bebidas,12.0
+2023-09-01,Bebidas,11.0
+2023-09-02,Bebidas,11.0
+2023-09-03,Bebidas,10.0
+2023-09-04,Bebidas,9.0
+2023-09-05,Bebidas,11.0
+2023-09-06,Bebidas,11.0
+2023-09-07,Bebidas,
+2023-09-08,Bebidas,55.0
+2023-09-09,Bebidas,11.0
+2023-09-10,Bebidas,9.0
+2023-09-11,Bebidas,10.0
+2023-09-12,Bebidas,55.0
+2023-09-13,Bebidas,11.0
+2023-09-14,Bebidas,50.0
+2023-09-15,Bebidas,11.0
+2023-09-16,Bebidas,12.0
+2023-09-17,Bebidas,
+2023-09-18,Bebidas,11.0
+2023-09-19,Bebidas,11.0
+2023-09-20,Bebidas,10.0
+2023-09-21,Bebidas,11.0
+2023-09-22,Bebidas,11.0
+2023-09-23,Bebidas,12.0
+2023-09-24,Bebidas,11.0
+2023-09-25,Bebidas,12.0
+2023-09-26,Bebidas,11.0
+2023-09-27,Bebidas,12.0
+2023-09-28,Bebidas,12.0
+2023-09-29,Bebidas,10.0
+2023-09-30,Bebidas,9.0
+2023-10-01,Bebidas,60.0
+2023-10-02,Bebidas,11.0
+2023-10-03,Bebidas,9.0
+2023-10-04,Bebidas,10.0
+2023-10-05,,55.0
+2023-10-06,Bebidas,10.0
+2023-10-07,Bebidas,10.0
+2023-10-08,Bebidas,12.0
+2023-10-09,Bebidas,
+2023-10-10,Bebidas,10.0
+2023-10-11,Bebidas,11.0
+2023-10-12,Bebidas,11.0
+2023-10-13,Bebidas,11.0
+2023-10-14,Bebidas,11.0
+2023-10-15,Bebidas,11.0
+2023-10-16,Bebidas,11.0
+2023-10-17,Bebidas,10.0
+2023-10-18,Bebidas,10.0
+2023-10-19,Bebidas,10.0
+2023-10-20,,11.0
+2023-10-21,Bebidas,
+2023-10-22,Bebidas,11.0
+2023-10-23,Bebidas,10.0
+2023-10-24,Bebidas,10.0
+2023-10-25,Bebidas,10.0
+2023-10-26,Bebidas,10.0
+2023-10-27,Bebidas,55.0
+2023-10-28,Bebidas,12.0
+2023-10-29,Bebidas,10.0
+2023-10-30,Bebidas,55.0
+2023-10-31,Bebidas,11.0
+2023-11-01,Bebidas,11.0
+2023-11-02,Bebidas,13.0
+2023-11-03,Bebidas,11.0
+2023-11-04,,11.0
+2023-11-05,Bebidas,50.0
+2023-11-06,,11.0
+2023-11-07,Bebidas,11.0
+2023-11-08,Bebidas,12.0
+2023-11-09,Bebidas,
+2023-11-10,Bebidas,12.0
+2023-11-11,Bebidas,11.0
+2023-11-12,Bebidas,11.0
+2023-11-13,,14.0
+2023-11-14,Bebidas,11.0
+2023-11-15,Bebidas,10.0
+2023-11-16,Bebidas,10.0
+2023-11-17,Bebidas,10.0
+2023-11-18,Bebidas,12.0
+2023-11-19,Bebidas,11.0
+2023-11-20,Bebidas,11.0
+2023-11-21,Bebidas,11.0
+2023-11-22,Bebidas,
+2023-11-23,Bebidas,10.0
+2023-11-24,Bebidas,10.0
+2023-11-25,Bebidas,11.0
+2023-11-26,Bebidas,12.0
+2023-11-27,Bebidas,11.0
+2023-11-28,Bebidas,10.0
+2023-11-29,Bebidas,12.0
+2023-11-30,Bebidas,10.0
+2023-12-01,Bebidas,14.0
+2023-12-02,,13.0
+2023-12-03,Bebidas,16.0
+2023-12-04,Bebidas,15.0
+2023-12-05,Bebidas,75.0
+2023-12-06,Bebidas,16.0
+2023-12-07,Bebidas,18.0
+2023-12-08,Bebidas,12.0
+2023-12-09,Bebidas,65.0
+2023-12-10,Bebidas,14.0
+2023-12-11,Bebidas,
+2023-12-12,Bebidas,13.0
+2023-12-13,Bebidas,14.0
+2023-12-14,Bebidas,
+2023-12-15,Bebidas,15.0
+2023-12-16,Bebidas,14.0
+2023-12-17,Bebidas,15.0
+2023-12-18,Bebidas,15.0
+2023-12-19,Bebidas,15.0
+2023-12-20,Bebidas,14.0
+2023-12-21,Bebidas,17.0
+2023-12-22,Bebidas,15.0
+2023-12-23,Bebidas,12.0
+2023-12-24,Bebidas,13.0
+2023-12-25,Bebidas,12.0
+2023-12-26,Bebidas,
+2023-12-27,Bebidas,14.0
+2023-12-28,Bebidas,14.0
+2023-12-29,Bebidas,17.0
+2023-12-30,Bebidas,
+2023-12-31,Bebidas,15.0
+2024-01-01,Bebidas,11.0
+2024-01-02,Bebidas,11.0
+2024-01-03,Bebidas,12.0
+2024-01-04,Bebidas,13.0
+2024-01-05,Bebidas,11.0
+2024-01-06,Bebidas,12.0
+2024-01-07,Bebidas,12.0
+2024-01-08,Bebidas,12.0
+2024-01-09,Bebidas,12.0
+2024-01-10,Bebidas,12.0
+2024-01-11,,12.0
+2024-01-12,Bebidas,12.0
+2024-01-13,Bebidas,13.0
+2024-01-14,Bebidas,
+2024-01-15,Bebidas,60.0
+2024-01-16,Bebidas,12.0
+2024-01-17,Bebidas,13.0
+2024-01-18,Bebidas,13.0
+2024-01-19,Bebidas,12.0
+2024-01-20,Bebidas,13.0
+2024-01-21,Bebidas,13.0
+2024-01-22,Bebidas,14.0
+2024-01-23,Bebidas,70.0
+2024-01-24,Bebidas,12.0
+2024-01-25,,12.0
+2024-01-26,Bebidas,12.0
+2024-01-27,Bebidas,12.0
+2024-01-28,Bebidas,12.0
+2024-01-29,Bebidas,11.0
+2024-01-30,Bebidas,12.0
+2024-01-31,Bebidas,12.0
+2024-02-01,Bebidas,14.0
+2024-02-02,Bebidas,65.0
+2024-02-03,Bebidas,13.0
+2024-02-04,Bebidas,15.0
+2024-02-05,Bebidas,14.0
+2024-02-06,Bebidas,15.0
+2024-02-07,Bebidas,17.0
+2024-02-08,Bebidas,15.0
+2024-02-09,Bebidas,15.0
+2024-02-10,Bebidas,65.0
+2024-02-11,Bebidas,13.0
+2024-02-12,Bebidas,16.0
+2024-02-13,Bebidas,13.0
+2024-02-14,Bebidas,13.0
+2024-02-15,Bebidas,14.0
+2024-02-16,Bebidas,14.0
+2024-02-17,Bebidas,13.0
+2024-02-18,Bebidas,14.0
+2024-02-19,Bebidas,
+2024-02-20,Bebidas,13.0
+2024-02-21,Bebidas,13.0
+2024-02-22,Bebidas,15.0
+2024-02-23,Bebidas,75.0
+2024-02-24,Bebidas,14.0
+2024-02-25,Bebidas,13.0
+2024-02-26,Bebidas,13.0
+2024-02-27,Bebidas,14.0
+2024-02-28,Bebidas,16.0
+2024-02-29,Bebidas,13.0
+2024-03-01,Bebidas,70.0
+2024-03-02,Bebidas,15.0
+2024-03-03,Bebidas,12.0
+2024-03-04,Bebidas,15.0
+2024-03-05,Bebidas,13.0
+2024-03-06,Bebidas,14.0
+2024-03-07,Bebidas,14.0
+2024-03-08,Bebidas,15.0
+2024-03-09,Bebidas,15.0
+2024-03-10,Bebidas,12.0
+2024-03-11,Bebidas,13.0
+2024-03-12,Bebidas,14.0
+2024-03-13,,14.0
+2024-03-14,Bebidas,15.0
+2024-03-15,Bebidas,15.0
+2024-03-16,Bebidas,15.0
+2024-03-17,Bebidas,14.0
+2024-03-18,Bebidas,12.0
+2024-03-19,Bebidas,14.0
+2024-03-20,Bebidas,15.0
+2024-03-21,Bebidas,13.0
+2024-03-22,Bebidas,15.0
+2024-03-23,Bebidas,15.0
+2024-03-24,Bebidas,14.0
+2024-03-25,Bebidas,11.0
+2024-03-26,Bebidas,
+2024-03-27,Bebidas,16.0
+2024-03-28,Bebidas,13.0
+2024-03-29,Bebidas,12.0
+2024-03-30,Bebidas,16.0
+2024-03-31,Bebidas,14.0
 2024-04-01,Bebidas,
-2024-05-01,Bebidas,
-2024-06-01,Bebidas,425.0
-2024-07-01,Bebidas,2060.0
-2024-08-01,Bebidas,355.0
-2024-09-01,Bebidas,356.0
-2024-10-01,Bebidas,319.0
-2024-11-01,Bebidas,
-2024-12-01,Bebidas,
-2025-01-01,Bebidas,1820.0
-2025-02-01,Bebidas,2245.0
-2025-03-01,Bebidas,
-2025-04-01,Bebidas,466.0
-2025-05-01,Bebidas,477.0
-2025-06-01,Bebidas,
-2025-07-01,Bebidas,431.0
-2025-08-01,Bebidas,
-2025-09-01,Bebidas,
-2025-10-01,Bebidas,
-2025-11-01,Bebidas,
-2025-12-01,Bebidas,
-2022-01-01,Limpieza,
-2022-02-01,Limpieza,279.0
-2022-03-01,Limpieza,329.0
-2022-04-01,Limpieza,303.0
-2022-05-01,Limpieza,312.0
-2022-06-01,Limpieza,341.0
-2022-07-01,Limpieza,279.0
-2022-08-01,Limpieza,
-2022-09-01,Limpieza,233.0
-2022-10-01,Limpieza,
-2022-11-01,Limpieza,
-2022-12-01,Limpieza,329.0
-2023-01-01,Limpieza,314.0
-2023-02-01,Limpieza,1380.0
-2023-03-01,Limpieza,346.0
-2023-04-01,Limpieza,348.0
-2023-05-01,Limpieza,
-2023-06-01,Limpieza,
-2023-07-01,Limpieza,
-2023-08-01,Limpieza,1335.0
-2023-09-01,Limpieza,268.0
-2023-10-01,Limpieza,
-2023-11-01,Limpieza,
-2023-12-01,Limpieza,
-2024-01-01,Limpieza,
-2024-02-01,Limpieza,
-2024-03-01,Limpieza,355.0
-2024-04-01,Limpieza,
-2024-05-01,Limpieza,
-2024-06-01,Limpieza,346.0
-2024-07-01,Limpieza,353.0
-2024-08-01,Limpieza,
-2024-09-01,Limpieza,
-2024-10-01,Limpieza,1250.0
-2024-11-01,Limpieza,
-2024-12-01,Limpieza,
-2025-01-01,Limpieza,337.0
-2025-02-01,Limpieza,339.0
-2025-03-01,Limpieza,324.0
-2025-04-01,Limpieza,343.0
-2025-05-01,Limpieza,376.0
-2025-06-01,Limpieza,
-2025-07-01,Limpieza,
-2025-08-01,Limpieza,
-2025-09-01,Limpieza,
-2025-10-01,Limpieza,
-2025-11-01,Limpieza,
-2025-12-01,Limpieza,1965.0
-2022-01-01,Cuidado Personal,206.0
-2022-02-01,Cuidado Personal,
-2022-03-01,Cuidado Personal,
-2022-04-01,Cuidado Personal,253.0
-2022-05-01,Cuidado Personal,
-2022-06-01,Cuidado Personal,244.0
-2022-07-01,Cuidado Personal,
-2022-08-01,Cuidado Personal,193.0
-2022-09-01,Cuidado Personal,
-2022-10-01,Cuidado Personal,186.0
-2022-11-01,Cuidado Personal,990.0
-2022-12-01,Cuidado Personal,
-2023-01-01,Cuidado Personal,
-2023-02-01,Cuidado Personal,269.0
-2023-03-01,Cuidado Personal,
-2023-04-01,Cuidado Personal,
-2023-05-01,Cuidado Personal,245.0
-2023-06-01,Cuidado Personal,1190.0
-2023-07-01,Cuidado Personal,
-2023-08-01,Cuidado Personal,1025.0
-2023-09-01,Cuidado Personal,1105.0
-2023-10-01,Cuidado Personal,
-2023-11-01,Cuidado Personal,
-2023-12-01,Cuidado Personal,286.0
-2024-01-01,Cuidado Personal,238.0
-2024-02-01,Cuidado Personal,
-2024-03-01,Cuidado Personal,260.0
-2024-04-01,Cuidado Personal,
+2024-04-02,,15.0
+2024-04-03,Bebidas,15.0
+2024-04-04,Bebidas,15.0
+2024-04-05,Bebidas,16.0
+2024-04-06,Bebidas,18.0
+2024-04-07,Bebidas,16.0
+2024-04-08,Bebidas,65.0
+2024-04-09,Bebidas,15.0
+2024-04-10,Bebidas,16.0
+2024-04-11,Bebidas,16.0
+2024-04-12,Bebidas,14.0
+2024-04-13,Bebidas,80.0
+2024-04-14,Bebidas,16.0
+2024-04-15,Bebidas,18.0
+2024-04-16,Bebidas,14.0
+2024-04-17,Bebidas,14.0
+2024-04-18,Bebidas,15.0
+2024-04-19,Bebidas,14.0
+2024-04-20,Bebidas,14.0
+2024-04-21,Bebidas,60.0
+2024-04-22,Bebidas,
+2024-04-23,Bebidas,15.0
+2024-04-24,Bebidas,14.0
+2024-04-25,Bebidas,17.0
+2024-04-26,Bebidas,15.0
+2024-04-27,Bebidas,16.0
+2024-04-28,Bebidas,15.0
+2024-04-29,Bebidas,16.0
+2024-04-30,,15.0
+2024-05-01,Bebidas,16.0
+2024-05-02,Bebidas,14.0
+2024-05-03,Bebidas,15.0
+2024-05-04,Bebidas,15.0
+2024-05-05,Bebidas,14.0
+2024-05-06,Bebidas,15.0
+2024-05-07,Bebidas,17.0
+2024-05-08,Bebidas,14.0
+2024-05-09,Bebidas,15.0
+2024-05-10,Bebidas,16.0
+2024-05-11,Bebidas,16.0
+2024-05-12,Bebidas,14.0
+2024-05-13,Bebidas,12.0
+2024-05-14,,15.0
+2024-05-15,Bebidas,12.0
+2024-05-16,Bebidas,16.0
+2024-05-17,Bebidas,14.0
+2024-05-18,,15.0
+2024-05-19,Bebidas,13.0
+2024-05-20,Bebidas,13.0
+2024-05-21,Bebidas,14.0
+2024-05-22,Bebidas,14.0
+2024-05-23,Bebidas,14.0
+2024-05-24,Bebidas,14.0
+2024-05-25,Bebidas,18.0
+2024-05-26,Bebidas,15.0
+2024-05-27,Bebidas,15.0
+2024-05-28,Bebidas,15.0
+2024-05-29,Bebidas,16.0
+2024-05-30,Bebidas,14.0
+2024-05-31,Bebidas,12.0
+2024-06-01,Bebidas,14.0
+2024-06-02,Bebidas,15.0
+2024-06-03,Bebidas,
+2024-06-04,Bebidas,14.0
+2024-06-05,Bebidas,13.0
+2024-06-06,Bebidas,16.0
+2024-06-07,Bebidas,
+2024-06-08,Bebidas,15.0
+2024-06-09,Bebidas,15.0
+2024-06-10,Bebidas,14.0
+2024-06-11,Bebidas,14.0
+2024-06-12,Bebidas,13.0
+2024-06-13,Bebidas,12.0
+2024-06-14,Bebidas,14.0
+2024-06-15,Bebidas,14.0
+2024-06-16,Bebidas,15.0
+2024-06-17,Bebidas,16.0
+2024-06-18,Bebidas,16.0
+2024-06-19,Bebidas,13.0
+2024-06-20,Bebidas,14.0
+2024-06-21,Bebidas,15.0
+2024-06-22,Bebidas,17.0
+2024-06-23,Bebidas,16.0
+2024-06-24,Bebidas,15.0
+2024-06-25,Bebidas,14.0
+2024-06-26,Bebidas,13.0
+2024-06-27,Bebidas,15.0
+2024-06-28,Bebidas,13.0
+2024-06-29,Bebidas,14.0
+2024-06-30,Bebidas,14.0
+2024-07-01,Bebidas,14.0
+2024-07-02,Bebidas,12.0
+2024-07-03,Bebidas,10.0
+2024-07-04,Bebidas,13.0
+2024-07-05,Bebidas,12.0
+2024-07-06,Bebidas,13.0
+2024-07-07,Bebidas,13.0
+2024-07-08,Bebidas,12.0
+2024-07-09,Bebidas,13.0
+2024-07-10,Bebidas,11.0
+2024-07-11,Bebidas,12.0
+2024-07-12,Bebidas,13.0
+2024-07-13,Bebidas,12.0
+2024-07-14,Bebidas,11.0
+2024-07-15,Bebidas,13.0
+2024-07-16,Bebidas,70.0
+2024-07-17,Bebidas,13.0
+2024-07-18,Bebidas,11.0
+2024-07-19,Bebidas,13.0
+2024-07-20,Bebidas,
+2024-07-21,Bebidas,13.0
+2024-07-22,Bebidas,60.0
+2024-07-23,Bebidas,12.0
+2024-07-24,,12.0
+2024-07-25,Bebidas,12.0
+2024-07-26,Bebidas,12.0
+2024-07-27,Bebidas,13.0
+2024-07-28,Bebidas,12.0
+2024-07-29,Bebidas,14.0
+2024-07-30,Bebidas,13.0
+2024-07-31,Bebidas,12.0
+2024-08-01,Bebidas,11.0
+2024-08-02,Bebidas,10.0
+2024-08-03,,12.0
+2024-08-04,Bebidas,
+2024-08-05,Bebidas,10.0
+2024-08-06,Bebidas,11.0
+2024-08-07,Bebidas,11.0
+2024-08-08,Bebidas,13.0
+2024-08-09,Bebidas,10.0
+2024-08-10,,50.0
+2024-08-11,Bebidas,13.0
+2024-08-12,Bebidas,13.0
+2024-08-13,Bebidas,11.0
+2024-08-14,Bebidas,11.0
+2024-08-15,Bebidas,12.0
+2024-08-16,Bebidas,10.0
+2024-08-17,Bebidas,10.0
+2024-08-18,Bebidas,11.0
+2024-08-19,Bebidas,13.0
+2024-08-20,Bebidas,
+2024-08-21,Bebidas,12.0
+2024-08-22,Bebidas,13.0
+2024-08-23,,14.0
+2024-08-24,Bebidas,
+2024-08-25,Bebidas,12.0
+2024-08-26,Bebidas,70.0
+2024-08-27,Bebidas,10.0
+2024-08-28,Bebidas,13.0
+2024-08-29,Bebidas,11.0
+2024-08-30,Bebidas,12.0
+2024-08-31,Bebidas,12.0
+2024-09-01,,
+2024-09-02,Bebidas,11.0
+2024-09-03,Bebidas,12.0
+2024-09-04,,12.0
+2024-09-05,Bebidas,11.0
+2024-09-06,Bebidas,12.0
+2024-09-07,Bebidas,12.0
+2024-09-08,Bebidas,11.0
+2024-09-09,Bebidas,12.0
+2024-09-10,Bebidas,12.0
+2024-09-11,Bebidas,14.0
+2024-09-12,Bebidas,11.0
+2024-09-13,Bebidas,11.0
+2024-09-14,Bebidas,12.0
+2024-09-15,Bebidas,12.0
+2024-09-16,Bebidas,11.0
+2024-09-17,Bebidas,11.0
+2024-09-18,Bebidas,12.0
+2024-09-19,Bebidas,11.0
+2024-09-20,Bebidas,11.0
+2024-09-21,Bebidas,
+2024-09-22,Bebidas,12.0
+2024-09-23,Bebidas,55.0
+2024-09-24,Bebidas,10.0
+2024-09-25,Bebidas,10.0
+2024-09-26,Bebidas,10.0
+2024-09-27,Bebidas,10.0
+2024-09-28,Bebidas,11.0
+2024-09-29,Bebidas,10.0
+2024-09-30,Bebidas,11.0
+2024-10-01,Bebidas,10.0
+2024-10-02,Bebidas,10.0
+2024-10-03,Bebidas,12.0
+2024-10-04,Bebidas,11.0
+2024-10-05,Bebidas,11.0
+2024-10-06,Bebidas,10.0
+2024-10-07,Bebidas,10.0
+2024-10-08,Bebidas,11.0
+2024-10-09,,55.0
+2024-10-10,Bebidas,
+2024-10-11,Bebidas,
+2024-10-12,Bebidas,
+2024-10-13,Bebidas,11.0
+2024-10-14,Bebidas,60.0
+2024-10-15,Bebidas,11.0
+2024-10-16,Bebidas,13.0
+2024-10-17,Bebidas,10.0
+2024-10-18,Bebidas,
+2024-10-19,Bebidas,11.0
+2024-10-20,Bebidas,11.0
+2024-10-21,Bebidas,11.0
+2024-10-22,Bebidas,11.0
+2024-10-23,Bebidas,12.0
+2024-10-24,Bebidas,12.0
+2024-10-25,Bebidas,11.0
+2024-10-26,Bebidas,60.0
+2024-10-27,Bebidas,10.0
+2024-10-28,Bebidas,12.0
+2024-10-29,Bebidas,10.0
+2024-10-30,Bebidas,
+2024-10-31,Bebidas,13.0
+2024-11-01,Bebidas,11.0
+2024-11-02,Bebidas,10.0
+2024-11-03,Bebidas,11.0
+2024-11-04,Bebidas,13.0
+2024-11-05,Bebidas,12.0
+2024-11-06,Bebidas,12.0
+2024-11-07,Bebidas,13.0
+2024-11-08,Bebidas,12.0
+2024-11-09,Bebidas,65.0
+2024-11-10,Bebidas,12.0
+2024-11-11,Bebidas,13.0
+2024-11-12,Bebidas,12.0
+2024-11-13,Bebidas,12.0
+2024-11-14,,11.0
+2024-11-15,,11.0
+2024-11-16,Bebidas,13.0
+2024-11-17,Bebidas,
+2024-11-18,Bebidas,12.0
+2024-11-19,Bebidas,12.0
+2024-11-20,Bebidas,11.0
+2024-11-21,,12.0
+2024-11-22,Bebidas,13.0
+2024-11-23,Bebidas,12.0
+2024-11-24,Bebidas,10.0
+2024-11-25,Bebidas,11.0
+2024-11-26,Bebidas,13.0
+2024-11-27,Bebidas,11.0
+2024-11-28,Bebidas,10.0
+2024-11-29,Bebidas,13.0
+2024-11-30,Bebidas,12.0
+2024-12-01,Bebidas,15.0
+2024-12-02,Bebidas,14.0
+2024-12-03,Bebidas,16.0
+2024-12-04,Bebidas,14.0
+2024-12-05,Bebidas,
+2024-12-06,Bebidas,16.0
+2024-12-07,Bebidas,15.0
+2024-12-08,Bebidas,15.0
+2024-12-09,,15.0
+2024-12-10,Bebidas,16.0
+2024-12-11,Bebidas,14.0
+2024-12-12,Bebidas,13.0
+2024-12-13,Bebidas,16.0
+2024-12-14,Bebidas,16.0
+2024-12-15,Bebidas,15.0
+2024-12-16,Bebidas,15.0
+2024-12-17,Bebidas,15.0
+2024-12-18,Bebidas,16.0
+2024-12-19,Bebidas,15.0
+2024-12-20,Bebidas,14.0
+2024-12-21,Bebidas,75.0
+2024-12-22,Bebidas,17.0
+2024-12-23,Bebidas,13.0
+2024-12-24,Bebidas,15.0
+2024-12-25,,13.0
+2024-12-26,Bebidas,15.0
+2024-12-27,Bebidas,
+2024-12-28,Bebidas,13.0
+2024-12-29,Bebidas,15.0
+2024-12-30,Bebidas,14.0
+2024-12-31,Bebidas,13.0
+2025-01-01,Bebidas,14.0
+2025-01-02,Bebidas,14.0
+2025-01-03,Bebidas,15.0
+2025-01-04,Bebidas,13.0
+2025-01-05,Bebidas,13.0
+2025-01-06,Bebidas,14.0
+2025-01-07,Bebidas,15.0
+2025-01-08,Bebidas,
+2025-01-09,Bebidas,12.0
+2025-01-10,Bebidas,13.0
+2025-01-11,Bebidas,13.0
+2025-01-12,Bebidas,11.0
+2025-01-13,Bebidas,13.0
+2025-01-14,,75.0
+2025-01-15,Bebidas,14.0
+2025-01-16,Bebidas,
+2025-01-17,Bebidas,13.0
+2025-01-18,Bebidas,13.0
+2025-01-19,Bebidas,13.0
+2025-01-20,Bebidas,12.0
+2025-01-21,Bebidas,60.0
+2025-01-22,Bebidas,14.0
+2025-01-23,Bebidas,14.0
+2025-01-24,Bebidas,12.0
+2025-01-25,Bebidas,14.0
+2025-01-26,Bebidas,13.0
+2025-01-27,Bebidas,13.0
+2025-01-28,Bebidas,13.0
+2025-01-29,Bebidas,14.0
+2025-01-30,Bebidas,13.0
+2025-01-31,Bebidas,14.0
+2025-02-01,Bebidas,16.0
+2025-02-02,Bebidas,16.0
+2025-02-03,Bebidas,14.0
+2025-02-04,Bebidas,18.0
+2025-02-05,Bebidas,16.0
+2025-02-06,Bebidas,16.0
+2025-02-07,Bebidas,14.0
+2025-02-08,Bebidas,14.0
+2025-02-09,Bebidas,17.0
+2025-02-10,Bebidas,16.0
+2025-02-11,Bebidas,13.0
+2025-02-12,Bebidas,85.0
+2025-02-13,Bebidas,15.0
+2025-02-14,Bebidas,17.0
+2025-02-15,Bebidas,15.0
+2025-02-16,Bebidas,16.0
+2025-02-17,Bebidas,17.0
+2025-02-18,Bebidas,14.0
+2025-02-19,Bebidas,14.0
+2025-02-20,Bebidas,15.0
+2025-02-21,Bebidas,16.0
+2025-02-22,Bebidas,14.0
+2025-02-23,Bebidas,13.0
+2025-02-24,Bebidas,80.0
+2025-02-25,Bebidas,15.0
+2025-02-26,Bebidas,15.0
+2025-02-27,Bebidas,
+2025-02-28,Bebidas,15.0
+2025-03-01,Bebidas,15.0
+2025-03-02,,16.0
+2025-03-03,Bebidas,14.0
+2025-03-04,Bebidas,17.0
+2025-03-05,Bebidas,14.0
+2025-03-06,Bebidas,14.0
+2025-03-07,Bebidas,17.0
+2025-03-08,Bebidas,15.0
+2025-03-09,Bebidas,14.0
+2025-03-10,Bebidas,15.0
+2025-03-11,Bebidas,
+2025-03-12,Bebidas,17.0
+2025-03-13,Bebidas,14.0
+2025-03-14,Bebidas,15.0
+2025-03-15,Bebidas,
+2025-03-16,Bebidas,14.0
+2025-03-17,Bebidas,15.0
+2025-03-18,Bebidas,15.0
+2025-03-19,Bebidas,16.0
+2025-03-20,Bebidas,16.0
+2025-03-21,Bebidas,14.0
+2025-03-22,Bebidas,14.0
+2025-03-23,Bebidas,
+2025-03-24,Bebidas,14.0
+2025-03-25,Bebidas,15.0
+2025-03-26,Bebidas,15.0
+2025-03-27,Bebidas,14.0
+2025-03-28,Bebidas,14.0
+2025-03-29,,16.0
+2025-03-30,Bebidas,15.0
+2025-03-31,Bebidas,17.0
+2025-04-01,Bebidas,75.0
+2025-04-02,Bebidas,16.0
+2025-04-03,Bebidas,19.0
+2025-04-04,Bebidas,14.0
+2025-04-05,,13.0
+2025-04-06,Bebidas,17.0
+2025-04-07,Bebidas,
+2025-04-08,Bebidas,15.0
+2025-04-09,Bebidas,15.0
+2025-04-10,Bebidas,16.0
+2025-04-11,Bebidas,14.0
+2025-04-12,,15.0
+2025-04-13,Bebidas,16.0
+2025-04-14,Bebidas,14.0
+2025-04-15,Bebidas,15.0
+2025-04-16,Bebidas,15.0
+2025-04-17,Bebidas,
+2025-04-18,Bebidas,15.0
+2025-04-19,Bebidas,16.0
+2025-04-20,Bebidas,15.0
+2025-04-21,Bebidas,
+2025-04-22,Bebidas,
+2025-04-23,Bebidas,15.0
+2025-04-24,Bebidas,16.0
+2025-04-25,Bebidas,17.0
+2025-04-26,Bebidas,15.0
+2025-04-27,,16.0
+2025-04-28,Bebidas,15.0
+2025-04-29,Bebidas,16.0
+2025-04-30,Bebidas,18.0
+2025-05-01,Bebidas,15.0
+2025-05-02,,13.0
+2025-05-03,Bebidas,15.0
+2025-05-04,Bebidas,16.0
+2025-05-05,Bebidas,15.0
+2025-05-06,Bebidas,16.0
+2025-05-07,Bebidas,14.0
+2025-05-08,Bebidas,13.0
+2025-05-09,Bebidas,15.0
+2025-05-10,Bebidas,65.0
+2025-05-11,Bebidas,15.0
+2025-05-12,Bebidas,
+2025-05-13,Bebidas,13.0
+2025-05-14,Bebidas,65.0
+2025-05-15,Bebidas,14.0
+2025-05-16,Bebidas,15.0
+2025-05-17,Bebidas,14.0
+2025-05-18,Bebidas,17.0
+2025-05-19,Bebidas,16.0
+2025-05-20,Bebidas,15.0
+2025-05-21,Bebidas,15.0
+2025-05-22,Bebidas,15.0
+2025-05-23,Bebidas,14.0
+2025-05-24,Bebidas,16.0
+2025-05-25,Bebidas,14.0
+2025-05-26,Bebidas,
+2025-05-27,Bebidas,80.0
+2025-05-28,Bebidas,15.0
+2025-05-29,Bebidas,15.0
+2025-05-30,Bebidas,15.0
+2025-05-31,Bebidas,12.0
+2025-06-01,Bebidas,15.0
+2025-06-02,Bebidas,14.0
+2025-06-03,Bebidas,15.0
+2025-06-04,Bebidas,15.0
+2025-06-05,Bebidas,15.0
+2025-06-06,Bebidas,13.0
+2025-06-07,Bebidas,14.0
+2025-06-08,Bebidas,15.0
+2025-06-09,Bebidas,15.0
+2025-06-10,Bebidas,15.0
+2025-06-11,Bebidas,16.0
+2025-06-12,Bebidas,13.0
+2025-06-13,Bebidas,15.0
+2025-06-14,Bebidas,16.0
+2025-06-15,Bebidas,13.0
+2025-06-16,Bebidas,15.0
+2025-06-17,Bebidas,14.0
+2025-06-18,Bebidas,14.0
+2025-06-19,Bebidas,14.0
+2025-06-20,Bebidas,14.0
+2025-06-21,Bebidas,17.0
+2025-06-22,Bebidas,13.0
+2025-06-23,Bebidas,13.0
+2025-06-24,Bebidas,13.0
+2025-06-25,Bebidas,17.0
+2025-06-26,Bebidas,14.0
+2025-06-27,Bebidas,15.0
+2025-06-28,Bebidas,14.0
+2025-06-29,Bebidas,14.0
+2025-06-30,Bebidas,14.0
+2025-07-01,Bebidas,16.0
+2025-07-02,Bebidas,15.0
+2025-07-03,Bebidas,12.0
+2025-07-04,Bebidas,14.0
+2025-07-05,Bebidas,12.0
+2025-07-06,Bebidas,11.0
+2025-07-07,Bebidas,14.0
+2025-07-08,Bebidas,14.0
+2025-07-09,,14.0
+2025-07-10,Bebidas,13.0
+2025-07-11,Bebidas,13.0
+2025-07-12,Bebidas,14.0
+2025-07-13,Bebidas,70.0
+2025-07-14,Bebidas,13.0
+2025-07-15,Bebidas,12.0
+2025-07-16,Bebidas,13.0
+2025-07-17,Bebidas,14.0
+2025-07-18,Bebidas,12.0
+2025-07-19,Bebidas,14.0
+2025-07-20,Bebidas,
+2025-07-21,,14.0
+2025-07-22,Bebidas,14.0
+2025-07-23,Bebidas,12.0
+2025-07-24,Bebidas,12.0
+2025-07-25,Bebidas,13.0
+2025-07-26,Bebidas,14.0
+2025-07-27,Bebidas,13.0
+2025-07-28,Bebidas,12.0
+2025-07-29,Bebidas,11.0
+2025-07-30,Bebidas,15.0
+2025-07-31,Bebidas,14.0
+2025-08-01,Bebidas,13.0
+2025-08-02,Bebidas,13.0
+2025-08-03,Bebidas,13.0
+2025-08-04,Bebidas,12.0
+2025-08-05,Bebidas,12.0
+2025-08-06,,12.0
+2025-08-07,Bebidas,15.0
+2025-08-08,Bebidas,13.0
+2025-08-09,Bebidas,12.0
+2025-08-10,Bebidas,13.0
+2025-08-11,Bebidas,11.0
+2025-08-12,Bebidas,14.0
+2025-08-13,Bebidas,12.0
+2025-08-14,Bebidas,13.0
+2025-08-15,Bebidas,13.0
+2025-08-16,Bebidas,13.0
+2025-08-17,Bebidas,60.0
+2025-08-18,Bebidas,60.0
+2025-08-19,Bebidas,12.0
+2025-08-20,,12.0
+2025-08-21,,12.0
+2025-08-22,Bebidas,14.0
+2025-08-23,Bebidas,12.0
+2025-08-24,Bebidas,55.0
+2025-08-25,,
+2025-08-26,Bebidas,13.0
+2025-08-27,Bebidas,13.0
+2025-08-28,Bebidas,13.0
+2025-08-29,Bebidas,12.0
+2025-08-30,,13.0
+2025-08-31,Bebidas,12.0
+2025-09-01,Bebidas,12.0
+2025-09-02,Bebidas,13.0
+2025-09-03,Bebidas,
+2025-09-04,Bebidas,11.0
+2025-09-05,Bebidas,11.0
+2025-09-06,Bebidas,12.0
+2025-09-07,Bebidas,14.0
+2025-09-08,Bebidas,10.0
+2025-09-09,Bebidas,12.0
+2025-09-10,Bebidas,11.0
+2025-09-11,Bebidas,11.0
+2025-09-12,Bebidas,12.0
+2025-09-13,Bebidas,12.0
+2025-09-14,Bebidas,11.0
+2025-09-15,Bebidas,12.0
+2025-09-16,Bebidas,
+2025-09-17,,11.0
+2025-09-18,Bebidas,13.0
+2025-09-19,Bebidas,13.0
+2025-09-20,Bebidas,13.0
+2025-09-21,Bebidas,11.0
+2025-09-22,Bebidas,12.0
+2025-09-23,Bebidas,
+2025-09-24,Bebidas,11.0
+2025-09-25,Bebidas,12.0
+2025-09-26,Bebidas,12.0
+2025-09-27,Bebidas,14.0
+2025-09-28,Bebidas,14.0
+2025-09-29,Bebidas,10.0
+2025-09-30,Bebidas,15.0
+2025-10-01,Bebidas,11.0
+2025-10-02,Bebidas,12.0
+2025-10-03,Bebidas,60.0
+2025-10-04,Bebidas,10.0
+2025-10-05,Bebidas,12.0
+2025-10-06,Bebidas,11.0
+2025-10-07,Bebidas,12.0
+2025-10-08,Bebidas,12.0
+2025-10-09,Bebidas,60.0
+2025-10-10,Bebidas,11.0
+2025-10-11,Bebidas,11.0
+2025-10-12,Bebidas,12.0
+2025-10-13,Bebidas,12.0
+2025-10-14,Bebidas,12.0
+2025-10-15,Bebidas,11.0
+2025-10-16,Bebidas,
+2025-10-17,Bebidas,11.0
+2025-10-18,Bebidas,11.0
+2025-10-19,Bebidas,12.0
+2025-10-20,Bebidas,12.0
+2025-10-21,Bebidas,11.0
+2025-10-22,Bebidas,
+2025-10-23,Bebidas,13.0
+2025-10-24,Bebidas,12.0
+2025-10-25,,55.0
+2025-10-26,Bebidas,13.0
+2025-10-27,Bebidas,55.0
+2025-10-28,Bebidas,
+2025-10-29,Bebidas,11.0
+2025-10-30,Bebidas,11.0
+2025-10-31,Bebidas,10.0
+2025-11-01,Bebidas,13.0
+2025-11-02,Bebidas,11.0
+2025-11-03,Bebidas,15.0
+2025-11-04,Bebidas,
+2025-11-05,Bebidas,11.0
+2025-11-06,Bebidas,13.0
+2025-11-07,Bebidas,14.0
+2025-11-08,Bebidas,12.0
+2025-11-09,Bebidas,13.0
+2025-11-10,Bebidas,10.0
+2025-11-11,Bebidas,11.0
+2025-11-12,Bebidas,11.0
+2025-11-13,Bebidas,10.0
+2025-11-14,Bebidas,12.0
+2025-11-15,Bebidas,10.0
+2025-11-16,,11.0
+2025-11-17,,12.0
+2025-11-18,Bebidas,11.0
+2025-11-19,Bebidas,12.0
+2025-11-20,Bebidas,12.0
+2025-11-21,Bebidas,13.0
+2025-11-22,,13.0
+2025-11-23,Bebidas,13.0
+2025-11-24,Bebidas,12.0
+2025-11-25,Bebidas,12.0
+2025-11-26,Bebidas,13.0
+2025-11-27,Bebidas,
+2025-11-28,,12.0
+2025-11-29,Bebidas,12.0
+2025-11-30,Bebidas,11.0
+2025-12-01,Bebidas,80.0
+2025-12-02,Bebidas,15.0
+2025-12-03,Bebidas,15.0
+2025-12-04,Bebidas,15.0
+2025-12-05,Bebidas,14.0
+2025-12-06,Bebidas,17.0
+2025-12-07,Bebidas,16.0
+2025-12-08,Bebidas,14.0
+2025-12-09,Bebidas,17.0
+2025-12-10,Bebidas,15.0
+2025-12-11,Bebidas,14.0
+2025-12-12,Bebidas,17.0
+2025-12-13,Bebidas,15.0
+2025-12-14,Bebidas,15.0
+2025-12-15,Bebidas,16.0
+2025-12-16,Bebidas,17.0
+2025-12-17,Bebidas,
+2025-12-18,Bebidas,14.0
+2025-12-19,Bebidas,80.0
+2025-12-20,Bebidas,15.0
+2025-12-21,Bebidas,18.0
+2025-12-22,Bebidas,16.0
+2025-12-23,Bebidas,13.0
+2025-12-24,Bebidas,16.0
+2025-12-25,Bebidas,18.0
+2025-12-26,Bebidas,90.0
+2025-12-27,Bebidas,18.0
+2025-12-28,Bebidas,14.0
+2025-12-29,Bebidas,17.0
+2025-12-30,Bebidas,15.0
+2025-12-31,Bebidas,16.0
+2022-01-01,Limpieza,8.0
+2022-01-02,Limpieza,9.0
+2022-01-03,Limpieza,9.0
+2022-01-04,Limpieza,10.0
+2022-01-05,Limpieza,
+2022-01-06,Limpieza,9.0
+2022-01-07,Limpieza,8.0
+2022-01-08,Limpieza,9.0
+2022-01-09,Limpieza,9.0
+2022-01-10,Limpieza,10.0
+2022-01-11,Limpieza,10.0
+2022-01-12,Limpieza,10.0
+2022-01-13,Limpieza,9.0
+2022-01-14,Limpieza,7.0
+2022-01-15,Limpieza,8.0
+2022-01-16,Limpieza,10.0
+2022-01-17,Limpieza,9.0
+2022-01-18,Limpieza,9.0
+2022-01-19,Limpieza,10.0
+2022-01-20,,10.0
+2022-01-21,Limpieza,9.0
+2022-01-22,Limpieza,9.0
+2022-01-23,Limpieza,9.0
+2022-01-24,Limpieza,9.0
+2022-01-25,Limpieza,10.0
+2022-01-26,Limpieza,9.0
+2022-01-27,Limpieza,10.0
+2022-01-28,Limpieza,10.0
+2022-01-29,Limpieza,8.0
+2022-01-30,Limpieza,10.0
+2022-01-31,Limpieza,9.0
+2022-02-01,Limpieza,9.0
+2022-02-02,Limpieza,9.0
+2022-02-03,Limpieza,10.0
+2022-02-04,Limpieza,11.0
+2022-02-05,Limpieza,11.0
+2022-02-06,Limpieza,
+2022-02-07,Limpieza,13.0
+2022-02-08,Limpieza,10.0
+2022-02-09,,11.0
+2022-02-10,Limpieza,11.0
+2022-02-11,,10.0
+2022-02-12,Limpieza,11.0
+2022-02-13,Limpieza,9.0
+2022-02-14,Limpieza,12.0
+2022-02-15,Limpieza,10.0
+2022-02-16,Limpieza,13.0
+2022-02-17,Limpieza,11.0
+2022-02-18,Limpieza,12.0
+2022-02-19,Limpieza,55.0
+2022-02-20,Limpieza,11.0
+2022-02-21,Limpieza,10.0
+2022-02-22,Limpieza,11.0
+2022-02-23,Limpieza,55.0
+2022-02-24,Limpieza,10.0
+2022-02-25,Limpieza,11.0
+2022-02-26,Limpieza,10.0
+2022-02-27,Limpieza,13.0
+2022-02-28,Limpieza,
+2022-03-01,Limpieza,12.0
+2022-03-02,Limpieza,10.0
+2022-03-03,Limpieza,11.0
+2022-03-04,Limpieza,9.0
+2022-03-05,,10.0
+2022-03-06,Limpieza,10.0
+2022-03-07,Limpieza,12.0
+2022-03-08,Limpieza,10.0
+2022-03-09,Limpieza,11.0
+2022-03-10,Limpieza,11.0
+2022-03-11,Limpieza,12.0
+2022-03-12,Limpieza,10.0
+2022-03-13,Limpieza,12.0
+2022-03-14,Limpieza,10.0
+2022-03-15,Limpieza,10.0
+2022-03-16,Limpieza,9.0
+2022-03-17,Limpieza,
+2022-03-18,Limpieza,11.0
+2022-03-19,Limpieza,50.0
+2022-03-20,Limpieza,55.0
+2022-03-21,Limpieza,55.0
+2022-03-22,Limpieza,
+2022-03-23,Limpieza,9.0
+2022-03-24,Limpieza,50.0
+2022-03-25,Limpieza,10.0
+2022-03-26,Limpieza,9.0
+2022-03-27,Limpieza,11.0
+2022-03-28,,10.0
+2022-03-29,Limpieza,11.0
+2022-03-30,Limpieza,12.0
+2022-03-31,Limpieza,10.0
+2022-04-01,Limpieza,11.0
+2022-04-02,Limpieza,11.0
+2022-04-03,Limpieza,12.0
+2022-04-04,Limpieza,10.0
+2022-04-05,Limpieza,10.0
+2022-04-06,Limpieza,12.0
+2022-04-07,Limpieza,11.0
+2022-04-08,Limpieza,9.0
+2022-04-09,Limpieza,10.0
+2022-04-10,Limpieza,12.0
+2022-04-11,Limpieza,11.0
+2022-04-12,Limpieza,10.0
+2022-04-13,Limpieza,11.0
+2022-04-14,Limpieza,11.0
+2022-04-15,Limpieza,12.0
+2022-04-16,Limpieza,10.0
+2022-04-17,Limpieza,10.0
+2022-04-18,Limpieza,11.0
+2022-04-19,Limpieza,11.0
+2022-04-20,Limpieza,11.0
+2022-04-21,Limpieza,10.0
+2022-04-22,Limpieza,11.0
+2022-04-23,Limpieza,12.0
+2022-04-24,Limpieza,11.0
+2022-04-25,Limpieza,
+2022-04-26,Limpieza,11.0
+2022-04-27,Limpieza,10.0
+2022-04-28,Limpieza,11.0
+2022-04-29,Limpieza,12.0
+2022-04-30,Limpieza,11.0
+2022-05-01,Limpieza,10.0
+2022-05-02,Limpieza,10.0
+2022-05-03,Limpieza,11.0
+2022-05-04,Limpieza,10.0
+2022-05-05,Limpieza,11.0
+2022-05-06,Limpieza,11.0
+2022-05-07,Limpieza,11.0
+2022-05-08,Limpieza,
+2022-05-09,Limpieza,11.0
+2022-05-10,Limpieza,10.0
+2022-05-11,Limpieza,10.0
+2022-05-12,Limpieza,10.0
+2022-05-13,Limpieza,10.0
+2022-05-14,Limpieza,9.0
+2022-05-15,Limpieza,10.0
+2022-05-16,Limpieza,10.0
+2022-05-17,Limpieza,10.0
+2022-05-18,Limpieza,10.0
+2022-05-19,Limpieza,11.0
+2022-05-20,Limpieza,11.0
+2022-05-21,Limpieza,13.0
+2022-05-22,Limpieza,11.0
+2022-05-23,Limpieza,10.0
+2022-05-24,Limpieza,10.0
+2022-05-25,Limpieza,11.0
+2022-05-26,Limpieza,11.0
+2022-05-27,Limpieza,12.0
+2022-05-28,Limpieza,10.0
+2022-05-29,Limpieza,
+2022-05-30,Limpieza,11.0
+2022-05-31,Limpieza,9.0
+2022-06-01,Limpieza,11.0
+2022-06-02,Limpieza,11.0
+2022-06-03,,10.0
+2022-06-04,Limpieza,10.0
+2022-06-05,Limpieza,9.0
+2022-06-06,Limpieza,9.0
+2022-06-07,Limpieza,11.0
+2022-06-08,Limpieza,10.0
+2022-06-09,Limpieza,9.0
+2022-06-10,Limpieza,10.0
+2022-06-11,Limpieza,10.0
+2022-06-12,Limpieza,10.0
+2022-06-13,Limpieza,11.0
+2022-06-14,Limpieza,9.0
+2022-06-15,Limpieza,10.0
+2022-06-16,Limpieza,10.0
+2022-06-17,Limpieza,11.0
+2022-06-18,Limpieza,11.0
+2022-06-19,Limpieza,10.0
+2022-06-20,Limpieza,11.0
+2022-06-21,,10.0
+2022-06-22,Limpieza,12.0
+2022-06-23,Limpieza,9.0
+2022-06-24,Limpieza,11.0
+2022-06-25,Limpieza,10.0
+2022-06-26,Limpieza,12.0
+2022-06-27,Limpieza,11.0
+2022-06-28,Limpieza,9.0
+2022-06-29,Limpieza,50.0
+2022-06-30,Limpieza,55.0
+2022-07-01,,10.0
+2022-07-02,Limpieza,45.0
+2022-07-03,Limpieza,45.0
+2022-07-04,Limpieza,10.0
+2022-07-05,Limpieza,9.0
+2022-07-06,Limpieza,8.0
+2022-07-07,Limpieza,45.0
+2022-07-08,Limpieza,9.0
+2022-07-09,,10.0
+2022-07-10,Limpieza,11.0
+2022-07-11,Limpieza,10.0
+2022-07-12,Limpieza,9.0
+2022-07-13,Limpieza,10.0
+2022-07-14,Limpieza,9.0
+2022-07-15,Limpieza,
+2022-07-16,Limpieza,9.0
+2022-07-17,Limpieza,8.0
+2022-07-18,Limpieza,9.0
+2022-07-19,Limpieza,9.0
+2022-07-20,Limpieza,10.0
+2022-07-21,Limpieza,10.0
+2022-07-22,Limpieza,9.0
+2022-07-23,Limpieza,10.0
+2022-07-24,Limpieza,9.0
+2022-07-25,Limpieza,
+2022-07-26,Limpieza,9.0
+2022-07-27,Limpieza,10.0
+2022-07-28,Limpieza,
+2022-07-29,Limpieza,9.0
+2022-07-30,Limpieza,9.0
+2022-07-31,Limpieza,9.0
+2022-08-01,Limpieza,8.0
+2022-08-02,Limpieza,8.0
+2022-08-03,Limpieza,10.0
+2022-08-04,Limpieza,9.0
+2022-08-05,Limpieza,9.0
+2022-08-06,Limpieza,10.0
+2022-08-07,Limpieza,8.0
+2022-08-08,Limpieza,11.0
+2022-08-09,Limpieza,8.0
+2022-08-10,Limpieza,9.0
+2022-08-11,,8.0
+2022-08-12,Limpieza,9.0
+2022-08-13,Limpieza,9.0
+2022-08-14,Limpieza,9.0
+2022-08-15,Limpieza,10.0
+2022-08-16,Limpieza,9.0
+2022-08-17,Limpieza,9.0
+2022-08-18,Limpieza,8.0
+2022-08-19,Limpieza,9.0
+2022-08-20,Limpieza,8.0
+2022-08-21,Limpieza,8.0
+2022-08-22,Limpieza,8.0
+2022-08-23,Limpieza,11.0
+2022-08-24,Limpieza,8.0
+2022-08-25,Limpieza,8.0
+2022-08-26,,8.0
+2022-08-27,Limpieza,9.0
+2022-08-28,Limpieza,9.0
+2022-08-29,Limpieza,9.0
+2022-08-30,Limpieza,9.0
+2022-08-31,Limpieza,8.0
+2022-09-01,Limpieza,9.0
+2022-09-02,Limpieza,8.0
+2022-09-03,Limpieza,8.0
+2022-09-04,Limpieza,8.0
+2022-09-05,Limpieza,8.0
+2022-09-06,Limpieza,45.0
+2022-09-07,Limpieza,9.0
+2022-09-08,Limpieza,9.0
+2022-09-09,Limpieza,40.0
+2022-09-10,Limpieza,9.0
+2022-09-11,Limpieza,7.0
+2022-09-12,Limpieza,9.0
+2022-09-13,Limpieza,9.0
+2022-09-14,Limpieza,
+2022-09-15,Limpieza,9.0
+2022-09-16,Limpieza,8.0
+2022-09-17,Limpieza,
+2022-09-18,Limpieza,8.0
+2022-09-19,Limpieza,45.0
+2022-09-20,Limpieza,9.0
+2022-09-21,Limpieza,8.0
+2022-09-22,Limpieza,8.0
+2022-09-23,Limpieza,8.0
+2022-09-24,Limpieza,8.0
+2022-09-25,Limpieza,
+2022-09-26,Limpieza,35.0
+2022-09-27,Limpieza,8.0
+2022-09-28,Limpieza,8.0
+2022-09-29,Limpieza,8.0
+2022-09-30,Limpieza,8.0
+2022-10-01,Limpieza,9.0
+2022-10-02,,7.0
+2022-10-03,Limpieza,8.0
+2022-10-04,Limpieza,9.0
+2022-10-05,Limpieza,8.0
+2022-10-06,Limpieza,8.0
+2022-10-07,Limpieza,45.0
+2022-10-08,Limpieza,8.0
+2022-10-09,Limpieza,9.0
+2022-10-10,Limpieza,8.0
+2022-10-11,Limpieza,8.0
+2022-10-12,Limpieza,40.0
+2022-10-13,Limpieza,8.0
+2022-10-14,Limpieza,9.0
+2022-10-15,Limpieza,8.0
+2022-10-16,Limpieza,8.0
+2022-10-17,Limpieza,8.0
+2022-10-18,Limpieza,8.0
+2022-10-19,Limpieza,7.0
+2022-10-20,Limpieza,9.0
+2022-10-21,Limpieza,8.0
+2022-10-22,Limpieza,7.0
+2022-10-23,Limpieza,9.0
+2022-10-24,Limpieza,10.0
+2022-10-25,Limpieza,9.0
+2022-10-26,Limpieza,9.0
+2022-10-27,Limpieza,8.0
+2022-10-28,Limpieza,7.0
+2022-10-29,Limpieza,7.0
+2022-10-30,Limpieza,8.0
+2022-10-31,Limpieza,8.0
+2022-11-01,Limpieza,8.0
+2022-11-02,Limpieza,8.0
+2022-11-03,Limpieza,9.0
+2022-11-04,Limpieza,8.0
+2022-11-05,Limpieza,8.0
+2022-11-06,Limpieza,
+2022-11-07,Limpieza,8.0
+2022-11-08,Limpieza,9.0
+2022-11-09,Limpieza,8.0
+2022-11-10,Limpieza,9.0
+2022-11-11,,9.0
+2022-11-12,Limpieza,9.0
+2022-11-13,Limpieza,9.0
+2022-11-14,Limpieza,8.0
+2022-11-15,,9.0
+2022-11-16,Limpieza,
+2022-11-17,Limpieza,9.0
+2022-11-18,Limpieza,9.0
+2022-11-19,Limpieza,9.0
+2022-11-20,Limpieza,9.0
+2022-11-21,Limpieza,8.0
+2022-11-22,Limpieza,8.0
+2022-11-23,Limpieza,45.0
+2022-11-24,Limpieza,9.0
+2022-11-25,Limpieza,9.0
+2022-11-26,Limpieza,8.0
+2022-11-27,Limpieza,8.0
+2022-11-28,Limpieza,9.0
+2022-11-29,Limpieza,40.0
+2022-11-30,Limpieza,9.0
+2022-12-01,Limpieza,10.0
+2022-12-02,Limpieza,12.0
+2022-12-03,Limpieza,10.0
+2022-12-04,Limpieza,11.0
+2022-12-05,Limpieza,11.0
+2022-12-06,Limpieza,10.0
+2022-12-07,Limpieza,11.0
+2022-12-08,Limpieza,12.0
+2022-12-09,Limpieza,10.0
+2022-12-10,Limpieza,11.0
+2022-12-11,Limpieza,9.0
+2022-12-12,Limpieza,11.0
+2022-12-13,Limpieza,11.0
+2022-12-14,Limpieza,10.0
+2022-12-15,Limpieza,12.0
+2022-12-16,Limpieza,11.0
+2022-12-17,Limpieza,11.0
+2022-12-18,Limpieza,11.0
+2022-12-19,Limpieza,9.0
+2022-12-20,Limpieza,10.0
+2022-12-21,Limpieza,12.0
+2022-12-22,Limpieza,
+2022-12-23,Limpieza,10.0
+2022-12-24,Limpieza,11.0
+2022-12-25,Limpieza,13.0
+2022-12-26,Limpieza,12.0
+2022-12-27,Limpieza,10.0
+2022-12-28,Limpieza,12.0
+2022-12-29,Limpieza,10.0
+2022-12-30,Limpieza,12.0
+2022-12-31,Limpieza,10.0
+2023-01-01,Limpieza,10.0
+2023-01-02,Limpieza,9.0
+2023-01-03,Limpieza,9.0
+2023-01-04,Limpieza,9.0
+2023-01-05,Limpieza,10.0
+2023-01-06,Limpieza,9.0
+2023-01-07,Limpieza,10.0
+2023-01-08,Limpieza,9.0
+2023-01-09,Limpieza,50.0
+2023-01-10,,10.0
+2023-01-11,Limpieza,9.0
+2023-01-12,,9.0
+2023-01-13,Limpieza,10.0
+2023-01-14,Limpieza,10.0
+2023-01-15,Limpieza,11.0
+2023-01-16,Limpieza,10.0
+2023-01-17,Limpieza,10.0
+2023-01-18,Limpieza,12.0
+2023-01-19,Limpieza,10.0
+2023-01-20,Limpieza,10.0
+2023-01-21,Limpieza,10.0
+2023-01-22,Limpieza,9.0
+2023-01-23,Limpieza,9.0
+2023-01-24,,9.0
+2023-01-25,Limpieza,10.0
+2023-01-26,Limpieza,9.0
+2023-01-27,Limpieza,10.0
+2023-01-28,Limpieza,10.0
+2023-01-29,Limpieza,10.0
+2023-01-30,Limpieza,9.0
+2023-01-31,Limpieza,9.0
+2023-02-01,Limpieza,
+2023-02-02,Limpieza,12.0
+2023-02-03,Limpieza,10.0
+2023-02-04,Limpieza,11.0
+2023-02-05,Limpieza,11.0
+2023-02-06,Limpieza,12.0
+2023-02-07,Limpieza,12.0
+2023-02-08,Limpieza,12.0
+2023-02-09,Limpieza,12.0
+2023-02-10,Limpieza,11.0
+2023-02-11,Limpieza,11.0
+2023-02-12,,55.0
+2023-02-13,,11.0
+2023-02-14,Limpieza,11.0
+2023-02-15,Limpieza,10.0
+2023-02-16,Limpieza,11.0
+2023-02-17,Limpieza,11.0
+2023-02-18,Limpieza,11.0
+2023-02-19,Limpieza,11.0
+2023-02-20,Limpieza,12.0
+2023-02-21,Limpieza,10.0
+2023-02-22,Limpieza,10.0
+2023-02-23,Limpieza,11.0
+2023-02-24,Limpieza,12.0
+2023-02-25,Limpieza,13.0
+2023-02-26,Limpieza,12.0
+2023-02-27,Limpieza,10.0
+2023-02-28,Limpieza,11.0
+2023-03-01,Limpieza,11.0
+2023-03-02,Limpieza,11.0
+2023-03-03,Limpieza,11.0
+2023-03-04,Limpieza,10.0
+2023-03-05,Limpieza,11.0
+2023-03-06,Limpieza,11.0
+2023-03-07,Limpieza,12.0
+2023-03-08,Limpieza,10.0
+2023-03-09,Limpieza,10.0
+2023-03-10,Limpieza,9.0
+2023-03-11,Limpieza,10.0
+2023-03-12,Limpieza,10.0
+2023-03-13,Limpieza,10.0
+2023-03-14,Limpieza,11.0
+2023-03-15,Limpieza,11.0
+2023-03-16,,9.0
+2023-03-17,Limpieza,11.0
+2023-03-18,Limpieza,10.0
+2023-03-19,Limpieza,11.0
+2023-03-20,Limpieza,10.0
+2023-03-21,Limpieza,11.0
+2023-03-22,Limpieza,11.0
+2023-03-23,Limpieza,11.0
+2023-03-24,Limpieza,11.0
+2023-03-25,Limpieza,11.0
+2023-03-26,Limpieza,10.0
+2023-03-27,Limpieza,10.0
+2023-03-28,Limpieza,10.0
+2023-03-29,Limpieza,11.0
+2023-03-30,Limpieza,10.0
+2023-03-31,Limpieza,11.0
+2023-04-01,,11.0
+2023-04-02,Limpieza,11.0
+2023-04-03,Limpieza,
+2023-04-04,Limpieza,12.0
+2023-04-05,Limpieza,12.0
+2023-04-06,Limpieza,65.0
+2023-04-07,Limpieza,11.0
+2023-04-08,Limpieza,11.0
+2023-04-09,Limpieza,12.0
+2023-04-10,Limpieza,11.0
+2023-04-11,Limpieza,11.0
+2023-04-12,Limpieza,
+2023-04-13,Limpieza,
+2023-04-14,,10.0
+2023-04-15,Limpieza,10.0
+2023-04-16,Limpieza,11.0
+2023-04-17,Limpieza,10.0
+2023-04-18,,12.0
+2023-04-19,Limpieza,12.0
+2023-04-20,Limpieza,11.0
+2023-04-21,Limpieza,11.0
+2023-04-22,Limpieza,10.0
+2023-04-23,Limpieza,11.0
+2023-04-24,Limpieza,60.0
+2023-04-25,Limpieza,12.0
+2023-04-26,Limpieza,11.0
+2023-04-27,Limpieza,12.0
+2023-04-28,Limpieza,10.0
+2023-04-29,Limpieza,10.0
+2023-04-30,Limpieza,12.0
+2023-05-01,Limpieza,12.0
+2023-05-02,,11.0
+2023-05-03,Limpieza,11.0
+2023-05-04,,9.0
+2023-05-05,Limpieza,9.0
+2023-05-06,Limpieza,11.0
+2023-05-07,Limpieza,11.0
+2023-05-08,Limpieza,10.0
+2023-05-09,Limpieza,11.0
+2023-05-10,Limpieza,11.0
+2023-05-11,,12.0
+2023-05-12,Limpieza,11.0
+2023-05-13,Limpieza,12.0
+2023-05-14,Limpieza,11.0
+2023-05-15,Limpieza,11.0
+2023-05-16,Limpieza,12.0
+2023-05-17,Limpieza,10.0
+2023-05-18,Limpieza,14.0
+2023-05-19,Limpieza,11.0
+2023-05-20,Limpieza,11.0
+2023-05-21,Limpieza,11.0
+2023-05-22,,13.0
+2023-05-23,Limpieza,12.0
+2023-05-24,Limpieza,10.0
+2023-05-25,Limpieza,12.0
+2023-05-26,,11.0
+2023-05-27,Limpieza,11.0
+2023-05-28,Limpieza,10.0
+2023-05-29,Limpieza,11.0
+2023-05-30,,10.0
+2023-05-31,Limpieza,11.0
+2023-06-01,Limpieza,10.0
+2023-06-02,Limpieza,12.0
+2023-06-03,,13.0
+2023-06-04,Limpieza,
+2023-06-05,Limpieza,11.0
+2023-06-06,Limpieza,10.0
+2023-06-07,Limpieza,12.0
+2023-06-08,Limpieza,10.0
+2023-06-09,Limpieza,10.0
+2023-06-10,Limpieza,12.0
+2023-06-11,Limpieza,10.0
+2023-06-12,Limpieza,11.0
+2023-06-13,Limpieza,9.0
+2023-06-14,Limpieza,11.0
+2023-06-15,Limpieza,13.0
+2023-06-16,Limpieza,11.0
+2023-06-17,Limpieza,12.0
+2023-06-18,Limpieza,50.0
+2023-06-19,Limpieza,11.0
+2023-06-20,Limpieza,10.0
+2023-06-21,,11.0
+2023-06-22,Limpieza,11.0
+2023-06-23,,11.0
+2023-06-24,Limpieza,10.0
+2023-06-25,Limpieza,10.0
+2023-06-26,Limpieza,10.0
+2023-06-27,Limpieza,11.0
+2023-06-28,Limpieza,13.0
+2023-06-29,Limpieza,12.0
+2023-06-30,Limpieza,9.0
+2023-07-01,Limpieza,11.0
+2023-07-02,Limpieza,10.0
+2023-07-03,Limpieza,45.0
+2023-07-04,Limpieza,9.0
+2023-07-05,Limpieza,11.0
+2023-07-06,Limpieza,10.0
+2023-07-07,Limpieza,9.0
+2023-07-08,Limpieza,10.0
+2023-07-09,Limpieza,8.0
+2023-07-10,Limpieza,10.0
+2023-07-11,Limpieza,11.0
+2023-07-12,Limpieza,10.0
+2023-07-13,Limpieza,9.0
+2023-07-14,Limpieza,10.0
+2023-07-15,,10.0
+2023-07-16,Limpieza,
+2023-07-17,Limpieza,10.0
+2023-07-18,Limpieza,11.0
+2023-07-19,Limpieza,50.0
+2023-07-20,Limpieza,10.0
+2023-07-21,Limpieza,10.0
+2023-07-22,Limpieza,10.0
+2023-07-23,Limpieza,9.0
+2023-07-24,Limpieza,9.0
+2023-07-25,Limpieza,9.0
+2023-07-26,Limpieza,10.0
+2023-07-27,Limpieza,11.0
+2023-07-28,Limpieza,10.0
+2023-07-29,Limpieza,10.0
+2023-07-30,Limpieza,11.0
+2023-07-31,Limpieza,10.0
+2023-08-01,Limpieza,9.0
+2023-08-02,Limpieza,9.0
+2023-08-03,Limpieza,10.0
+2023-08-04,,9.0
+2023-08-05,Limpieza,8.0
+2023-08-06,Limpieza,9.0
+2023-08-07,Limpieza,50.0
+2023-08-08,Limpieza,9.0
+2023-08-09,Limpieza,9.0
+2023-08-10,Limpieza,9.0
+2023-08-11,Limpieza,8.0
+2023-08-12,Limpieza,9.0
+2023-08-13,Limpieza,8.0
+2023-08-14,Limpieza,9.0
+2023-08-15,Limpieza,10.0
+2023-08-16,Limpieza,9.0
+2023-08-17,Limpieza,9.0
+2023-08-18,Limpieza,45.0
+2023-08-19,Limpieza,9.0
+2023-08-20,Limpieza,9.0
+2023-08-21,Limpieza,9.0
+2023-08-22,Limpieza,8.0
+2023-08-23,Limpieza,9.0
+2023-08-24,Limpieza,9.0
+2023-08-25,Limpieza,8.0
+2023-08-26,Limpieza,8.0
+2023-08-27,Limpieza,10.0
+2023-08-28,Limpieza,9.0
+2023-08-29,Limpieza,8.0
+2023-08-30,Limpieza,8.0
+2023-08-31,Limpieza,9.0
+2023-09-01,Limpieza,10.0
+2023-09-02,Limpieza,
+2023-09-03,Limpieza,10.0
+2023-09-04,Limpieza,9.0
+2023-09-05,Limpieza,9.0
+2023-09-06,Limpieza,8.0
+2023-09-07,Limpieza,9.0
+2023-09-08,Limpieza,9.0
+2023-09-09,,9.0
+2023-09-10,Limpieza,8.0
+2023-09-11,Limpieza,9.0
+2023-09-12,Limpieza,9.0
+2023-09-13,Limpieza,9.0
+2023-09-14,Limpieza,9.0
+2023-09-15,Limpieza,9.0
+2023-09-16,Limpieza,8.0
+2023-09-17,Limpieza,10.0
+2023-09-18,Limpieza,10.0
+2023-09-19,Limpieza,8.0
+2023-09-20,Limpieza,9.0
+2023-09-21,Limpieza,8.0
+2023-09-22,Limpieza,
+2023-09-23,Limpieza,10.0
+2023-09-24,Limpieza,8.0
+2023-09-25,Limpieza,9.0
+2023-09-26,Limpieza,9.0
+2023-09-27,Limpieza,9.0
+2023-09-28,Limpieza,9.0
+2023-09-29,Limpieza,45.0
+2023-09-30,Limpieza,8.0
+2023-10-01,Limpieza,9.0
+2023-10-02,Limpieza,8.0
+2023-10-03,,8.0
+2023-10-04,Limpieza,8.0
+2023-10-05,Limpieza,9.0
+2023-10-06,Limpieza,10.0
+2023-10-07,Limpieza,9.0
+2023-10-08,Limpieza,8.0
+2023-10-09,Limpieza,9.0
+2023-10-10,Limpieza,9.0
+2023-10-11,Limpieza,9.0
+2023-10-12,Limpieza,9.0
+2023-10-13,Limpieza,9.0
+2023-10-14,Limpieza,8.0
+2023-10-15,Limpieza,8.0
+2023-10-16,Limpieza,7.0
+2023-10-17,Limpieza,9.0
+2023-10-18,Limpieza,8.0
+2023-10-19,Limpieza,9.0
+2023-10-20,Limpieza,7.0
+2023-10-21,Limpieza,9.0
+2023-10-22,Limpieza,50.0
+2023-10-23,Limpieza,8.0
+2023-10-24,Limpieza,8.0
+2023-10-25,Limpieza,9.0
+2023-10-26,Limpieza,10.0
+2023-10-27,Limpieza,8.0
+2023-10-28,Limpieza,
+2023-10-29,,8.0
+2023-10-30,Limpieza,
+2023-10-31,Limpieza,8.0
+2023-11-01,Limpieza,10.0
+2023-11-02,,10.0
+2023-11-03,Limpieza,45.0
+2023-11-04,Limpieza,9.0
+2023-11-05,Limpieza,11.0
+2023-11-06,Limpieza,9.0
+2023-11-07,Limpieza,
+2023-11-08,Limpieza,40.0
+2023-11-09,Limpieza,10.0
+2023-11-10,Limpieza,10.0
+2023-11-11,Limpieza,11.0
+2023-11-12,Limpieza,8.0
+2023-11-13,Limpieza,10.0
+2023-11-14,Limpieza,9.0
+2023-11-15,Limpieza,9.0
+2023-11-16,,8.0
+2023-11-17,Limpieza,10.0
+2023-11-18,Limpieza,9.0
+2023-11-19,Limpieza,
+2023-11-20,Limpieza,9.0
+2023-11-21,Limpieza,8.0
+2023-11-22,Limpieza,8.0
+2023-11-23,Limpieza,9.0
+2023-11-24,Limpieza,8.0
+2023-11-25,Limpieza,9.0
+2023-11-26,Limpieza,10.0
+2023-11-27,Limpieza,8.0
+2023-11-28,Limpieza,9.0
+2023-11-29,Limpieza,9.0
+2023-11-30,Limpieza,9.0
+2023-12-01,Limpieza,11.0
+2023-12-02,Limpieza,
+2023-12-03,Limpieza,12.0
+2023-12-04,Limpieza,
+2023-12-05,Limpieza,13.0
+2023-12-06,Limpieza,55.0
+2023-12-07,Limpieza,11.0
+2023-12-08,Limpieza,13.0
+2023-12-09,,12.0
+2023-12-10,Limpieza,12.0
+2023-12-11,Limpieza,13.0
+2023-12-12,Limpieza,11.0
+2023-12-13,Limpieza,11.0
+2023-12-14,Limpieza,
+2023-12-15,Limpieza,10.0
+2023-12-16,Limpieza,11.0
+2023-12-17,Limpieza,13.0
+2023-12-18,Limpieza,12.0
+2023-12-19,Limpieza,10.0
+2023-12-20,Limpieza,10.0
+2023-12-21,Limpieza,13.0
+2023-12-22,,11.0
+2023-12-23,Limpieza,11.0
+2023-12-24,Limpieza,11.0
+2023-12-25,Limpieza,10.0
+2023-12-26,Limpieza,13.0
+2023-12-27,Limpieza,11.0
+2023-12-28,Limpieza,13.0
+2023-12-29,Limpieza,11.0
+2023-12-30,Limpieza,
+2023-12-31,Limpieza,12.0
+2024-01-01,Limpieza,11.0
+2024-01-02,Limpieza,10.0
+2024-01-03,Limpieza,
+2024-01-04,Limpieza,10.0
+2024-01-05,Limpieza,10.0
+2024-01-06,Limpieza,12.0
+2024-01-07,Limpieza,9.0
+2024-01-08,Limpieza,10.0
+2024-01-09,Limpieza,10.0
+2024-01-10,Limpieza,10.0
+2024-01-11,Limpieza,10.0
+2024-01-12,Limpieza,
+2024-01-13,Limpieza,10.0
+2024-01-14,Limpieza,9.0
+2024-01-15,Limpieza,10.0
+2024-01-16,Limpieza,9.0
+2024-01-17,Limpieza,9.0
+2024-01-18,Limpieza,10.0
+2024-01-19,Limpieza,10.0
+2024-01-20,Limpieza,50.0
+2024-01-21,Limpieza,10.0
+2024-01-22,Limpieza,8.0
+2024-01-23,Limpieza,9.0
+2024-01-24,Limpieza,12.0
+2024-01-25,Limpieza,9.0
+2024-01-26,Limpieza,10.0
+2024-01-27,Limpieza,9.0
+2024-01-28,Limpieza,10.0
+2024-01-29,Limpieza,9.0
+2024-01-30,Limpieza,10.0
+2024-01-31,Limpieza,10.0
+2024-02-01,,11.0
+2024-02-02,Limpieza,
+2024-02-03,Limpieza,12.0
+2024-02-04,Limpieza,10.0
+2024-02-05,Limpieza,12.0
+2024-02-06,Limpieza,14.0
+2024-02-07,Limpieza,13.0
+2024-02-08,Limpieza,12.0
+2024-02-09,,11.0
+2024-02-10,Limpieza,10.0
+2024-02-11,Limpieza,50.0
+2024-02-12,Limpieza,13.0
+2024-02-13,Limpieza,11.0
+2024-02-14,Limpieza,11.0
+2024-02-15,Limpieza,11.0
+2024-02-16,Limpieza,
+2024-02-17,Limpieza,10.0
+2024-02-18,Limpieza,11.0
+2024-02-19,Limpieza,11.0
+2024-02-20,,11.0
+2024-02-21,Limpieza,11.0
+2024-02-22,Limpieza,12.0
+2024-02-23,Limpieza,11.0
+2024-02-24,Limpieza,11.0
+2024-02-25,Limpieza,60.0
+2024-02-26,Limpieza,11.0
+2024-02-27,Limpieza,11.0
+2024-02-28,Limpieza,12.0
+2024-02-29,Limpieza,12.0
+2024-03-01,Limpieza,11.0
+2024-03-02,Limpieza,11.0
+2024-03-03,,11.0
+2024-03-04,Limpieza,11.0
+2024-03-05,Limpieza,12.0
+2024-03-06,Limpieza,12.0
+2024-03-07,Limpieza,12.0
+2024-03-08,Limpieza,12.0
+2024-03-09,Limpieza,11.0
+2024-03-10,Limpieza,12.0
+2024-03-11,Limpieza,12.0
+2024-03-12,Limpieza,12.0
+2024-03-13,Limpieza,11.0
+2024-03-14,Limpieza,13.0
+2024-03-15,Limpieza,11.0
+2024-03-16,Limpieza,12.0
+2024-03-17,Limpieza,12.0
+2024-03-18,Limpieza,11.0
+2024-03-19,Limpieza,11.0
+2024-03-20,Limpieza,12.0
+2024-03-21,Limpieza,14.0
+2024-03-22,Limpieza,11.0
+2024-03-23,Limpieza,11.0
+2024-03-24,Limpieza,11.0
+2024-03-25,Limpieza,11.0
+2024-03-26,Limpieza,13.0
+2024-03-27,Limpieza,11.0
+2024-03-28,Limpieza,11.0
+2024-03-29,Limpieza,10.0
+2024-03-30,Limpieza,11.0
+2024-03-31,Limpieza,10.0
+2024-04-01,Limpieza,13.0
+2024-04-02,Limpieza,15.0
+2024-04-03,Limpieza,12.0
+2024-04-04,Limpieza,10.0
+2024-04-05,Limpieza,13.0
+2024-04-06,Limpieza,11.0
+2024-04-07,,13.0
+2024-04-08,Limpieza,12.0
+2024-04-09,Limpieza,11.0
+2024-04-10,Limpieza,12.0
+2024-04-11,Limpieza,13.0
+2024-04-12,Limpieza,12.0
+2024-04-13,Limpieza,55.0
+2024-04-14,Limpieza,12.0
+2024-04-15,Limpieza,11.0
+2024-04-16,Limpieza,12.0
+2024-04-17,Limpieza,10.0
+2024-04-18,Limpieza,55.0
+2024-04-19,Limpieza,13.0
+2024-04-20,Limpieza,12.0
+2024-04-21,Limpieza,12.0
+2024-04-22,Limpieza,12.0
+2024-04-23,,13.0
+2024-04-24,Limpieza,13.0
+2024-04-25,Limpieza,12.0
+2024-04-26,Limpieza,13.0
+2024-04-27,Limpieza,13.0
+2024-04-28,Limpieza,11.0
+2024-04-29,Limpieza,11.0
+2024-04-30,Limpieza,12.0
+2024-05-01,Limpieza,60.0
+2024-05-02,Limpieza,12.0
+2024-05-03,Limpieza,11.0
+2024-05-04,Limpieza,11.0
+2024-05-05,Limpieza,12.0
+2024-05-06,Limpieza,11.0
+2024-05-07,Limpieza,
+2024-05-08,,12.0
+2024-05-09,,10.0
+2024-05-10,Limpieza,11.0
+2024-05-11,Limpieza,13.0
+2024-05-12,Limpieza,13.0
+2024-05-13,Limpieza,10.0
+2024-05-14,Limpieza,11.0
+2024-05-15,Limpieza,11.0
+2024-05-16,Limpieza,13.0
+2024-05-17,Limpieza,11.0
+2024-05-18,Limpieza,11.0
+2024-05-19,Limpieza,13.0
+2024-05-20,Limpieza,11.0
+2024-05-21,Limpieza,12.0
+2024-05-22,Limpieza,10.0
+2024-05-23,Limpieza,11.0
+2024-05-24,Limpieza,10.0
+2024-05-25,Limpieza,10.0
+2024-05-26,Limpieza,12.0
+2024-05-27,Limpieza,11.0
+2024-05-28,Limpieza,
+2024-05-29,Limpieza,11.0
+2024-05-30,Limpieza,11.0
+2024-05-31,Limpieza,12.0
+2024-06-01,Limpieza,12.0
+2024-06-02,Limpieza,45.0
+2024-06-03,Limpieza,10.0
+2024-06-04,Limpieza,11.0
+2024-06-05,Limpieza,11.0
+2024-06-06,Limpieza,12.0
+2024-06-07,Limpieza,11.0
+2024-06-08,Limpieza,11.0
+2024-06-09,Limpieza,11.0
+2024-06-10,Limpieza,11.0
+2024-06-11,Limpieza,12.0
+2024-06-12,Limpieza,11.0
+2024-06-13,Limpieza,11.0
+2024-06-14,Limpieza,11.0
+2024-06-15,Limpieza,13.0
+2024-06-16,Limpieza,11.0
+2024-06-17,,12.0
+2024-06-18,Limpieza,12.0
+2024-06-19,Limpieza,11.0
+2024-06-20,Limpieza,11.0
+2024-06-21,Limpieza,11.0
+2024-06-22,Limpieza,11.0
+2024-06-23,Limpieza,12.0
+2024-06-24,Limpieza,11.0
+2024-06-25,Limpieza,11.0
+2024-06-26,Limpieza,10.0
+2024-06-27,Limpieza,10.0
+2024-06-28,Limpieza,13.0
+2024-06-29,Limpieza,55.0
+2024-06-30,Limpieza,11.0
+2024-07-01,,11.0
+2024-07-02,Limpieza,10.0
+2024-07-03,Limpieza,11.0
+2024-07-04,Limpieza,10.0
+2024-07-05,Limpieza,10.0
+2024-07-06,Limpieza,10.0
+2024-07-07,Limpieza,9.0
+2024-07-08,Limpieza,10.0
+2024-07-09,Limpieza,10.0
+2024-07-10,Limpieza,12.0
+2024-07-11,Limpieza,10.0
+2024-07-12,Limpieza,8.0
+2024-07-13,Limpieza,10.0
+2024-07-14,Limpieza,13.0
+2024-07-15,Limpieza,11.0
+2024-07-16,,9.0
+2024-07-17,Limpieza,11.0
+2024-07-18,Limpieza,10.0
+2024-07-19,Limpieza,9.0
+2024-07-20,Limpieza,10.0
+2024-07-21,Limpieza,10.0
+2024-07-22,Limpieza,9.0
+2024-07-23,Limpieza,9.0
+2024-07-24,Limpieza,10.0
+2024-07-25,Limpieza,10.0
+2024-07-26,Limpieza,10.0
+2024-07-27,Limpieza,9.0
+2024-07-28,Limpieza,11.0
+2024-07-29,Limpieza,9.0
+2024-07-30,Limpieza,12.0
+2024-07-31,Limpieza,9.0
+2024-08-01,Limpieza,9.0
+2024-08-02,Limpieza,10.0
+2024-08-03,Limpieza,11.0
+2024-08-04,Limpieza,10.0
+2024-08-05,Limpieza,10.0
+2024-08-06,Limpieza,9.0
+2024-08-07,Limpieza,9.0
+2024-08-08,Limpieza,
+2024-08-09,Limpieza,9.0
+2024-08-10,Limpieza,8.0
+2024-08-11,Limpieza,10.0
+2024-08-12,Limpieza,
+2024-08-13,Limpieza,10.0
+2024-08-14,Limpieza,8.0
+2024-08-15,Limpieza,10.0
+2024-08-16,Limpieza,9.0
+2024-08-17,Limpieza,11.0
+2024-08-18,Limpieza,10.0
+2024-08-19,Limpieza,50.0
+2024-08-20,,9.0
+2024-08-21,Limpieza,9.0
+2024-08-22,Limpieza,9.0
+2024-08-23,Limpieza,9.0
+2024-08-24,Limpieza,9.0
+2024-08-25,Limpieza,9.0
+2024-08-26,,9.0
+2024-08-27,Limpieza,8.0
+2024-08-28,Limpieza,8.0
+2024-08-29,Limpieza,9.0
+2024-08-30,Limpieza,
+2024-08-31,Limpieza,8.0
+2024-09-01,Limpieza,8.0
+2024-09-02,Limpieza,11.0
+2024-09-03,Limpieza,
+2024-09-04,Limpieza,9.0
+2024-09-05,Limpieza,10.0
+2024-09-06,Limpieza,10.0
+2024-09-07,Limpieza,8.0
+2024-09-08,Limpieza,9.0
+2024-09-09,Limpieza,8.0
+2024-09-10,Limpieza,11.0
+2024-09-11,Limpieza,8.0
+2024-09-12,Limpieza,8.0
+2024-09-13,Limpieza,8.0
+2024-09-14,Limpieza,8.0
+2024-09-15,Limpieza,10.0
+2024-09-16,Limpieza,11.0
+2024-09-17,Limpieza,9.0
+2024-09-18,Limpieza,8.0
+2024-09-19,Limpieza,8.0
+2024-09-20,Limpieza,9.0
+2024-09-21,Limpieza,9.0
+2024-09-22,Limpieza,9.0
+2024-09-23,Limpieza,9.0
+2024-09-24,Limpieza,9.0
+2024-09-25,Limpieza,9.0
+2024-09-26,Limpieza,9.0
+2024-09-27,Limpieza,8.0
+2024-09-28,Limpieza,10.0
+2024-09-29,Limpieza,9.0
+2024-09-30,Limpieza,10.0
+2024-10-01,Limpieza,9.0
+2024-10-02,Limpieza,8.0
+2024-10-03,Limpieza,8.0
+2024-10-04,Limpieza,
+2024-10-05,Limpieza,8.0
+2024-10-06,Limpieza,9.0
+2024-10-07,Limpieza,9.0
+2024-10-08,Limpieza,9.0
+2024-10-09,Limpieza,9.0
+2024-10-10,Limpieza,9.0
+2024-10-11,Limpieza,10.0
+2024-10-12,Limpieza,9.0
+2024-10-13,Limpieza,9.0
+2024-10-14,Limpieza,10.0
+2024-10-15,Limpieza,9.0
+2024-10-16,Limpieza,8.0
+2024-10-17,,8.0
+2024-10-18,Limpieza,9.0
+2024-10-19,Limpieza,50.0
+2024-10-20,Limpieza,9.0
+2024-10-21,Limpieza,50.0
+2024-10-22,Limpieza,7.0
+2024-10-23,Limpieza,9.0
+2024-10-24,Limpieza,9.0
+2024-10-25,Limpieza,8.0
+2024-10-26,Limpieza,11.0
+2024-10-27,Limpieza,9.0
+2024-10-28,Limpieza,8.0
+2024-10-29,Limpieza,9.0
+2024-10-30,Limpieza,7.0
+2024-10-31,Limpieza,40.0
+2024-11-01,Limpieza,10.0
+2024-11-02,Limpieza,9.0
+2024-11-03,Limpieza,45.0
+2024-11-04,Limpieza,10.0
+2024-11-05,Limpieza,10.0
+2024-11-06,Limpieza,10.0
+2024-11-07,Limpieza,9.0
+2024-11-08,Limpieza,9.0
+2024-11-09,Limpieza,9.0
+2024-11-10,Limpieza,9.0
+2024-11-11,Limpieza,8.0
+2024-11-12,Limpieza,9.0
+2024-11-13,Limpieza,8.0
+2024-11-14,Limpieza,8.0
+2024-11-15,Limpieza,9.0
+2024-11-16,Limpieza,9.0
+2024-11-17,Limpieza,11.0
+2024-11-18,Limpieza,9.0
+2024-11-19,Limpieza,9.0
+2024-11-20,Limpieza,9.0
+2024-11-21,,9.0
+2024-11-22,Limpieza,10.0
+2024-11-23,Limpieza,10.0
+2024-11-24,Limpieza,9.0
+2024-11-25,Limpieza,9.0
+2024-11-26,Limpieza,9.0
+2024-11-27,Limpieza,8.0
+2024-11-28,Limpieza,9.0
+2024-11-29,Limpieza,
+2024-11-30,Limpieza,8.0
+2024-12-01,Limpieza,12.0
+2024-12-02,,13.0
+2024-12-03,Limpieza,11.0
+2024-12-04,Limpieza,
+2024-12-05,Limpieza,11.0
+2024-12-06,Limpieza,12.0
+2024-12-07,Limpieza,11.0
+2024-12-08,Limpieza,12.0
+2024-12-09,Limpieza,11.0
+2024-12-10,Limpieza,13.0
+2024-12-11,Limpieza,12.0
+2024-12-12,Limpieza,11.0
+2024-12-13,Limpieza,11.0
+2024-12-14,Limpieza,12.0
+2024-12-15,Limpieza,13.0
+2024-12-16,,12.0
+2024-12-17,Limpieza,14.0
+2024-12-18,Limpieza,13.0
+2024-12-19,Limpieza,12.0
+2024-12-20,Limpieza,12.0
+2024-12-21,Limpieza,60.0
+2024-12-22,Limpieza,11.0
+2024-12-23,Limpieza,13.0
+2024-12-24,Limpieza,12.0
+2024-12-25,Limpieza,12.0
+2024-12-26,Limpieza,13.0
+2024-12-27,Limpieza,14.0
+2024-12-28,Limpieza,12.0
+2024-12-29,Limpieza,12.0
+2024-12-30,Limpieza,13.0
+2024-12-31,Limpieza,13.0
+2025-01-01,Limpieza,10.0
+2025-01-02,Limpieza,10.0
+2025-01-03,Limpieza,
+2025-01-04,Limpieza,11.0
+2025-01-05,Limpieza,9.0
+2025-01-06,Limpieza,9.0
+2025-01-07,Limpieza,10.0
+2025-01-08,Limpieza,10.0
+2025-01-09,Limpieza,10.0
+2025-01-10,Limpieza,11.0
+2025-01-11,Limpieza,10.0
+2025-01-12,Limpieza,10.0
+2025-01-13,Limpieza,9.0
+2025-01-14,Limpieza,10.0
+2025-01-15,Limpieza,11.0
+2025-01-16,Limpieza,
+2025-01-17,Limpieza,10.0
+2025-01-18,Limpieza,10.0
+2025-01-19,,60.0
+2025-01-20,Limpieza,10.0
+2025-01-21,Limpieza,10.0
+2025-01-22,Limpieza,10.0
+2025-01-23,Limpieza,
+2025-01-24,Limpieza,10.0
+2025-01-25,Limpieza,10.0
+2025-01-26,,9.0
+2025-01-27,Limpieza,10.0
+2025-01-28,Limpieza,10.0
+2025-01-29,Limpieza,10.0
+2025-01-30,Limpieza,10.0
+2025-01-31,Limpieza,10.0
+2025-02-01,Limpieza,
+2025-02-02,Limpieza,13.0
+2025-02-03,Limpieza,12.0
+2025-02-04,Limpieza,13.0
+2025-02-05,Limpieza,12.0
+2025-02-06,Limpieza,13.0
+2025-02-07,Limpieza,13.0
+2025-02-08,Limpieza,
+2025-02-09,Limpieza,13.0
+2025-02-10,Limpieza,
+2025-02-11,Limpieza,12.0
+2025-02-12,Limpieza,13.0
+2025-02-13,Limpieza,13.0
+2025-02-14,Limpieza,12.0
+2025-02-15,Limpieza,12.0
+2025-02-16,Limpieza,13.0
+2025-02-17,Limpieza,13.0
+2025-02-18,Limpieza,12.0
+2025-02-19,Limpieza,12.0
+2025-02-20,Limpieza,12.0
+2025-02-21,Limpieza,
+2025-02-22,Limpieza,12.0
+2025-02-23,Limpieza,12.0
+2025-02-24,Limpieza,12.0
+2025-02-25,Limpieza,14.0
+2025-02-26,Limpieza,11.0
+2025-02-27,Limpieza,12.0
+2025-02-28,Limpieza,50.0
+2025-03-01,Limpieza,11.0
+2025-03-02,Limpieza,11.0
+2025-03-03,Limpieza,11.0
+2025-03-04,Limpieza,13.0
+2025-03-05,Limpieza,13.0
+2025-03-06,Limpieza,12.0
+2025-03-07,Limpieza,11.0
+2025-03-08,Limpieza,13.0
+2025-03-09,Limpieza,12.0
+2025-03-10,,11.0
+2025-03-11,Limpieza,10.0
+2025-03-12,Limpieza,11.0
+2025-03-13,Limpieza,12.0
+2025-03-14,Limpieza,14.0
+2025-03-15,Limpieza,12.0
+2025-03-16,Limpieza,11.0
+2025-03-17,Limpieza,11.0
+2025-03-18,Limpieza,12.0
+2025-03-19,Limpieza,10.0
+2025-03-20,Limpieza,12.0
+2025-03-21,Limpieza,13.0
+2025-03-22,Limpieza,12.0
+2025-03-23,Limpieza,60.0
+2025-03-24,Limpieza,12.0
+2025-03-25,Limpieza,12.0
+2025-03-26,Limpieza,11.0
+2025-03-27,Limpieza,14.0
+2025-03-28,Limpieza,11.0
+2025-03-29,Limpieza,13.0
+2025-03-30,Limpieza,10.0
+2025-03-31,Limpieza,13.0
+2025-04-01,Limpieza,14.0
+2025-04-02,Limpieza,12.0
+2025-04-03,Limpieza,13.0
+2025-04-04,Limpieza,13.0
+2025-04-05,Limpieza,12.0
+2025-04-06,Limpieza,13.0
+2025-04-07,,12.0
+2025-04-08,Limpieza,12.0
+2025-04-09,Limpieza,14.0
+2025-04-10,,13.0
+2025-04-11,Limpieza,12.0
+2025-04-12,Limpieza,12.0
+2025-04-13,Limpieza,12.0
+2025-04-14,Limpieza,13.0
+2025-04-15,Limpieza,11.0
+2025-04-16,,13.0
+2025-04-17,Limpieza,13.0
+2025-04-18,Limpieza,12.0
+2025-04-19,Limpieza,65.0
+2025-04-20,Limpieza,12.0
+2025-04-21,Limpieza,12.0
+2025-04-22,Limpieza,11.0
+2025-04-23,Limpieza,13.0
+2025-04-24,Limpieza,12.0
+2025-04-25,Limpieza,13.0
+2025-04-26,Limpieza,12.0
+2025-04-27,Limpieza,11.0
+2025-04-28,Limpieza,12.0
+2025-04-29,,14.0
+2025-04-30,Limpieza,13.0
+2025-05-01,Limpieza,11.0
+2025-05-02,Limpieza,12.0
+2025-05-03,Limpieza,12.0
+2025-05-04,Limpieza,16.0
+2025-05-05,Limpieza,12.0
+2025-05-06,Limpieza,11.0
+2025-05-07,Limpieza,
+2025-05-08,Limpieza,10.0
+2025-05-09,Limpieza,12.0
+2025-05-10,Limpieza,14.0
+2025-05-11,Limpieza,12.0
+2025-05-12,Limpieza,10.0
+2025-05-13,Limpieza,11.0
+2025-05-14,Limpieza,13.0
+2025-05-15,Limpieza,12.0
+2025-05-16,Limpieza,11.0
+2025-05-17,,11.0
+2025-05-18,Limpieza,11.0
+2025-05-19,Limpieza,12.0
+2025-05-20,Limpieza,13.0
+2025-05-21,Limpieza,13.0
+2025-05-22,Limpieza,12.0
+2025-05-23,Limpieza,11.0
+2025-05-24,Limpieza,11.0
+2025-05-25,Limpieza,
+2025-05-26,Limpieza,11.0
+2025-05-27,Limpieza,12.0
+2025-05-28,Limpieza,12.0
+2025-05-29,Limpieza,11.0
+2025-05-30,Limpieza,11.0
+2025-05-31,Limpieza,12.0
+2025-06-01,Limpieza,12.0
+2025-06-02,Limpieza,13.0
+2025-06-03,Limpieza,
+2025-06-04,,12.0
+2025-06-05,Limpieza,11.0
+2025-06-06,Limpieza,11.0
+2025-06-07,Limpieza,11.0
+2025-06-08,Limpieza,12.0
+2025-06-09,Limpieza,12.0
+2025-06-10,Limpieza,10.0
+2025-06-11,Limpieza,11.0
+2025-06-12,Limpieza,13.0
+2025-06-13,Limpieza,12.0
+2025-06-14,Limpieza,10.0
+2025-06-15,Limpieza,14.0
+2025-06-16,Limpieza,60.0
+2025-06-17,,12.0
+2025-06-18,Limpieza,12.0
+2025-06-19,,11.0
+2025-06-20,Limpieza,11.0
+2025-06-21,Limpieza,14.0
+2025-06-22,Limpieza,13.0
+2025-06-23,Limpieza,60.0
+2025-06-24,Limpieza,12.0
+2025-06-25,Limpieza,55.0
+2025-06-26,Limpieza,13.0
+2025-06-27,Limpieza,55.0
+2025-06-28,Limpieza,12.0
+2025-06-29,Limpieza,10.0
+2025-06-30,Limpieza,10.0
+2025-07-01,Limpieza,11.0
+2025-07-02,,10.0
+2025-07-03,Limpieza,9.0
+2025-07-04,,11.0
+2025-07-05,Limpieza,12.0
+2025-07-06,Limpieza,12.0
+2025-07-07,Limpieza,10.0
+2025-07-08,Limpieza,55.0
+2025-07-09,Limpieza,11.0
+2025-07-10,Limpieza,12.0
+2025-07-11,Limpieza,10.0
+2025-07-12,Limpieza,11.0
+2025-07-13,Limpieza,11.0
+2025-07-14,Limpieza,
+2025-07-15,Limpieza,10.0
+2025-07-16,Limpieza,10.0
+2025-07-17,Limpieza,
+2025-07-18,Limpieza,12.0
+2025-07-19,Limpieza,11.0
+2025-07-20,Limpieza,
+2025-07-21,Limpieza,10.0
+2025-07-22,Limpieza,12.0
+2025-07-23,Limpieza,11.0
+2025-07-24,Limpieza,14.0
+2025-07-25,Limpieza,10.0
+2025-07-26,,10.0
+2025-07-27,,11.0
+2025-07-28,Limpieza,55.0
+2025-07-29,Limpieza,12.0
+2025-07-30,Limpieza,10.0
+2025-07-31,Limpieza,11.0
+2025-08-01,Limpieza,11.0
+2025-08-02,Limpieza,
+2025-08-03,Limpieza,9.0
+2025-08-04,Limpieza,11.0
+2025-08-05,Limpieza,11.0
+2025-08-06,Limpieza,
+2025-08-07,Limpieza,10.0
+2025-08-08,Limpieza,10.0
+2025-08-09,Limpieza,10.0
+2025-08-10,,10.0
+2025-08-11,Limpieza,10.0
+2025-08-12,Limpieza,9.0
+2025-08-13,Limpieza,9.0
+2025-08-14,Limpieza,9.0
+2025-08-15,Limpieza,10.0
+2025-08-16,Limpieza,10.0
+2025-08-17,Limpieza,10.0
+2025-08-18,,10.0
+2025-08-19,Limpieza,9.0
+2025-08-20,Limpieza,11.0
+2025-08-21,Limpieza,10.0
+2025-08-22,Limpieza,9.0
+2025-08-23,Limpieza,10.0
+2025-08-24,Limpieza,8.0
+2025-08-25,Limpieza,9.0
+2025-08-26,Limpieza,11.0
+2025-08-27,Limpieza,9.0
+2025-08-28,Limpieza,11.0
+2025-08-29,Limpieza,55.0
+2025-08-30,Limpieza,10.0
+2025-08-31,Limpieza,10.0
+2025-09-01,Limpieza,10.0
+2025-09-02,Limpieza,9.0
+2025-09-03,Limpieza,50.0
+2025-09-04,Limpieza,9.0
+2025-09-05,Limpieza,9.0
+2025-09-06,Limpieza,9.0
+2025-09-07,Limpieza,50.0
+2025-09-08,Limpieza,10.0
+2025-09-09,Limpieza,9.0
+2025-09-10,Limpieza,9.0
+2025-09-11,Limpieza,9.0
+2025-09-12,Limpieza,10.0
+2025-09-13,Limpieza,11.0
+2025-09-14,Limpieza,10.0
+2025-09-15,Limpieza,9.0
+2025-09-16,,10.0
+2025-09-17,Limpieza,9.0
+2025-09-18,Limpieza,9.0
+2025-09-19,Limpieza,9.0
+2025-09-20,Limpieza,11.0
+2025-09-21,Limpieza,
+2025-09-22,Limpieza,10.0
+2025-09-23,Limpieza,9.0
+2025-09-24,Limpieza,9.0
+2025-09-25,Limpieza,
+2025-09-26,Limpieza,9.0
+2025-09-27,Limpieza,9.0
+2025-09-28,Limpieza,9.0
+2025-09-29,Limpieza,10.0
+2025-09-30,Limpieza,9.0
+2025-10-01,Limpieza,8.0
+2025-10-02,Limpieza,8.0
+2025-10-03,Limpieza,10.0
+2025-10-04,Limpieza,9.0
+2025-10-05,Limpieza,9.0
+2025-10-06,Limpieza,9.0
+2025-10-07,Limpieza,9.0
+2025-10-08,Limpieza,10.0
+2025-10-09,Limpieza,9.0
+2025-10-10,Limpieza,9.0
+2025-10-11,Limpieza,10.0
+2025-10-12,Limpieza,9.0
+2025-10-13,Limpieza,9.0
+2025-10-14,Limpieza,9.0
+2025-10-15,Limpieza,9.0
+2025-10-16,Limpieza,9.0
+2025-10-17,Limpieza,11.0
+2025-10-18,Limpieza,9.0
+2025-10-19,Limpieza,7.0
+2025-10-20,Limpieza,9.0
+2025-10-21,Limpieza,9.0
+2025-10-22,Limpieza,9.0
+2025-10-23,Limpieza,9.0
+2025-10-24,Limpieza,9.0
+2025-10-25,Limpieza,9.0
+2025-10-26,Limpieza,10.0
+2025-10-27,Limpieza,9.0
+2025-10-28,Limpieza,8.0
+2025-10-29,Limpieza,12.0
+2025-10-30,Limpieza,9.0
+2025-10-31,Limpieza,45.0
+2025-11-01,Limpieza,9.0
+2025-11-02,Limpieza,10.0
+2025-11-03,Limpieza,9.0
+2025-11-04,Limpieza,9.0
+2025-11-05,Limpieza,10.0
+2025-11-06,Limpieza,10.0
+2025-11-07,Limpieza,10.0
+2025-11-08,,8.0
+2025-11-09,Limpieza,11.0
+2025-11-10,Limpieza,9.0
+2025-11-11,Limpieza,11.0
+2025-11-12,Limpieza,10.0
+2025-11-13,Limpieza,10.0
+2025-11-14,Limpieza,9.0
+2025-11-15,Limpieza,10.0
+2025-11-16,Limpieza,9.0
+2025-11-17,Limpieza,10.0
+2025-11-18,Limpieza,9.0
+2025-11-19,Limpieza,8.0
+2025-11-20,Limpieza,11.0
+2025-11-21,Limpieza,10.0
+2025-11-22,Limpieza,9.0
+2025-11-23,Limpieza,9.0
+2025-11-24,Limpieza,10.0
+2025-11-25,Limpieza,9.0
+2025-11-26,Limpieza,
+2025-11-27,Limpieza,10.0
+2025-11-28,Limpieza,10.0
+2025-11-29,Limpieza,9.0
+2025-11-30,Limpieza,9.0
+2025-12-01,Limpieza,
+2025-12-02,Limpieza,11.0
+2025-12-03,Limpieza,11.0
+2025-12-04,Limpieza,12.0
+2025-12-05,Limpieza,13.0
+2025-12-06,Limpieza,12.0
+2025-12-07,Limpieza,
+2025-12-08,Limpieza,15.0
+2025-12-09,Limpieza,13.0
+2025-12-10,Limpieza,13.0
+2025-12-11,Limpieza,12.0
+2025-12-12,Limpieza,12.0
+2025-12-13,Limpieza,10.0
+2025-12-14,Limpieza,13.0
+2025-12-15,Limpieza,13.0
+2025-12-16,Limpieza,12.0
+2025-12-17,Limpieza,12.0
+2025-12-18,Limpieza,13.0
+2025-12-19,Limpieza,11.0
+2025-12-20,Limpieza,12.0
+2025-12-21,Limpieza,11.0
+2025-12-22,Limpieza,14.0
+2025-12-23,Limpieza,13.0
+2025-12-24,Limpieza,10.0
+2025-12-25,Limpieza,11.0
+2025-12-26,Limpieza,12.0
+2025-12-27,Limpieza,12.0
+2025-12-28,Limpieza,11.0
+2025-12-29,Limpieza,14.0
+2025-12-30,Limpieza,13.0
+2025-12-31,Limpieza,13.0
+2022-01-01,Cuidado Personal,7.0
+2022-01-02,Cuidado Personal,8.0
+2022-01-03,,7.0
+2022-01-04,Cuidado Personal,7.0
+2022-01-05,Cuidado Personal,7.0
+2022-01-06,Cuidado Personal,30.0
+2022-01-07,Cuidado Personal,8.0
+2022-01-08,Cuidado Personal,7.0
+2022-01-09,Cuidado Personal,8.0
+2022-01-10,Cuidado Personal,7.0
+2022-01-11,Cuidado Personal,7.0
+2022-01-12,Cuidado Personal,6.0
+2022-01-13,Cuidado Personal,7.0
+2022-01-14,Cuidado Personal,7.0
+2022-01-15,Cuidado Personal,7.0
+2022-01-16,Cuidado Personal,7.0
+2022-01-17,Cuidado Personal,
+2022-01-18,Cuidado Personal,7.0
+2022-01-19,Cuidado Personal,7.0
+2022-01-20,Cuidado Personal,7.0
+2022-01-21,Cuidado Personal,8.0
+2022-01-22,Cuidado Personal,7.0
+2022-01-23,Cuidado Personal,8.0
+2022-01-24,Cuidado Personal,7.0
+2022-01-25,Cuidado Personal,7.0
+2022-01-26,Cuidado Personal,
+2022-01-27,Cuidado Personal,6.0
+2022-01-28,Cuidado Personal,8.0
+2022-01-29,Cuidado Personal,7.0
+2022-01-30,Cuidado Personal,8.0
+2022-01-31,Cuidado Personal,7.0
+2022-02-01,Cuidado Personal,8.0
+2022-02-02,Cuidado Personal,8.0
+2022-02-03,Cuidado Personal,9.0
+2022-02-04,Cuidado Personal,9.0
+2022-02-05,Cuidado Personal,9.0
+2022-02-06,Cuidado Personal,9.0
+2022-02-07,Cuidado Personal,9.0
+2022-02-08,Cuidado Personal,
+2022-02-09,Cuidado Personal,8.0
+2022-02-10,Cuidado Personal,8.0
+2022-02-11,Cuidado Personal,8.0
+2022-02-12,Cuidado Personal,9.0
+2022-02-13,Cuidado Personal,9.0
+2022-02-14,Cuidado Personal,8.0
+2022-02-15,Cuidado Personal,8.0
+2022-02-16,Cuidado Personal,8.0
+2022-02-17,Cuidado Personal,8.0
+2022-02-18,Cuidado Personal,7.0
+2022-02-19,Cuidado Personal,9.0
+2022-02-20,Cuidado Personal,9.0
+2022-02-21,Cuidado Personal,10.0
+2022-02-22,Cuidado Personal,9.0
+2022-02-23,Cuidado Personal,8.0
+2022-02-24,Cuidado Personal,9.0
+2022-02-25,Cuidado Personal,40.0
+2022-02-26,Cuidado Personal,8.0
+2022-02-27,Cuidado Personal,45.0
+2022-02-28,Cuidado Personal,7.0
+2022-03-01,Cuidado Personal,8.0
+2022-03-02,Cuidado Personal,7.0
+2022-03-03,Cuidado Personal,8.0
+2022-03-04,Cuidado Personal,7.0
+2022-03-05,Cuidado Personal,8.0
+2022-03-06,Cuidado Personal,8.0
+2022-03-07,Cuidado Personal,9.0
+2022-03-08,Cuidado Personal,8.0
+2022-03-09,Cuidado Personal,40.0
+2022-03-10,Cuidado Personal,8.0
+2022-03-11,Cuidado Personal,7.0
+2022-03-12,Cuidado Personal,8.0
+2022-03-13,Cuidado Personal,8.0
+2022-03-14,Cuidado Personal,
+2022-03-15,Cuidado Personal,8.0
+2022-03-16,Cuidado Personal,8.0
+2022-03-17,Cuidado Personal,8.0
+2022-03-18,Cuidado Personal,8.0
+2022-03-19,Cuidado Personal,8.0
+2022-03-20,Cuidado Personal,8.0
+2022-03-21,Cuidado Personal,9.0
+2022-03-22,Cuidado Personal,8.0
+2022-03-23,Cuidado Personal,9.0
+2022-03-24,Cuidado Personal,8.0
+2022-03-25,Cuidado Personal,
+2022-03-26,Cuidado Personal,8.0
+2022-03-27,Cuidado Personal,10.0
+2022-03-28,Cuidado Personal,8.0
+2022-03-29,Cuidado Personal,8.0
+2022-03-30,Cuidado Personal,8.0
+2022-03-31,Cuidado Personal,9.0
+2022-04-01,Cuidado Personal,9.0
+2022-04-02,Cuidado Personal,8.0
+2022-04-03,Cuidado Personal,9.0
+2022-04-04,Cuidado Personal,9.0
+2022-04-05,Cuidado Personal,8.0
+2022-04-06,Cuidado Personal,9.0
+2022-04-07,Cuidado Personal,9.0
+2022-04-08,Cuidado Personal,9.0
+2022-04-09,Cuidado Personal,9.0
+2022-04-10,Cuidado Personal,9.0
+2022-04-11,Cuidado Personal,9.0
+2022-04-12,Cuidado Personal,9.0
+2022-04-13,Cuidado Personal,8.0
+2022-04-14,Cuidado Personal,10.0
+2022-04-15,Cuidado Personal,8.0
+2022-04-16,,9.0
+2022-04-17,Cuidado Personal,8.0
+2022-04-18,Cuidado Personal,10.0
+2022-04-19,Cuidado Personal,8.0
+2022-04-20,Cuidado Personal,8.0
+2022-04-21,Cuidado Personal,8.0
+2022-04-22,Cuidado Personal,9.0
+2022-04-23,Cuidado Personal,8.0
+2022-04-24,Cuidado Personal,8.0
+2022-04-25,Cuidado Personal,7.0
+2022-04-26,Cuidado Personal,9.0
+2022-04-27,Cuidado Personal,8.0
+2022-04-28,Cuidado Personal,8.0
+2022-04-29,Cuidado Personal,9.0
+2022-04-30,Cuidado Personal,8.0
+2022-05-01,Cuidado Personal,9.0
+2022-05-02,,
+2022-05-03,Cuidado Personal,9.0
+2022-05-04,,9.0
+2022-05-05,Cuidado Personal,8.0
+2022-05-06,Cuidado Personal,8.0
+2022-05-07,Cuidado Personal,9.0
+2022-05-08,,8.0
+2022-05-09,Cuidado Personal,8.0
+2022-05-10,Cuidado Personal,9.0
+2022-05-11,Cuidado Personal,8.0
+2022-05-12,Cuidado Personal,8.0
+2022-05-13,Cuidado Personal,9.0
+2022-05-14,Cuidado Personal,9.0
+2022-05-15,Cuidado Personal,8.0
+2022-05-16,Cuidado Personal,8.0
+2022-05-17,Cuidado Personal,7.0
+2022-05-18,Cuidado Personal,7.0
+2022-05-19,Cuidado Personal,8.0
+2022-05-20,Cuidado Personal,8.0
+2022-05-21,,8.0
+2022-05-22,Cuidado Personal,45.0
+2022-05-23,,7.0
+2022-05-24,Cuidado Personal,8.0
+2022-05-25,Cuidado Personal,8.0
+2022-05-26,Cuidado Personal,8.0
+2022-05-27,Cuidado Personal,9.0
+2022-05-28,Cuidado Personal,9.0
+2022-05-29,Cuidado Personal,8.0
+2022-05-30,Cuidado Personal,9.0
+2022-05-31,Cuidado Personal,7.0
+2022-06-01,Cuidado Personal,8.0
+2022-06-02,Cuidado Personal,8.0
+2022-06-03,Cuidado Personal,7.0
+2022-06-04,Cuidado Personal,8.0
+2022-06-05,Cuidado Personal,7.0
+2022-06-06,Cuidado Personal,8.0
+2022-06-07,Cuidado Personal,9.0
+2022-06-08,Cuidado Personal,8.0
+2022-06-09,Cuidado Personal,7.0
+2022-06-10,Cuidado Personal,7.0
+2022-06-11,Cuidado Personal,40.0
+2022-06-12,Cuidado Personal,8.0
+2022-06-13,,6.0
+2022-06-14,Cuidado Personal,9.0
+2022-06-15,Cuidado Personal,8.0
+2022-06-16,Cuidado Personal,8.0
+2022-06-17,Cuidado Personal,9.0
+2022-06-18,Cuidado Personal,8.0
+2022-06-19,Cuidado Personal,8.0
+2022-06-20,Cuidado Personal,8.0
+2022-06-21,Cuidado Personal,9.0
+2022-06-22,Cuidado Personal,9.0
+2022-06-23,Cuidado Personal,40.0
+2022-06-24,Cuidado Personal,8.0
+2022-06-25,Cuidado Personal,9.0
+2022-06-26,Cuidado Personal,7.0
+2022-06-27,Cuidado Personal,8.0
+2022-06-28,Cuidado Personal,8.0
+2022-06-29,Cuidado Personal,8.0
+2022-06-30,Cuidado Personal,8.0
+2022-07-01,Cuidado Personal,8.0
+2022-07-02,Cuidado Personal,7.0
+2022-07-03,Cuidado Personal,6.0
+2022-07-04,Cuidado Personal,7.0
+2022-07-05,Cuidado Personal,8.0
+2022-07-06,Cuidado Personal,8.0
+2022-07-07,Cuidado Personal,7.0
+2022-07-08,Cuidado Personal,8.0
+2022-07-09,Cuidado Personal,7.0
+2022-07-10,Cuidado Personal,8.0
+2022-07-11,Cuidado Personal,8.0
+2022-07-12,Cuidado Personal,35.0
+2022-07-13,Cuidado Personal,7.0
+2022-07-14,Cuidado Personal,6.0
+2022-07-15,Cuidado Personal,7.0
+2022-07-16,,
+2022-07-17,Cuidado Personal,7.0
+2022-07-18,Cuidado Personal,8.0
+2022-07-19,,7.0
+2022-07-20,Cuidado Personal,8.0
+2022-07-21,Cuidado Personal,7.0
+2022-07-22,Cuidado Personal,8.0
+2022-07-23,Cuidado Personal,8.0
+2022-07-24,Cuidado Personal,8.0
+2022-07-25,Cuidado Personal,6.0
+2022-07-26,Cuidado Personal,7.0
+2022-07-27,Cuidado Personal,8.0
+2022-07-28,Cuidado Personal,8.0
+2022-07-29,Cuidado Personal,7.0
+2022-07-30,Cuidado Personal,7.0
+2022-07-31,Cuidado Personal,8.0
+2022-08-01,Cuidado Personal,35.0
+2022-08-02,Cuidado Personal,7.0
+2022-08-03,Cuidado Personal,7.0
+2022-08-04,Cuidado Personal,7.0
+2022-08-05,Cuidado Personal,
+2022-08-06,Cuidado Personal,7.0
+2022-08-07,Cuidado Personal,7.0
+2022-08-08,Cuidado Personal,7.0
+2022-08-09,Cuidado Personal,7.0
+2022-08-10,Cuidado Personal,7.0
+2022-08-11,Cuidado Personal,7.0
+2022-08-12,Cuidado Personal,6.0
+2022-08-13,Cuidado Personal,7.0
+2022-08-14,Cuidado Personal,6.0
+2022-08-15,Cuidado Personal,7.0
+2022-08-16,Cuidado Personal,35.0
+2022-08-17,Cuidado Personal,40.0
+2022-08-18,Cuidado Personal,7.0
+2022-08-19,Cuidado Personal,6.0
+2022-08-20,Cuidado Personal,6.0
+2022-08-21,Cuidado Personal,8.0
+2022-08-22,Cuidado Personal,5.0
+2022-08-23,Cuidado Personal,6.0
+2022-08-24,Cuidado Personal,8.0
+2022-08-25,Cuidado Personal,7.0
+2022-08-26,Cuidado Personal,6.0
+2022-08-27,Cuidado Personal,7.0
+2022-08-28,Cuidado Personal,7.0
+2022-08-29,Cuidado Personal,7.0
+2022-08-30,Cuidado Personal,8.0
+2022-08-31,Cuidado Personal,7.0
+2022-09-01,Cuidado Personal,6.0
+2022-09-02,Cuidado Personal,7.0
+2022-09-03,Cuidado Personal,6.0
+2022-09-04,Cuidado Personal,6.0
+2022-09-05,Cuidado Personal,30.0
+2022-09-06,Cuidado Personal,6.0
+2022-09-07,Cuidado Personal,6.0
+2022-09-08,Cuidado Personal,6.0
+2022-09-09,Cuidado Personal,7.0
+2022-09-10,Cuidado Personal,6.0
+2022-09-11,Cuidado Personal,5.0
+2022-09-12,Cuidado Personal,6.0
+2022-09-13,Cuidado Personal,6.0
+2022-09-14,Cuidado Personal,6.0
+2022-09-15,,7.0
+2022-09-16,Cuidado Personal,6.0
+2022-09-17,,7.0
+2022-09-18,Cuidado Personal,7.0
+2022-09-19,Cuidado Personal,7.0
+2022-09-20,Cuidado Personal,6.0
+2022-09-21,Cuidado Personal,7.0
+2022-09-22,Cuidado Personal,6.0
+2022-09-23,Cuidado Personal,7.0
+2022-09-24,Cuidado Personal,6.0
+2022-09-25,Cuidado Personal,6.0
+2022-09-26,Cuidado Personal,7.0
+2022-09-27,Cuidado Personal,35.0
+2022-09-28,Cuidado Personal,6.0
+2022-09-29,,7.0
+2022-09-30,Cuidado Personal,7.0
+2022-10-01,Cuidado Personal,6.0
+2022-10-02,Cuidado Personal,6.0
+2022-10-03,Cuidado Personal,6.0
+2022-10-04,Cuidado Personal,6.0
+2022-10-05,Cuidado Personal,25.0
+2022-10-06,Cuidado Personal,6.0
+2022-10-07,Cuidado Personal,7.0
+2022-10-08,Cuidado Personal,6.0
+2022-10-09,Cuidado Personal,8.0
+2022-10-10,Cuidado Personal,7.0
+2022-10-11,Cuidado Personal,35.0
+2022-10-12,Cuidado Personal,7.0
+2022-10-13,,7.0
+2022-10-14,Cuidado Personal,6.0
+2022-10-15,Cuidado Personal,5.0
+2022-10-16,Cuidado Personal,6.0
+2022-10-17,Cuidado Personal,7.0
+2022-10-18,Cuidado Personal,6.0
+2022-10-19,Cuidado Personal,6.0
+2022-10-20,Cuidado Personal,
+2022-10-21,Cuidado Personal,6.0
+2022-10-22,Cuidado Personal,7.0
+2022-10-23,Cuidado Personal,6.0
+2022-10-24,Cuidado Personal,6.0
+2022-10-25,Cuidado Personal,7.0
+2022-10-26,Cuidado Personal,6.0
+2022-10-27,Cuidado Personal,6.0
+2022-10-28,Cuidado Personal,6.0
+2022-10-29,Cuidado Personal,6.0
+2022-10-30,Cuidado Personal,6.0
+2022-10-31,Cuidado Personal,6.0
+2022-11-01,Cuidado Personal,6.0
+2022-11-02,Cuidado Personal,7.0
+2022-11-03,Cuidado Personal,6.0
+2022-11-04,Cuidado Personal,7.0
+2022-11-05,Cuidado Personal,7.0
+2022-11-06,Cuidado Personal,7.0
+2022-11-07,Cuidado Personal,6.0
+2022-11-08,Cuidado Personal,7.0
+2022-11-09,Cuidado Personal,7.0
+2022-11-10,Cuidado Personal,7.0
+2022-11-11,Cuidado Personal,7.0
+2022-11-12,Cuidado Personal,7.0
+2022-11-13,Cuidado Personal,35.0
+2022-11-14,Cuidado Personal,7.0
+2022-11-15,Cuidado Personal,6.0
+2022-11-16,Cuidado Personal,6.0
+2022-11-17,Cuidado Personal,7.0
+2022-11-18,Cuidado Personal,7.0
+2022-11-19,Cuidado Personal,7.0
+2022-11-20,Cuidado Personal,7.0
+2022-11-21,Cuidado Personal,6.0
+2022-11-22,Cuidado Personal,6.0
+2022-11-23,Cuidado Personal,7.0
+2022-11-24,Cuidado Personal,7.0
+2022-11-25,Cuidado Personal,6.0
+2022-11-26,Cuidado Personal,7.0
+2022-11-27,Cuidado Personal,6.0
+2022-11-28,Cuidado Personal,6.0
+2022-11-29,Cuidado Personal,8.0
+2022-11-30,Cuidado Personal,7.0
+2022-12-01,Cuidado Personal,8.0
+2022-12-02,Cuidado Personal,9.0
+2022-12-03,Cuidado Personal,9.0
+2022-12-04,Cuidado Personal,7.0
+2022-12-05,Cuidado Personal,8.0
+2022-12-06,Cuidado Personal,9.0
+2022-12-07,Cuidado Personal,
+2022-12-08,Cuidado Personal,9.0
+2022-12-09,Cuidado Personal,9.0
+2022-12-10,Cuidado Personal,8.0
+2022-12-11,Cuidado Personal,8.0
+2022-12-12,Cuidado Personal,45.0
+2022-12-13,Cuidado Personal,8.0
+2022-12-14,Cuidado Personal,
+2022-12-15,Cuidado Personal,
+2022-12-16,Cuidado Personal,10.0
+2022-12-17,Cuidado Personal,7.0
+2022-12-18,Cuidado Personal,
+2022-12-19,Cuidado Personal,9.0
+2022-12-20,Cuidado Personal,8.0
+2022-12-21,Cuidado Personal,9.0
+2022-12-22,Cuidado Personal,9.0
+2022-12-23,Cuidado Personal,9.0
+2022-12-24,Cuidado Personal,8.0
+2022-12-25,Cuidado Personal,40.0
+2022-12-26,Cuidado Personal,8.0
+2022-12-27,Cuidado Personal,9.0
+2022-12-28,Cuidado Personal,8.0
+2022-12-29,,9.0
+2022-12-30,Cuidado Personal,9.0
+2022-12-31,Cuidado Personal,8.0
+2023-01-01,Cuidado Personal,7.0
+2023-01-02,Cuidado Personal,6.0
+2023-01-03,Cuidado Personal,8.0
+2023-01-04,Cuidado Personal,8.0
+2023-01-05,Cuidado Personal,8.0
+2023-01-06,,7.0
+2023-01-07,Cuidado Personal,9.0
+2023-01-08,Cuidado Personal,7.0
+2023-01-09,Cuidado Personal,8.0
+2023-01-10,Cuidado Personal,8.0
+2023-01-11,Cuidado Personal,7.0
+2023-01-12,,7.0
+2023-01-13,,8.0
+2023-01-14,Cuidado Personal,
+2023-01-15,Cuidado Personal,8.0
+2023-01-16,Cuidado Personal,8.0
+2023-01-17,Cuidado Personal,8.0
+2023-01-18,Cuidado Personal,8.0
+2023-01-19,Cuidado Personal,7.0
+2023-01-20,Cuidado Personal,8.0
+2023-01-21,Cuidado Personal,7.0
+2023-01-22,Cuidado Personal,8.0
+2023-01-23,Cuidado Personal,
+2023-01-24,Cuidado Personal,6.0
+2023-01-25,Cuidado Personal,7.0
+2023-01-26,,8.0
+2023-01-27,Cuidado Personal,7.0
+2023-01-28,Cuidado Personal,8.0
+2023-01-29,Cuidado Personal,7.0
+2023-01-30,Cuidado Personal,7.0
+2023-01-31,Cuidado Personal,7.0
+2023-02-01,Cuidado Personal,
+2023-02-02,Cuidado Personal,9.0
+2023-02-03,Cuidado Personal,10.0
+2023-02-04,Cuidado Personal,8.0
+2023-02-05,Cuidado Personal,9.0
+2023-02-06,Cuidado Personal,9.0
+2023-02-07,Cuidado Personal,8.0
+2023-02-08,Cuidado Personal,40.0
+2023-02-09,Cuidado Personal,
+2023-02-10,Cuidado Personal,10.0
+2023-02-11,Cuidado Personal,9.0
+2023-02-12,Cuidado Personal,
+2023-02-13,Cuidado Personal,7.0
+2023-02-14,Cuidado Personal,9.0
+2023-02-15,Cuidado Personal,9.0
+2023-02-16,Cuidado Personal,
+2023-02-17,Cuidado Personal,8.0
+2023-02-18,Cuidado Personal,9.0
+2023-02-19,Cuidado Personal,10.0
+2023-02-20,Cuidado Personal,9.0
+2023-02-21,Cuidado Personal,9.0
+2023-02-22,Cuidado Personal,9.0
+2023-02-23,Cuidado Personal,9.0
+2023-02-24,Cuidado Personal,9.0
+2023-02-25,Cuidado Personal,10.0
+2023-02-26,Cuidado Personal,9.0
+2023-02-27,Cuidado Personal,8.0
+2023-02-28,Cuidado Personal,10.0
+2023-03-01,Cuidado Personal,40.0
+2023-03-02,Cuidado Personal,
+2023-03-03,Cuidado Personal,8.0
+2023-03-04,Cuidado Personal,45.0
+2023-03-05,Cuidado Personal,8.0
+2023-03-06,Cuidado Personal,8.0
+2023-03-07,Cuidado Personal,8.0
+2023-03-08,Cuidado Personal,9.0
+2023-03-09,Cuidado Personal,7.0
+2023-03-10,Cuidado Personal,10.0
+2023-03-11,Cuidado Personal,8.0
+2023-03-12,,9.0
+2023-03-13,Cuidado Personal,8.0
+2023-03-14,Cuidado Personal,8.0
+2023-03-15,Cuidado Personal,8.0
+2023-03-16,Cuidado Personal,10.0
+2023-03-17,Cuidado Personal,8.0
+2023-03-18,Cuidado Personal,9.0
+2023-03-19,Cuidado Personal,8.0
+2023-03-20,Cuidado Personal,
+2023-03-21,Cuidado Personal,8.0
+2023-03-22,Cuidado Personal,9.0
+2023-03-23,Cuidado Personal,7.0
+2023-03-24,Cuidado Personal,8.0
+2023-03-25,Cuidado Personal,7.0
+2023-03-26,Cuidado Personal,8.0
+2023-03-27,Cuidado Personal,8.0
+2023-03-28,Cuidado Personal,35.0
+2023-03-29,Cuidado Personal,8.0
+2023-03-30,Cuidado Personal,7.0
+2023-03-31,,8.0
+2023-04-01,Cuidado Personal,10.0
+2023-04-02,Cuidado Personal,9.0
+2023-04-03,Cuidado Personal,45.0
+2023-04-04,Cuidado Personal,8.0
+2023-04-05,Cuidado Personal,8.0
+2023-04-06,Cuidado Personal,8.0
+2023-04-07,Cuidado Personal,9.0
+2023-04-08,Cuidado Personal,10.0
+2023-04-09,Cuidado Personal,10.0
+2023-04-10,Cuidado Personal,9.0
+2023-04-11,Cuidado Personal,8.0
+2023-04-12,Cuidado Personal,9.0
+2023-04-13,Cuidado Personal,9.0
+2023-04-14,Cuidado Personal,9.0
+2023-04-15,Cuidado Personal,
+2023-04-16,Cuidado Personal,8.0
+2023-04-17,Cuidado Personal,9.0
+2023-04-18,Cuidado Personal,10.0
+2023-04-19,Cuidado Personal,8.0
+2023-04-20,Cuidado Personal,8.0
+2023-04-21,Cuidado Personal,9.0
+2023-04-22,Cuidado Personal,9.0
+2023-04-23,Cuidado Personal,8.0
+2023-04-24,Cuidado Personal,9.0
+2023-04-25,Cuidado Personal,9.0
+2023-04-26,Cuidado Personal,9.0
+2023-04-27,Cuidado Personal,8.0
+2023-04-28,Cuidado Personal,9.0
+2023-04-29,Cuidado Personal,8.0
+2023-04-30,,9.0
+2023-05-01,Cuidado Personal,10.0
+2023-05-02,Cuidado Personal,9.0
+2023-05-03,Cuidado Personal,8.0
+2023-05-04,Cuidado Personal,9.0
+2023-05-05,Cuidado Personal,8.0
+2023-05-06,Cuidado Personal,8.0
+2023-05-07,Cuidado Personal,8.0
+2023-05-08,Cuidado Personal,8.0
+2023-05-09,Cuidado Personal,9.0
+2023-05-10,Cuidado Personal,9.0
+2023-05-11,Cuidado Personal,9.0
+2023-05-12,Cuidado Personal,8.0
+2023-05-13,,8.0
+2023-05-14,Cuidado Personal,9.0
+2023-05-15,Cuidado Personal,8.0
+2023-05-16,Cuidado Personal,8.0
+2023-05-17,Cuidado Personal,9.0
+2023-05-18,,8.0
+2023-05-19,Cuidado Personal,9.0
+2023-05-20,Cuidado Personal,10.0
+2023-05-21,Cuidado Personal,8.0
+2023-05-22,Cuidado Personal,
+2023-05-23,Cuidado Personal,9.0
+2023-05-24,Cuidado Personal,8.0
+2023-05-25,Cuidado Personal,8.0
+2023-05-26,Cuidado Personal,8.0
+2023-05-27,Cuidado Personal,40.0
+2023-05-28,Cuidado Personal,8.0
+2023-05-29,Cuidado Personal,9.0
+2023-05-30,Cuidado Personal,9.0
+2023-05-31,Cuidado Personal,9.0
+2023-06-01,Cuidado Personal,8.0
+2023-06-02,Cuidado Personal,7.0
+2023-06-03,Cuidado Personal,8.0
+2023-06-04,Cuidado Personal,8.0
+2023-06-05,Cuidado Personal,45.0
+2023-06-06,Cuidado Personal,10.0
+2023-06-07,Cuidado Personal,9.0
+2023-06-08,Cuidado Personal,9.0
+2023-06-09,Cuidado Personal,8.0
+2023-06-10,Cuidado Personal,8.0
+2023-06-11,Cuidado Personal,8.0
+2023-06-12,Cuidado Personal,8.0
+2023-06-13,Cuidado Personal,9.0
+2023-06-14,Cuidado Personal,45.0
+2023-06-15,Cuidado Personal,8.0
+2023-06-16,Cuidado Personal,9.0
+2023-06-17,Cuidado Personal,8.0
+2023-06-18,Cuidado Personal,7.0
+2023-06-19,Cuidado Personal,8.0
+2023-06-20,Cuidado Personal,9.0
+2023-06-21,Cuidado Personal,9.0
+2023-06-22,Cuidado Personal,8.0
+2023-06-23,Cuidado Personal,45.0
+2023-06-24,Cuidado Personal,9.0
+2023-06-25,Cuidado Personal,8.0
+2023-06-26,Cuidado Personal,
+2023-06-27,Cuidado Personal,9.0
+2023-06-28,Cuidado Personal,9.0
+2023-06-29,Cuidado Personal,9.0
+2023-06-30,Cuidado Personal,9.0
+2023-07-01,Cuidado Personal,8.0
+2023-07-02,Cuidado Personal,8.0
+2023-07-03,Cuidado Personal,7.0
+2023-07-04,Cuidado Personal,9.0
+2023-07-05,Cuidado Personal,8.0
+2023-07-06,Cuidado Personal,7.0
+2023-07-07,Cuidado Personal,7.0
+2023-07-08,Cuidado Personal,8.0
+2023-07-09,Cuidado Personal,7.0
+2023-07-10,Cuidado Personal,8.0
+2023-07-11,Cuidado Personal,7.0
+2023-07-12,Cuidado Personal,8.0
+2023-07-13,Cuidado Personal,7.0
+2023-07-14,Cuidado Personal,7.0
+2023-07-15,Cuidado Personal,7.0
+2023-07-16,Cuidado Personal,8.0
+2023-07-17,Cuidado Personal,9.0
+2023-07-18,Cuidado Personal,8.0
+2023-07-19,Cuidado Personal,8.0
+2023-07-20,Cuidado Personal,8.0
+2023-07-21,Cuidado Personal,8.0
+2023-07-22,Cuidado Personal,40.0
+2023-07-23,Cuidado Personal,7.0
+2023-07-24,Cuidado Personal,8.0
+2023-07-25,Cuidado Personal,7.0
+2023-07-26,Cuidado Personal,8.0
+2023-07-27,Cuidado Personal,9.0
+2023-07-28,Cuidado Personal,8.0
+2023-07-29,Cuidado Personal,6.0
+2023-07-30,Cuidado Personal,8.0
+2023-07-31,Cuidado Personal,7.0
+2023-08-01,Cuidado Personal,7.0
+2023-08-02,Cuidado Personal,35.0
+2023-08-03,Cuidado Personal,7.0
+2023-08-04,Cuidado Personal,7.0
+2023-08-05,Cuidado Personal,
+2023-08-06,Cuidado Personal,7.0
+2023-08-07,Cuidado Personal,7.0
+2023-08-08,Cuidado Personal,6.0
+2023-08-09,Cuidado Personal,
+2023-08-10,Cuidado Personal,7.0
+2023-08-11,Cuidado Personal,7.0
+2023-08-12,Cuidado Personal,6.0
+2023-08-13,Cuidado Personal,8.0
+2023-08-14,Cuidado Personal,6.0
+2023-08-15,Cuidado Personal,7.0
+2023-08-16,Cuidado Personal,
+2023-08-17,Cuidado Personal,35.0
+2023-08-18,Cuidado Personal,7.0
+2023-08-19,Cuidado Personal,8.0
+2023-08-20,Cuidado Personal,7.0
+2023-08-21,Cuidado Personal,7.0
+2023-08-22,Cuidado Personal,7.0
+2023-08-23,Cuidado Personal,6.0
+2023-08-24,Cuidado Personal,8.0
+2023-08-25,Cuidado Personal,
+2023-08-26,Cuidado Personal,7.0
+2023-08-27,Cuidado Personal,7.0
+2023-08-28,Cuidado Personal,7.0
+2023-08-29,Cuidado Personal,7.0
+2023-08-30,Cuidado Personal,8.0
+2023-08-31,Cuidado Personal,6.0
+2023-09-01,Cuidado Personal,7.0
+2023-09-02,Cuidado Personal,7.0
+2023-09-03,Cuidado Personal,7.0
+2023-09-04,Cuidado Personal,7.0
+2023-09-05,Cuidado Personal,
+2023-09-06,,
+2023-09-07,Cuidado Personal,7.0
+2023-09-08,Cuidado Personal,7.0
+2023-09-09,Cuidado Personal,6.0
+2023-09-10,Cuidado Personal,7.0
+2023-09-11,Cuidado Personal,7.0
+2023-09-12,Cuidado Personal,7.0
+2023-09-13,,7.0
+2023-09-14,Cuidado Personal,7.0
+2023-09-15,Cuidado Personal,6.0
+2023-09-16,Cuidado Personal,6.0
+2023-09-17,Cuidado Personal,7.0
+2023-09-18,Cuidado Personal,6.0
+2023-09-19,Cuidado Personal,7.0
+2023-09-20,,7.0
+2023-09-21,Cuidado Personal,6.0
+2023-09-22,Cuidado Personal,
+2023-09-23,Cuidado Personal,8.0
+2023-09-24,Cuidado Personal,7.0
+2023-09-25,Cuidado Personal,7.0
+2023-09-26,Cuidado Personal,6.0
+2023-09-27,Cuidado Personal,7.0
+2023-09-28,Cuidado Personal,6.0
+2023-09-29,Cuidado Personal,7.0
+2023-09-30,Cuidado Personal,6.0
+2023-10-01,Cuidado Personal,7.0
+2023-10-02,Cuidado Personal,6.0
+2023-10-03,Cuidado Personal,30.0
+2023-10-04,Cuidado Personal,6.0
+2023-10-05,Cuidado Personal,5.0
+2023-10-06,Cuidado Personal,6.0
+2023-10-07,Cuidado Personal,6.0
+2023-10-08,Cuidado Personal,35.0
+2023-10-09,Cuidado Personal,6.0
+2023-10-10,Cuidado Personal,
+2023-10-11,Cuidado Personal,7.0
+2023-10-12,Cuidado Personal,7.0
+2023-10-13,Cuidado Personal,7.0
+2023-10-14,Cuidado Personal,7.0
+2023-10-15,Cuidado Personal,
+2023-10-16,,7.0
+2023-10-17,Cuidado Personal,6.0
+2023-10-18,Cuidado Personal,6.0
+2023-10-19,Cuidado Personal,6.0
+2023-10-20,Cuidado Personal,7.0
+2023-10-21,Cuidado Personal,6.0
+2023-10-22,Cuidado Personal,7.0
+2023-10-23,Cuidado Personal,6.0
+2023-10-24,Cuidado Personal,6.0
+2023-10-25,Cuidado Personal,
+2023-10-26,Cuidado Personal,7.0
+2023-10-27,Cuidado Personal,6.0
+2023-10-28,Cuidado Personal,7.0
+2023-10-29,Cuidado Personal,7.0
+2023-10-30,Cuidado Personal,
+2023-10-31,Cuidado Personal,7.0
+2023-11-01,Cuidado Personal,8.0
+2023-11-02,Cuidado Personal,7.0
+2023-11-03,Cuidado Personal,7.0
+2023-11-04,Cuidado Personal,7.0
+2023-11-05,Cuidado Personal,7.0
+2023-11-06,Cuidado Personal,7.0
+2023-11-07,Cuidado Personal,7.0
+2023-11-08,Cuidado Personal,7.0
+2023-11-09,Cuidado Personal,6.0
+2023-11-10,Cuidado Personal,35.0
+2023-11-11,Cuidado Personal,30.0
+2023-11-12,Cuidado Personal,7.0
+2023-11-13,Cuidado Personal,
+2023-11-14,Cuidado Personal,7.0
+2023-11-15,Cuidado Personal,6.0
+2023-11-16,Cuidado Personal,7.0
+2023-11-17,Cuidado Personal,
+2023-11-18,Cuidado Personal,8.0
+2023-11-19,Cuidado Personal,7.0
+2023-11-20,Cuidado Personal,7.0
+2023-11-21,Cuidado Personal,8.0
+2023-11-22,Cuidado Personal,7.0
+2023-11-23,Cuidado Personal,8.0
+2023-11-24,Cuidado Personal,
+2023-11-25,,7.0
+2023-11-26,Cuidado Personal,7.0
+2023-11-27,Cuidado Personal,7.0
+2023-11-28,Cuidado Personal,7.0
+2023-11-29,Cuidado Personal,6.0
+2023-11-30,Cuidado Personal,7.0
+2023-12-01,Cuidado Personal,9.0
+2023-12-02,Cuidado Personal,9.0
+2023-12-03,Cuidado Personal,9.0
+2023-12-04,Cuidado Personal,10.0
+2023-12-05,Cuidado Personal,8.0
+2023-12-06,Cuidado Personal,8.0
+2023-12-07,Cuidado Personal,8.0
+2023-12-08,Cuidado Personal,11.0
+2023-12-09,Cuidado Personal,9.0
+2023-12-10,Cuidado Personal,9.0
+2023-12-11,Cuidado Personal,8.0
+2023-12-12,Cuidado Personal,
+2023-12-13,Cuidado Personal,9.0
+2023-12-14,Cuidado Personal,9.0
+2023-12-15,Cuidado Personal,10.0
+2023-12-16,Cuidado Personal,11.0
+2023-12-17,Cuidado Personal,8.0
+2023-12-18,Cuidado Personal,8.0
+2023-12-19,Cuidado Personal,8.0
+2023-12-20,Cuidado Personal,10.0
+2023-12-21,Cuidado Personal,10.0
+2023-12-22,Cuidado Personal,9.0
+2023-12-23,Cuidado Personal,9.0
+2023-12-24,Cuidado Personal,8.0
+2023-12-25,Cuidado Personal,50.0
+2023-12-26,,9.0
+2023-12-27,Cuidado Personal,9.0
+2023-12-28,Cuidado Personal,9.0
+2023-12-29,Cuidado Personal,9.0
+2023-12-30,Cuidado Personal,9.0
+2023-12-31,Cuidado Personal,9.0
+2024-01-01,Cuidado Personal,8.0
+2024-01-02,Cuidado Personal,9.0
+2024-01-03,Cuidado Personal,8.0
+2024-01-04,Cuidado Personal,8.0
+2024-01-05,Cuidado Personal,8.0
+2024-01-06,Cuidado Personal,7.0
+2024-01-07,Cuidado Personal,8.0
+2024-01-08,Cuidado Personal,8.0
+2024-01-09,Cuidado Personal,35.0
+2024-01-10,Cuidado Personal,8.0
+2024-01-11,Cuidado Personal,8.0
+2024-01-12,Cuidado Personal,7.0
+2024-01-13,,9.0
+2024-01-14,Cuidado Personal,8.0
+2024-01-15,Cuidado Personal,9.0
+2024-01-16,Cuidado Personal,8.0
+2024-01-17,Cuidado Personal,8.0
+2024-01-18,Cuidado Personal,
+2024-01-19,Cuidado Personal,8.0
+2024-01-20,Cuidado Personal,8.0
+2024-01-21,Cuidado Personal,7.0
+2024-01-22,Cuidado Personal,7.0
+2024-01-23,Cuidado Personal,8.0
+2024-01-24,,8.0
+2024-01-25,Cuidado Personal,8.0
+2024-01-26,Cuidado Personal,7.0
+2024-01-27,Cuidado Personal,8.0
+2024-01-28,Cuidado Personal,8.0
+2024-01-29,Cuidado Personal,6.0
+2024-01-30,Cuidado Personal,7.0
+2024-01-31,Cuidado Personal,8.0
+2024-02-01,Cuidado Personal,8.0
+2024-02-02,Cuidado Personal,9.0
+2024-02-03,Cuidado Personal,10.0
+2024-02-04,Cuidado Personal,8.0
+2024-02-05,Cuidado Personal,9.0
+2024-02-06,Cuidado Personal,8.0
+2024-02-07,Cuidado Personal,10.0
+2024-02-08,Cuidado Personal,
+2024-02-09,,9.0
+2024-02-10,Cuidado Personal,10.0
+2024-02-11,Cuidado Personal,9.0
+2024-02-12,Cuidado Personal,8.0
+2024-02-13,Cuidado Personal,9.0
+2024-02-14,Cuidado Personal,9.0
+2024-02-15,Cuidado Personal,9.0
+2024-02-16,Cuidado Personal,8.0
+2024-02-17,Cuidado Personal,9.0
+2024-02-18,Cuidado Personal,8.0
+2024-02-19,,10.0
+2024-02-20,Cuidado Personal,9.0
+2024-02-21,Cuidado Personal,8.0
+2024-02-22,Cuidado Personal,40.0
+2024-02-23,Cuidado Personal,8.0
+2024-02-24,Cuidado Personal,8.0
+2024-02-25,Cuidado Personal,10.0
+2024-02-26,Cuidado Personal,11.0
+2024-02-27,Cuidado Personal,10.0
+2024-02-28,,9.0
+2024-02-29,Cuidado Personal,9.0
+2024-03-01,Cuidado Personal,
+2024-03-02,Cuidado Personal,10.0
+2024-03-03,Cuidado Personal,9.0
+2024-03-04,Cuidado Personal,50.0
+2024-03-05,Cuidado Personal,10.0
+2024-03-06,Cuidado Personal,8.0
+2024-03-07,Cuidado Personal,8.0
+2024-03-08,Cuidado Personal,8.0
+2024-03-09,Cuidado Personal,9.0
+2024-03-10,,9.0
+2024-03-11,Cuidado Personal,11.0
+2024-03-12,Cuidado Personal,8.0
+2024-03-13,Cuidado Personal,9.0
+2024-03-14,Cuidado Personal,9.0
+2024-03-15,Cuidado Personal,9.0
+2024-03-16,Cuidado Personal,9.0
+2024-03-17,Cuidado Personal,
+2024-03-18,Cuidado Personal,9.0
+2024-03-19,Cuidado Personal,9.0
+2024-03-20,Cuidado Personal,9.0
+2024-03-21,Cuidado Personal,9.0
+2024-03-22,,10.0
+2024-03-23,Cuidado Personal,10.0
+2024-03-24,Cuidado Personal,9.0
+2024-03-25,Cuidado Personal,8.0
+2024-03-26,Cuidado Personal,8.0
+2024-03-27,Cuidado Personal,9.0
+2024-03-28,Cuidado Personal,9.0
+2024-03-29,Cuidado Personal,9.0
+2024-03-30,Cuidado Personal,
+2024-03-31,Cuidado Personal,8.0
+2024-04-01,Cuidado Personal,8.0
+2024-04-02,Cuidado Personal,9.0
+2024-04-03,Cuidado Personal,8.0
+2024-04-04,Cuidado Personal,9.0
+2024-04-05,Cuidado Personal,9.0
+2024-04-06,Cuidado Personal,8.0
+2024-04-07,Cuidado Personal,10.0
+2024-04-08,Cuidado Personal,10.0
+2024-04-09,Cuidado Personal,9.0
+2024-04-10,Cuidado Personal,9.0
+2024-04-11,Cuidado Personal,10.0
+2024-04-12,Cuidado Personal,45.0
+2024-04-13,Cuidado Personal,9.0
+2024-04-14,Cuidado Personal,10.0
+2024-04-15,Cuidado Personal,10.0
+2024-04-16,Cuidado Personal,10.0
+2024-04-17,Cuidado Personal,10.0
+2024-04-18,Cuidado Personal,8.0
+2024-04-19,Cuidado Personal,10.0
+2024-04-20,Cuidado Personal,10.0
+2024-04-21,Cuidado Personal,10.0
+2024-04-22,Cuidado Personal,10.0
+2024-04-23,Cuidado Personal,9.0
+2024-04-24,Cuidado Personal,45.0
+2024-04-25,Cuidado Personal,10.0
+2024-04-26,Cuidado Personal,9.0
+2024-04-27,Cuidado Personal,10.0
+2024-04-28,Cuidado Personal,8.0
+2024-04-29,Cuidado Personal,9.0
+2024-04-30,Cuidado Personal,11.0
 2024-05-01,Cuidado Personal,
-2024-06-01,Cuidado Personal,
-2024-07-01,Cuidado Personal,222.0
-2024-08-01,Cuidado Personal,
-2024-09-01,Cuidado Personal,
-2024-10-01,Cuidado Personal,
-2024-11-01,Cuidado Personal,215.0
-2024-12-01,Cuidado Personal,297.0
-2025-01-01,Cuidado Personal,
-2025-02-01,Cuidado Personal,
-2025-03-01,Cuidado Personal,
-2025-04-01,Cuidado Personal,
-2025-05-01,Cuidado Personal,298.0
-2025-06-01,Cuidado Personal,1555.0
-2025-07-01,Cuidado Personal,
-2025-08-01,Cuidado Personal,216.0
-2025-09-01,Cuidado Personal,202.0
-2025-10-01,Cuidado Personal,252.0
-2025-11-01,Cuidado Personal,260.0
-2025-12-01,Cuidado Personal,298.0
-2025-02-01,Limpieza,339.0
-2024-08-01,Limpieza,
-2024-12-01,Limpieza,
-2022-07-01,Abarrotes,517.0
-2023-09-01,Limpieza,268.0
-2023-01-01,Abarrotes,
-2024-08-01,Abarrotes,2515.0
-2022-04-01,Bebidas,428.0
-2025-01-01,Abarrotes,
-2024-03-01,Cuidado Personal,260.0
-2023-12-01,Limpieza,
-2023-04-01,Cuidado Personal,
-2024-01-01,Limpieza,
-2023-07-01,Abarrotes,
-2024-12-01,Cuidado Personal,297.0
-2023-01-01,Limpieza,314.0
-2023-03-01,Limpieza,346.0
-2025-09-01,Bebidas,
-2024-01-01,Abarrotes,2650.0
+2024-05-02,Cuidado Personal,9.0
+2024-05-03,Cuidado Personal,8.0
+2024-05-04,Cuidado Personal,9.0
+2024-05-05,,8.0
+2024-05-06,Cuidado Personal,9.0
+2024-05-07,Cuidado Personal,10.0
+2024-05-08,Cuidado Personal,8.0
+2024-05-09,Cuidado Personal,9.0
+2024-05-10,,10.0
+2024-05-11,Cuidado Personal,10.0
+2024-05-12,Cuidado Personal,9.0
+2024-05-13,Cuidado Personal,12.0
+2024-05-14,Cuidado Personal,10.0
+2024-05-15,Cuidado Personal,
+2024-05-16,Cuidado Personal,8.0
+2024-05-17,Cuidado Personal,
+2024-05-18,Cuidado Personal,10.0
+2024-05-19,Cuidado Personal,10.0
+2024-05-20,Cuidado Personal,10.0
+2024-05-21,Cuidado Personal,9.0
+2024-05-22,Cuidado Personal,8.0
+2024-05-23,Cuidado Personal,9.0
+2024-05-24,Cuidado Personal,8.0
+2024-05-25,Cuidado Personal,8.0
+2024-05-26,Cuidado Personal,9.0
+2024-05-27,Cuidado Personal,9.0
+2024-05-28,Cuidado Personal,10.0
+2024-05-29,Cuidado Personal,9.0
+2024-05-30,,45.0
+2024-05-31,Cuidado Personal,8.0
+2024-06-01,Cuidado Personal,9.0
+2024-06-02,Cuidado Personal,8.0
+2024-06-03,Cuidado Personal,7.0
+2024-06-04,Cuidado Personal,9.0
+2024-06-05,Cuidado Personal,8.0
+2024-06-06,Cuidado Personal,9.0
+2024-06-07,Cuidado Personal,
+2024-06-08,Cuidado Personal,8.0
+2024-06-09,Cuidado Personal,9.0
+2024-06-10,Cuidado Personal,8.0
+2024-06-11,Cuidado Personal,8.0
+2024-06-12,Cuidado Personal,9.0
+2024-06-13,,8.0
+2024-06-14,Cuidado Personal,8.0
+2024-06-15,Cuidado Personal,10.0
+2024-06-16,Cuidado Personal,8.0
+2024-06-17,Cuidado Personal,9.0
+2024-06-18,Cuidado Personal,40.0
+2024-06-19,Cuidado Personal,9.0
+2024-06-20,Cuidado Personal,9.0
+2024-06-21,Cuidado Personal,9.0
+2024-06-22,Cuidado Personal,8.0
+2024-06-23,Cuidado Personal,40.0
+2024-06-24,Cuidado Personal,9.0
+2024-06-25,Cuidado Personal,10.0
+2024-06-26,Cuidado Personal,9.0
+2024-06-27,,8.0
+2024-06-28,Cuidado Personal,9.0
+2024-06-29,Cuidado Personal,11.0
+2024-06-30,Cuidado Personal,9.0
+2024-07-01,Cuidado Personal,9.0
+2024-07-02,Cuidado Personal,7.0
+2024-07-03,Cuidado Personal,8.0
+2024-07-04,Cuidado Personal,8.0
+2024-07-05,Cuidado Personal,8.0
+2024-07-06,Cuidado Personal,7.0
+2024-07-07,Cuidado Personal,7.0
+2024-07-08,Cuidado Personal,
+2024-07-09,Cuidado Personal,9.0
+2024-07-10,Cuidado Personal,9.0
+2024-07-11,Cuidado Personal,9.0
+2024-07-12,Cuidado Personal,8.0
+2024-07-13,Cuidado Personal,8.0
+2024-07-14,Cuidado Personal,45.0
+2024-07-15,Cuidado Personal,8.0
+2024-07-16,Cuidado Personal,7.0
+2024-07-17,Cuidado Personal,7.0
+2024-07-18,Cuidado Personal,8.0
+2024-07-19,Cuidado Personal,8.0
+2024-07-20,Cuidado Personal,8.0
+2024-07-21,Cuidado Personal,9.0
+2024-07-22,Cuidado Personal,8.0
+2024-07-23,Cuidado Personal,9.0
+2024-07-24,Cuidado Personal,
+2024-07-25,Cuidado Personal,8.0
+2024-07-26,Cuidado Personal,8.0
+2024-07-27,Cuidado Personal,7.0
+2024-07-28,,8.0
+2024-07-29,Cuidado Personal,7.0
+2024-07-30,Cuidado Personal,8.0
+2024-07-31,,9.0
+2024-08-01,Cuidado Personal,9.0
+2024-08-02,Cuidado Personal,7.0
+2024-08-03,Cuidado Personal,8.0
+2024-08-04,Cuidado Personal,8.0
+2024-08-05,Cuidado Personal,8.0
+2024-08-06,Cuidado Personal,8.0
+2024-08-07,Cuidado Personal,8.0
+2024-08-08,Cuidado Personal,8.0
+2024-08-09,Cuidado Personal,8.0
+2024-08-10,Cuidado Personal,7.0
+2024-08-11,Cuidado Personal,8.0
+2024-08-12,Cuidado Personal,8.0
+2024-08-13,Cuidado Personal,40.0
+2024-08-14,Cuidado Personal,40.0
+2024-08-15,Cuidado Personal,7.0
+2024-08-16,Cuidado Personal,7.0
+2024-08-17,Cuidado Personal,7.0
+2024-08-18,Cuidado Personal,6.0
+2024-08-19,Cuidado Personal,7.0
+2024-08-20,Cuidado Personal,7.0
+2024-08-21,Cuidado Personal,7.0
+2024-08-22,Cuidado Personal,8.0
+2024-08-23,Cuidado Personal,8.0
+2024-08-24,Cuidado Personal,7.0
+2024-08-25,Cuidado Personal,7.0
+2024-08-26,Cuidado Personal,8.0
+2024-08-27,Cuidado Personal,8.0
+2024-08-28,Cuidado Personal,7.0
+2024-08-29,Cuidado Personal,7.0
+2024-08-30,Cuidado Personal,8.0
+2024-08-31,Cuidado Personal,6.0
+2024-09-01,,7.0
+2024-09-02,Cuidado Personal,7.0
+2024-09-03,Cuidado Personal,7.0
+2024-09-04,Cuidado Personal,
+2024-09-05,Cuidado Personal,7.0
+2024-09-06,Cuidado Personal,8.0
+2024-09-07,Cuidado Personal,7.0
+2024-09-08,Cuidado Personal,7.0
+2024-09-09,Cuidado Personal,8.0
+2024-09-10,Cuidado Personal,7.0
+2024-09-11,,8.0
+2024-09-12,Cuidado Personal,7.0
+2024-09-13,Cuidado Personal,40.0
+2024-09-14,Cuidado Personal,8.0
+2024-09-15,Cuidado Personal,7.0
+2024-09-16,Cuidado Personal,7.0
+2024-09-17,Cuidado Personal,7.0
+2024-09-18,Cuidado Personal,7.0
+2024-09-19,Cuidado Personal,8.0
+2024-09-20,,7.0
+2024-09-21,Cuidado Personal,7.0
+2024-09-22,Cuidado Personal,7.0
+2024-09-23,Cuidado Personal,8.0
+2024-09-24,Cuidado Personal,8.0
+2024-09-25,Cuidado Personal,7.0
+2024-09-26,Cuidado Personal,7.0
+2024-09-27,Cuidado Personal,7.0
+2024-09-28,Cuidado Personal,8.0
+2024-09-29,Cuidado Personal,8.0
+2024-09-30,Cuidado Personal,7.0
+2024-10-01,Cuidado Personal,7.0
+2024-10-02,Cuidado Personal,6.0
+2024-10-03,Cuidado Personal,7.0
+2024-10-04,Cuidado Personal,8.0
+2024-10-05,Cuidado Personal,6.0
+2024-10-06,Cuidado Personal,6.0
+2024-10-07,Cuidado Personal,
+2024-10-08,Cuidado Personal,7.0
+2024-10-09,Cuidado Personal,7.0
+2024-10-10,Cuidado Personal,7.0
+2024-10-11,Cuidado Personal,8.0
+2024-10-12,Cuidado Personal,6.0
+2024-10-13,Cuidado Personal,8.0
+2024-10-14,Cuidado Personal,7.0
+2024-10-15,Cuidado Personal,7.0
+2024-10-16,Cuidado Personal,6.0
+2024-10-17,Cuidado Personal,7.0
+2024-10-18,Cuidado Personal,7.0
+2024-10-19,Cuidado Personal,
+2024-10-20,,6.0
+2024-10-21,Cuidado Personal,7.0
+2024-10-22,Cuidado Personal,6.0
+2024-10-23,Cuidado Personal,
+2024-10-24,Cuidado Personal,7.0
+2024-10-25,,8.0
+2024-10-26,Cuidado Personal,7.0
+2024-10-27,Cuidado Personal,7.0
+2024-10-28,Cuidado Personal,8.0
+2024-10-29,Cuidado Personal,6.0
+2024-10-30,Cuidado Personal,7.0
+2024-10-31,Cuidado Personal,
+2024-11-01,Cuidado Personal,7.0
+2024-11-02,Cuidado Personal,7.0
+2024-11-03,Cuidado Personal,8.0
+2024-11-04,Cuidado Personal,7.0
+2024-11-05,Cuidado Personal,7.0
+2024-11-06,Cuidado Personal,7.0
+2024-11-07,Cuidado Personal,8.0
+2024-11-08,Cuidado Personal,35.0
+2024-11-09,Cuidado Personal,7.0
+2024-11-10,Cuidado Personal,7.0
+2024-11-11,Cuidado Personal,
+2024-11-12,Cuidado Personal,9.0
+2024-11-13,Cuidado Personal,6.0
+2024-11-14,Cuidado Personal,7.0
+2024-11-15,Cuidado Personal,
+2024-11-16,Cuidado Personal,8.0
+2024-11-17,Cuidado Personal,7.0
+2024-11-18,Cuidado Personal,7.0
+2024-11-19,Cuidado Personal,7.0
+2024-11-20,Cuidado Personal,7.0
+2024-11-21,Cuidado Personal,7.0
+2024-11-22,Cuidado Personal,8.0
+2024-11-23,Cuidado Personal,
+2024-11-24,Cuidado Personal,35.0
+2024-11-25,Cuidado Personal,8.0
+2024-11-26,Cuidado Personal,7.0
+2024-11-27,Cuidado Personal,8.0
+2024-11-28,Cuidado Personal,7.0
+2024-11-29,Cuidado Personal,30.0
+2024-11-30,Cuidado Personal,7.0
+2024-12-01,Cuidado Personal,10.0
+2024-12-02,Cuidado Personal,9.0
+2024-12-03,Cuidado Personal,9.0
+2024-12-04,Cuidado Personal,9.0
+2024-12-05,Cuidado Personal,11.0
+2024-12-06,Cuidado Personal,9.0
+2024-12-07,Cuidado Personal,9.0
+2024-12-08,Cuidado Personal,10.0
+2024-12-09,Cuidado Personal,8.0
+2024-12-10,Cuidado Personal,10.0
+2024-12-11,Cuidado Personal,50.0
+2024-12-12,Cuidado Personal,10.0
+2024-12-13,,10.0
+2024-12-14,Cuidado Personal,45.0
+2024-12-15,Cuidado Personal,9.0
+2024-12-16,Cuidado Personal,9.0
+2024-12-17,Cuidado Personal,9.0
+2024-12-18,Cuidado Personal,10.0
+2024-12-19,Cuidado Personal,10.0
+2024-12-20,Cuidado Personal,11.0
+2024-12-21,Cuidado Personal,10.0
+2024-12-22,Cuidado Personal,10.0
+2024-12-23,Cuidado Personal,9.0
+2024-12-24,Cuidado Personal,9.0
+2024-12-25,Cuidado Personal,10.0
+2024-12-26,Cuidado Personal,9.0
+2024-12-27,Cuidado Personal,10.0
+2024-12-28,Cuidado Personal,9.0
+2024-12-29,Cuidado Personal,9.0
+2024-12-30,Cuidado Personal,10.0
+2024-12-31,Cuidado Personal,10.0
+2025-01-01,Cuidado Personal,8.0
+2025-01-02,Cuidado Personal,9.0
+2025-01-03,Cuidado Personal,8.0
+2025-01-04,Cuidado Personal,8.0
+2025-01-05,,9.0
+2025-01-06,Cuidado Personal,9.0
+2025-01-07,Cuidado Personal,9.0
+2025-01-08,Cuidado Personal,9.0
+2025-01-09,Cuidado Personal,8.0
+2025-01-10,Cuidado Personal,8.0
+2025-01-11,Cuidado Personal,8.0
+2025-01-12,Cuidado Personal,8.0
+2025-01-13,Cuidado Personal,7.0
+2025-01-14,Cuidado Personal,8.0
+2025-01-15,Cuidado Personal,8.0
+2025-01-16,Cuidado Personal,9.0
+2025-01-17,Cuidado Personal,8.0
+2025-01-18,Cuidado Personal,8.0
+2025-01-19,Cuidado Personal,9.0
+2025-01-20,Cuidado Personal,9.0
+2025-01-21,Cuidado Personal,8.0
+2025-01-22,Cuidado Personal,8.0
+2025-01-23,,35.0
+2025-01-24,Cuidado Personal,7.0
+2025-01-25,Cuidado Personal,8.0
+2025-01-26,Cuidado Personal,8.0
+2025-01-27,Cuidado Personal,8.0
+2025-01-28,Cuidado Personal,8.0
+2025-01-29,Cuidado Personal,7.0
+2025-01-30,Cuidado Personal,8.0
+2025-01-31,Cuidado Personal,
+2025-02-01,Cuidado Personal,10.0
+2025-02-02,Cuidado Personal,50.0
+2025-02-03,Cuidado Personal,9.0
+2025-02-04,Cuidado Personal,9.0
+2025-02-05,Cuidado Personal,9.0
+2025-02-06,Cuidado Personal,9.0
+2025-02-07,Cuidado Personal,10.0
+2025-02-08,Cuidado Personal,11.0
+2025-02-09,Cuidado Personal,10.0
+2025-02-10,Cuidado Personal,9.0
+2025-02-11,Cuidado Personal,10.0
+2025-02-12,Cuidado Personal,10.0
+2025-02-13,Cuidado Personal,
+2025-02-14,Cuidado Personal,10.0
+2025-02-15,Cuidado Personal,10.0
+2025-02-16,Cuidado Personal,9.0
+2025-02-17,Cuidado Personal,10.0
+2025-02-18,Cuidado Personal,10.0
+2025-02-19,Cuidado Personal,10.0
+2025-02-20,Cuidado Personal,10.0
+2025-02-21,Cuidado Personal,9.0
+2025-02-22,Cuidado Personal,10.0
+2025-02-23,Cuidado Personal,10.0
+2025-02-24,Cuidado Personal,10.0
+2025-02-25,Cuidado Personal,10.0
+2025-02-26,Cuidado Personal,9.0
+2025-02-27,Cuidado Personal,9.0
+2025-02-28,,40.0
+2025-03-01,Cuidado Personal,10.0
+2025-03-02,Cuidado Personal,8.0
+2025-03-03,Cuidado Personal,9.0
+2025-03-04,Cuidado Personal,10.0
+2025-03-05,Cuidado Personal,
+2025-03-06,Cuidado Personal,8.0
+2025-03-07,Cuidado Personal,9.0
+2025-03-08,Cuidado Personal,11.0
+2025-03-09,Cuidado Personal,11.0
+2025-03-10,Cuidado Personal,10.0
+2025-03-11,Cuidado Personal,9.0
+2025-03-12,Cuidado Personal,9.0
+2025-03-13,Cuidado Personal,10.0
+2025-03-14,Cuidado Personal,9.0
+2025-03-15,Cuidado Personal,10.0
+2025-03-16,Cuidado Personal,9.0
+2025-03-17,Cuidado Personal,9.0
+2025-03-18,Cuidado Personal,9.0
+2025-03-19,Cuidado Personal,9.0
+2025-03-20,Cuidado Personal,
+2025-03-21,Cuidado Personal,9.0
+2025-03-22,Cuidado Personal,8.0
+2025-03-23,Cuidado Personal,
+2025-03-24,Cuidado Personal,11.0
+2025-03-25,Cuidado Personal,10.0
+2025-03-26,Cuidado Personal,8.0
+2025-03-27,Cuidado Personal,9.0
+2025-03-28,Cuidado Personal,10.0
+2025-03-29,Cuidado Personal,10.0
+2025-03-30,Cuidado Personal,8.0
+2025-03-31,,9.0
+2025-04-01,Cuidado Personal,50.0
+2025-04-02,Cuidado Personal,10.0
+2025-04-03,Cuidado Personal,9.0
+2025-04-04,Cuidado Personal,9.0
+2025-04-05,Cuidado Personal,10.0
+2025-04-06,Cuidado Personal,11.0
+2025-04-07,Cuidado Personal,10.0
+2025-04-08,Cuidado Personal,10.0
+2025-04-09,Cuidado Personal,9.0
+2025-04-10,Cuidado Personal,9.0
+2025-04-11,Cuidado Personal,11.0
+2025-04-12,Cuidado Personal,10.0
+2025-04-13,Cuidado Personal,10.0
+2025-04-14,Cuidado Personal,11.0
+2025-04-15,Cuidado Personal,9.0
+2025-04-16,Cuidado Personal,9.0
+2025-04-17,Cuidado Personal,10.0
+2025-04-18,Cuidado Personal,9.0
+2025-04-19,Cuidado Personal,10.0
+2025-04-20,Cuidado Personal,10.0
+2025-04-21,Cuidado Personal,9.0
+2025-04-22,Cuidado Personal,10.0
+2025-04-23,Cuidado Personal,10.0
+2025-04-24,Cuidado Personal,11.0
+2025-04-25,Cuidado Personal,10.0
+2025-04-26,Cuidado Personal,10.0
+2025-04-27,Cuidado Personal,10.0
+2025-04-28,Cuidado Personal,10.0
+2025-04-29,Cuidado Personal,
+2025-04-30,Cuidado Personal,10.0
+2025-05-01,Cuidado Personal,
+2025-05-02,Cuidado Personal,11.0
+2025-05-03,Cuidado Personal,10.0
+2025-05-04,Cuidado Personal,10.0
+2025-05-05,Cuidado Personal,10.0
+2025-05-06,Cuidado Personal,9.0
+2025-05-07,Cuidado Personal,8.0
+2025-05-08,Cuidado Personal,9.0
+2025-05-09,Cuidado Personal,45.0
+2025-05-10,Cuidado Personal,9.0
+2025-05-11,,10.0
+2025-05-12,Cuidado Personal,10.0
+2025-05-13,Cuidado Personal,9.0
+2025-05-14,Cuidado Personal,9.0
+2025-05-15,Cuidado Personal,10.0
+2025-05-16,Cuidado Personal,10.0
+2025-05-17,Cuidado Personal,9.0
+2025-05-18,Cuidado Personal,9.0
+2025-05-19,Cuidado Personal,9.0
+2025-05-20,,45.0
+2025-05-21,Cuidado Personal,10.0
+2025-05-22,Cuidado Personal,11.0
+2025-05-23,Cuidado Personal,9.0
+2025-05-24,Cuidado Personal,10.0
+2025-05-25,Cuidado Personal,8.0
+2025-05-26,Cuidado Personal,45.0
+2025-05-27,Cuidado Personal,10.0
+2025-05-28,Cuidado Personal,10.0
+2025-05-29,Cuidado Personal,7.0
+2025-05-30,Cuidado Personal,10.0
+2025-05-31,Cuidado Personal,11.0
+2025-06-01,Cuidado Personal,8.0
+2025-06-02,Cuidado Personal,10.0
+2025-06-03,Cuidado Personal,7.0
+2025-06-04,Cuidado Personal,10.0
+2025-06-05,Cuidado Personal,9.0
+2025-06-06,Cuidado Personal,8.0
+2025-06-07,Cuidado Personal,10.0
+2025-06-08,Cuidado Personal,10.0
+2025-06-09,Cuidado Personal,9.0
+2025-06-10,Cuidado Personal,10.0
+2025-06-11,Cuidado Personal,9.0
+2025-06-12,Cuidado Personal,8.0
+2025-06-13,Cuidado Personal,10.0
+2025-06-14,Cuidado Personal,11.0
+2025-06-15,Cuidado Personal,10.0
+2025-06-16,Cuidado Personal,
+2025-06-17,Cuidado Personal,8.0
+2025-06-18,,9.0
+2025-06-19,Cuidado Personal,8.0
+2025-06-20,Cuidado Personal,9.0
+2025-06-21,Cuidado Personal,9.0
+2025-06-22,Cuidado Personal,8.0
+2025-06-23,Cuidado Personal,10.0
+2025-06-24,Cuidado Personal,10.0
+2025-06-25,Cuidado Personal,9.0
+2025-06-26,Cuidado Personal,9.0
+2025-06-27,Cuidado Personal,8.0
+2025-06-28,Cuidado Personal,45.0
+2025-06-29,Cuidado Personal,9.0
+2025-06-30,Cuidado Personal,9.0
+2025-07-01,Cuidado Personal,45.0
+2025-07-02,Cuidado Personal,40.0
+2025-07-03,Cuidado Personal,8.0
+2025-07-04,Cuidado Personal,
+2025-07-05,,9.0
+2025-07-06,Cuidado Personal,8.0
+2025-07-07,Cuidado Personal,9.0
+2025-07-08,Cuidado Personal,40.0
+2025-07-09,Cuidado Personal,8.0
+2025-07-10,Cuidado Personal,9.0
+2025-07-11,Cuidado Personal,8.0
+2025-07-12,Cuidado Personal,9.0
+2025-07-13,Cuidado Personal,8.0
+2025-07-14,Cuidado Personal,8.0
+2025-07-15,,8.0
+2025-07-16,Cuidado Personal,8.0
+2025-07-17,Cuidado Personal,7.0
+2025-07-18,Cuidado Personal,9.0
+2025-07-19,Cuidado Personal,8.0
+2025-07-20,Cuidado Personal,9.0
+2025-07-21,Cuidado Personal,8.0
+2025-07-22,Cuidado Personal,10.0
+2025-07-23,Cuidado Personal,8.0
+2025-07-24,Cuidado Personal,8.0
+2025-07-25,Cuidado Personal,40.0
+2025-07-26,Cuidado Personal,
+2025-07-27,Cuidado Personal,9.0
+2025-07-28,Cuidado Personal,9.0
+2025-07-29,Cuidado Personal,9.0
+2025-07-30,Cuidado Personal,8.0
+2025-07-31,Cuidado Personal,50.0
+2025-08-01,Cuidado Personal,7.0
+2025-08-02,Cuidado Personal,8.0
+2025-08-03,Cuidado Personal,9.0
+2025-08-04,Cuidado Personal,40.0
+2025-08-05,Cuidado Personal,9.0
+2025-08-06,Cuidado Personal,8.0
+2025-08-07,Cuidado Personal,7.0
+2025-08-08,Cuidado Personal,7.0
+2025-08-09,Cuidado Personal,7.0
+2025-08-10,Cuidado Personal,8.0
+2025-08-11,Cuidado Personal,8.0
+2025-08-12,Cuidado Personal,8.0
+2025-08-13,Cuidado Personal,40.0
+2025-08-14,Cuidado Personal,
+2025-08-15,Cuidado Personal,8.0
+2025-08-16,,8.0
+2025-08-17,Cuidado Personal,8.0
+2025-08-18,Cuidado Personal,8.0
+2025-08-19,Cuidado Personal,35.0
+2025-08-20,Cuidado Personal,8.0
+2025-08-21,Cuidado Personal,6.0
+2025-08-22,Cuidado Personal,8.0
+2025-08-23,Cuidado Personal,9.0
+2025-08-24,Cuidado Personal,7.0
+2025-08-25,Cuidado Personal,8.0
+2025-08-26,Cuidado Personal,8.0
+2025-08-27,Cuidado Personal,7.0
+2025-08-28,Cuidado Personal,8.0
+2025-08-29,Cuidado Personal,8.0
+2025-08-30,Cuidado Personal,8.0
+2025-08-31,Cuidado Personal,8.0
+2025-09-01,Cuidado Personal,8.0
+2025-09-02,Cuidado Personal,10.0
+2025-09-03,Cuidado Personal,8.0
+2025-09-04,Cuidado Personal,8.0
+2025-09-05,Cuidado Personal,7.0
+2025-09-06,,7.0
+2025-09-07,Cuidado Personal,8.0
+2025-09-08,Cuidado Personal,7.0
+2025-09-09,Cuidado Personal,6.0
+2025-09-10,Cuidado Personal,8.0
+2025-09-11,Cuidado Personal,8.0
+2025-09-12,Cuidado Personal,8.0
+2025-09-13,Cuidado Personal,7.0
+2025-09-14,Cuidado Personal,6.0
+2025-09-15,Cuidado Personal,8.0
+2025-09-16,Cuidado Personal,8.0
+2025-09-17,Cuidado Personal,7.0
+2025-09-18,Cuidado Personal,8.0
+2025-09-19,Cuidado Personal,8.0
+2025-09-20,Cuidado Personal,8.0
+2025-09-21,Cuidado Personal,8.0
+2025-09-22,Cuidado Personal,8.0
+2025-09-23,Cuidado Personal,8.0
+2025-09-24,Cuidado Personal,8.0
+2025-09-25,Cuidado Personal,6.0
+2025-09-26,Cuidado Personal,7.0
+2025-09-27,Cuidado Personal,7.0
+2025-09-28,Cuidado Personal,7.0
+2025-09-29,Cuidado Personal,8.0
+2025-09-30,Cuidado Personal,8.0
+2025-10-01,Cuidado Personal,8.0
+2025-10-02,Cuidado Personal,8.0
+2025-10-03,Cuidado Personal,35.0
+2025-10-04,,7.0
+2025-10-05,Cuidado Personal,7.0
+2025-10-06,Cuidado Personal,7.0
+2025-10-07,Cuidado Personal,7.0
+2025-10-08,Cuidado Personal,5.0
+2025-10-09,Cuidado Personal,9.0
+2025-10-10,Cuidado Personal,7.0
+2025-10-11,Cuidado Personal,7.0
+2025-10-12,Cuidado Personal,8.0
+2025-10-13,Cuidado Personal,7.0
+2025-10-14,Cuidado Personal,35.0
+2025-10-15,Cuidado Personal,7.0
+2025-10-16,Cuidado Personal,8.0
+2025-10-17,Cuidado Personal,7.0
+2025-10-18,Cuidado Personal,7.0
+2025-10-19,Cuidado Personal,8.0
+2025-10-20,Cuidado Personal,7.0
+2025-10-21,Cuidado Personal,7.0
+2025-10-22,Cuidado Personal,8.0
+2025-10-23,Cuidado Personal,45.0
+2025-10-24,Cuidado Personal,7.0
+2025-10-25,Cuidado Personal,7.0
+2025-10-26,Cuidado Personal,7.0
+2025-10-27,Cuidado Personal,8.0
+2025-10-28,Cuidado Personal,7.0
+2025-10-29,Cuidado Personal,7.0
+2025-10-30,Cuidado Personal,6.0
+2025-10-31,Cuidado Personal,6.0
+2025-11-01,Cuidado Personal,7.0
+2025-11-02,Cuidado Personal,8.0
+2025-11-03,Cuidado Personal,9.0
+2025-11-04,Cuidado Personal,8.0
+2025-11-05,Cuidado Personal,7.0
+2025-11-06,Cuidado Personal,7.0
+2025-11-07,Cuidado Personal,8.0
+2025-11-08,Cuidado Personal,8.0
+2025-11-09,Cuidado Personal,8.0
+2025-11-10,Cuidado Personal,7.0
+2025-11-11,Cuidado Personal,8.0
+2025-11-12,Cuidado Personal,7.0
+2025-11-13,Cuidado Personal,8.0
+2025-11-14,Cuidado Personal,9.0
+2025-11-15,,8.0
+2025-11-16,Cuidado Personal,7.0
+2025-11-17,Cuidado Personal,8.0
+2025-11-18,Cuidado Personal,7.0
+2025-11-19,Cuidado Personal,7.0
+2025-11-20,Cuidado Personal,8.0
+2025-11-21,Cuidado Personal,8.0
+2025-11-22,Cuidado Personal,7.0
+2025-11-23,Cuidado Personal,7.0
+2025-11-24,Cuidado Personal,7.0
+2025-11-25,Cuidado Personal,7.0
+2025-11-26,Cuidado Personal,7.0
+2025-11-27,Cuidado Personal,7.0
+2025-11-28,Cuidado Personal,9.0
+2025-11-29,Cuidado Personal,8.0
+2025-11-30,,8.0
+2025-12-01,Cuidado Personal,
+2025-12-02,Cuidado Personal,10.0
+2025-12-03,Cuidado Personal,9.0
+2025-12-04,Cuidado Personal,10.0
+2025-12-05,Cuidado Personal,
+2025-12-06,Cuidado Personal,10.0
+2025-12-07,Cuidado Personal,10.0
+2025-12-08,Cuidado Personal,9.0
+2025-12-09,Cuidado Personal,9.0
+2025-12-10,Cuidado Personal,10.0
+2025-12-11,Cuidado Personal,10.0
+2025-12-12,Cuidado Personal,8.0
+2025-12-13,Cuidado Personal,10.0
+2025-12-14,Cuidado Personal,11.0
+2025-12-15,Cuidado Personal,12.0
+2025-12-16,Cuidado Personal,9.0
+2025-12-17,Cuidado Personal,9.0
+2025-12-18,,9.0
+2025-12-19,Cuidado Personal,10.0
+2025-12-20,Cuidado Personal,10.0
+2025-12-21,Cuidado Personal,9.0
+2025-12-22,Cuidado Personal,10.0
+2025-12-23,Cuidado Personal,8.0
+2025-12-24,Cuidado Personal,10.0
+2025-12-25,Cuidado Personal,9.0
+2025-12-26,Cuidado Personal,10.0
+2025-12-27,Cuidado Personal,9.0
+2025-12-28,Cuidado Personal,9.0
+2025-12-29,Cuidado Personal,10.0
+2025-12-30,Cuidado Personal,10.0
+2025-12-31,Cuidado Personal,50.0
+2023-02-05,Limpieza,11.0
+2025-12-13,Limpieza,10.0
+2024-02-14,Bebidas,13.0
+2025-08-19,Bebidas,12.0
+2022-05-22,Limpieza,11.0
+2025-12-20,Bebidas,15.0
+2022-01-28,Cuidado Personal,8.0
+2025-01-17,Cuidado Personal,8.0
+2022-06-19,Cuidado Personal,8.0
+2024-05-25,Limpieza,10.0
+2023-01-23,Abarrotes,
+2024-03-13,Limpieza,11.0
+2024-08-05,Abarrotes,13.0
+2023-02-25,Cuidado Personal,10.0
+2022-12-18,Abarrotes,21.0
+2022-02-27,,22.0
+2025-01-10,Bebidas,13.0
+2023-07-09,Limpieza,8.0
+2025-05-30,Cuidado Personal,10.0
+2024-08-05,Bebidas,10.0
+2022-10-01,Bebidas,10.0
+2025-07-18,Limpieza,12.0
+2025-03-23,Bebidas,
+2025-03-17,Cuidado Personal,9.0
+2022-11-18,Limpieza,9.0
+2022-03-08,Bebidas,13.0
+2023-06-28,Abarrotes,19.0
+2025-12-15,Abarrotes,22.0
+2023-03-15,Cuidado Personal,8.0
+2023-09-02,Bebidas,11.0
+2022-08-22,Bebidas,10.0
+2024-05-21,Limpieza,12.0
+2024-01-12,Bebidas,12.0
+2025-11-29,Cuidado Personal,8.0
+2022-05-06,Abarrotes,19.0
+2023-07-02,Bebidas,13.0
+2023-02-27,Bebidas,14.0
+2024-01-14,Bebidas,
+2024-02-17,Limpieza,10.0
+2025-11-28,Cuidado Personal,9.0
+2022-11-01,Bebidas,10.0
+2024-06-28,Limpieza,13.0
+2022-05-02,Abarrotes,19.0
+2022-07-06,Cuidado Personal,8.0
+2023-09-05,Bebidas,11.0
+2022-07-12,Bebidas,55.0
+2025-08-16,Abarrotes,15.0
+2025-11-09,Bebidas,13.0
+2022-02-13,Bebidas,13.0
+2025-03-06,Cuidado Personal,8.0
+2025-06-14,Limpieza,10.0
+2024-12-03,Bebidas,16.0
+2025-08-19,Limpieza,9.0
+2025-03-12,Abarrotes,
+2023-12-09,Bebidas,65.0
+2025-05-22,Abarrotes,22.0
+2023-05-09,Limpieza,11.0
+2022-06-21,Cuidado Personal,9.0
+2023-01-17,Bebidas,13.0
+2023-12-25,Bebidas,12.0
+2022-12-21,Abarrotes,21.0
+2024-07-07,Bebidas,13.0
+2025-08-18,Cuidado Personal,8.0
+2025-12-08,Cuidado Personal,9.0
+2022-10-30,Limpieza,8.0
+2025-03-05,Cuidado Personal,
+2025-01-31,Bebidas,14.0
+2025-09-15,Cuidado Personal,8.0
+2025-04-04,Limpieza,13.0
+2024-01-14,Abarrotes,15.0
+2022-07-16,Bebidas,10.0
+2022-08-18,Limpieza,8.0
+2023-05-10,Cuidado Personal,9.0
+2025-06-07,Limpieza,11.0
+2024-01-21,Cuidado Personal,7.0
+2023-03-18,Abarrotes,20.0
+2024-04-12,Bebidas,14.0
+2024-07-29,Limpieza,9.0
+2023-07-20,Bebidas,13.0
+2022-02-06,Limpieza,
+2025-04-02,Cuidado Personal,10.0
+2022-03-08,Cuidado Personal,8.0
+2025-10-03,Bebidas,60.0
+2022-12-10,,20.0
+2024-05-28,Bebidas,15.0
+2022-04-02,Limpieza,11.0
+2025-11-03,Limpieza,9.0
+2025-02-24,Bebidas,80.0
+2024-03-08,Bebidas,15.0
+2023-07-19,Bebidas,11.0
+2022-01-19,Cuidado Personal,7.0
+2022-03-11,Cuidado Personal,7.0
+2024-11-14,,11.0
+2022-02-08,Abarrotes,18.0
+2024-08-04,Bebidas,
+2024-03-17,Bebidas,14.0
+2024-12-25,Abarrotes,21.0
+2022-10-10,Limpieza,8.0
+2023-05-19,Bebidas,
+2025-11-20,Abarrotes,17.0
+2024-04-13,Limpieza,55.0
+2024-02-01,Abarrotes,21.0
+2024-03-16,Bebidas,15.0
+2025-08-22,Abarrotes,19.0
+2025-10-10,Cuidado Personal,7.0
+2022-03-01,Bebidas,
+2022-11-07,Limpieza,8.0
+2022-01-22,Bebidas,11.0
+2024-06-11,,19.0
+2024-07-11,Limpieza,10.0
+2025-09-17,Limpieza,9.0
+2023-04-23,Limpieza,11.0
+2022-02-02,Abarrotes,18.0
+2024-12-21,Limpieza,60.0
+2022-04-28,Cuidado Personal,8.0
+2022-06-01,Cuidado Personal,8.0
+2023-06-16,Cuidado Personal,9.0
+2025-10-25,Abarrotes,17.0
+2024-02-28,Limpieza,12.0
+2024-11-11,Cuidado Personal,
+2023-12-21,Abarrotes,19.0
+2024-08-18,Cuidado Personal,6.0
+2025-02-07,Bebidas,14.0
+2024-01-10,Cuidado Personal,8.0
+2022-05-11,Bebidas,12.0
+2022-05-08,,8.0
+2023-10-08,Cuidado Personal,35.0
+2024-04-13,Abarrotes,21.0
+2022-05-26,Cuidado Personal,8.0
+2024-03-31,Abarrotes,19.0
+2023-05-31,Abarrotes,20.0
+2025-01-15,Abarrotes,21.0
+2023-05-08,Bebidas,13.0
+2025-12-18,Bebidas,14.0
+2024-04-21,Cuidado Personal,10.0
+2022-03-25,Abarrotes,18.0
+2024-06-13,Abarrotes,20.0
+2023-07-26,Bebidas,13.0
+2024-09-15,Cuidado Personal,7.0
+2025-05-04,Limpieza,16.0
+2025-08-22,Limpieza,9.0
+2022-09-24,Limpieza,8.0
+2022-11-18,Cuidado Personal,7.0
+2022-11-01,Limpieza,8.0
+2022-05-23,Bebidas,12.0
+2024-10-02,Cuidado Personal,6.0
+2023-12-24,Cuidado Personal,8.0
+2024-12-05,Bebidas,
+2023-09-28,Bebidas,12.0
+2023-04-01,,11.0
+2022-08-09,Abarrotes,15.0
+2024-10-25,Abarrotes,16.0
+2022-09-21,Cuidado Personal,7.0
+2025-05-09,Limpieza,12.0
+2025-08-01,Cuidado Personal,7.0
+2023-03-30,Limpieza,10.0
+2025-08-12,Abarrotes,19.0
+2024-09-25,Bebidas,10.0
+2022-09-10,Abarrotes,17.0
+2022-06-27,Cuidado Personal,8.0
+2024-08-23,Cuidado Personal,8.0
+2023-06-22,Cuidado Personal,8.0
+2022-03-29,Limpieza,11.0
+2025-05-15,Cuidado Personal,10.0
+2024-10-13,Abarrotes,16.0
+2024-11-01,Cuidado Personal,7.0
+2025-08-14,Limpieza,9.0
+2025-03-21,Limpieza,13.0
+2023-06-06,Limpieza,10.0
+2023-10-25,Limpieza,9.0
+2025-11-19,Cuidado Personal,7.0
+2022-12-16,Abarrotes,22.0
+2025-04-18,Abarrotes,22.0
+2024-09-18,Bebidas,12.0
+2025-06-26,Abarrotes,20.0
+2023-12-03,Limpieza,12.0
+2024-02-11,Cuidado Personal,9.0
+2022-06-13,Limpieza,11.0
+2024-03-18,Abarrotes,90.0
+2022-03-20,Bebidas,15.0
+2022-12-10,Bebidas,14.0
+2023-03-11,Cuidado Personal,8.0
+2025-05-19,Bebidas,16.0
+2023-07-07,Cuidado Personal,7.0
+2023-04-10,Bebidas,13.0
+2025-12-28,Limpieza,11.0
+2022-07-18,Abarrotes,85.0
+2023-03-29,Bebidas,11.0
+2023-10-17,Abarrotes,16.0
+2024-03-09,Abarrotes,22.0
+2022-08-15,Limpieza,10.0
+2024-06-04,Cuidado Personal,9.0
+2023-01-26,Abarrotes,14.0
+2024-09-18,Limpieza,8.0
+2025-08-20,,12.0
+2025-11-24,Abarrotes,19.0
+2025-04-09,Abarrotes,26.0
+2025-01-11,Cuidado Personal,8.0
+2024-10-23,Bebidas,12.0
+2023-01-21,Limpieza,10.0
+2025-11-13,Limpieza,10.0
+2022-07-24,Bebidas,11.0
+2023-08-07,Cuidado Personal,7.0
+2025-02-16,Limpieza,13.0
+2025-09-04,Cuidado Personal,8.0
+2022-02-22,Bebidas,55.0
+2022-09-01,,11.0
+2023-10-31,Abarrotes,14.0
+2024-02-02,Bebidas,65.0
+2024-09-22,,85.0
+2022-09-11,Cuidado Personal,5.0
+2022-10-16,Limpieza,8.0
+2024-02-12,Bebidas,16.0
+2022-07-07,Cuidado Personal,7.0
+2022-01-24,Bebidas,12.0
+2022-02-03,Abarrotes,18.0
+2025-01-24,Limpieza,10.0
+2023-12-14,Bebidas,
+2025-06-05,Cuidado Personal,9.0
+2023-12-31,Limpieza,12.0
+2022-08-05,Cuidado Personal,
+2022-06-17,Abarrotes,19.0
+2024-08-04,Abarrotes,17.0
+2024-11-25,Limpieza,9.0
+2025-01-08,Limpieza,10.0
+2024-10-12,Bebidas,
+2025-07-28,Abarrotes,18.0
+2022-11-30,Cuidado Personal,7.0
+2024-06-09,Bebidas,15.0
+2023-07-11,Bebidas,11.0
+2023-08-28,Cuidado Personal,7.0
+2023-04-09,Cuidado Personal,10.0
+2025-12-26,Limpieza,12.0
+2022-10-19,Cuidado Personal,6.0
+2022-05-26,Abarrotes,18.0
+2025-02-01,Bebidas,16.0
+2024-12-16,,12.0
+2023-09-16,Limpieza,8.0
+2024-10-20,Limpieza,9.0
+2023-07-30,Bebidas,60.0
+2023-04-02,Cuidado Personal,9.0
+2022-04-26,Bebidas,14.0
+2025-08-02,Bebidas,13.0
+2022-11-10,Cuidado Personal,7.0
+2023-01-01,Limpieza,10.0
+2023-03-04,Bebidas,12.0
+2022-03-04,Bebidas,13.0
+2022-03-10,Abarrotes,20.0
+2023-06-09,Limpieza,10.0
+2025-04-25,Abarrotes,24.0
+2024-01-04,Cuidado Personal,8.0
+2025-02-28,Limpieza,50.0
+2022-12-20,Limpieza,10.0
+2025-01-24,Bebidas,12.0
+2024-08-10,Abarrotes,17.0
+2025-07-15,,8.0
+2023-10-09,Abarrotes,16.0
+2025-12-01,Cuidado Personal,
+2023-11-28,Cuidado Personal,7.0
+2024-08-02,Abarrotes,17.0
+2024-12-19,Limpieza,12.0
+2024-05-26,Cuidado Personal,9.0
+2023-06-12,Abarrotes,19.0
+2024-05-31,Limpieza,12.0
+2023-05-04,Cuidado Personal,9.0
+2025-09-21,Cuidado Personal,8.0
+2025-07-20,Cuidado Personal,9.0
+2023-04-09,Abarrotes,17.0
+2022-02-09,Bebidas,
+2024-06-13,,8.0
+2023-09-18,Bebidas,11.0
+2025-05-02,,13.0
+2024-08-14,Cuidado Personal,40.0
+2024-08-09,Bebidas,10.0
+2023-01-19,Abarrotes,
+2022-10-26,Bebidas,10.0
+2025-11-30,,8.0
+2025-02-09,Abarrotes,24.0
+2022-11-22,Bebidas,12.0
+2025-03-15,Cuidado Personal,10.0
+2022-07-26,Cuidado Personal,7.0
+2024-04-25,Abarrotes,22.0
+2023-03-23,Bebidas,14.0
+2023-07-06,Cuidado Personal,7.0
+2025-10-29,Cuidado Personal,7.0
+2023-11-04,,11.0
+2023-11-30,Abarrotes,
+2024-02-16,Abarrotes,19.0
+2023-04-28,Bebidas,12.0
+2023-12-10,Bebidas,14.0
+2025-09-18,Cuidado Personal,8.0
+2023-06-28,Bebidas,12.0

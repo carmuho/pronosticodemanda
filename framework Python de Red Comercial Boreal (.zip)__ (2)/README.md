@@ -1,4 +1,4 @@
-# Boreal: arquitectura modular
+# Arquitectura modular
 
 Modulos: `cleaning`, `config`, `data_loader`, `evaluation`, `Featurebuilder`, `modeling`, `pipeline`, `quality`, `reporting`, `visualization`.
 
@@ -24,15 +24,15 @@ Las pruebas cubren los modulos de carga, calidad, limpieza, caracteristicas, mod
 
 ## Pruebas de regresion con historicos
 
-`boreal/backtesting.py` implementa evaluacion de **origen movil expansivo**, con reentrenamiento en cada corte, sin entrenar con el mes objetivo. Usa rezagos historicos reales para pronosticos de **un mes adelante**. Compara Ridge y Random Forest contra `naive_lag1` y produce MAE, RMSE, R2 y WAPE por categoria. `tests/test_historical_regression.py` verifica separacion temporal, baseline, estabilidad de predicciones pasadas ante cambios futuros, limites de degradacion y metricas finitas.
+`src/backtesting.py` implementa evaluacion de **origen movil expansivo**, con reentrenamiento en cada corte, sin entrenar con el mes objetivo. Usa rezagos historicos reales para pronosticos de **un mes adelante**. Compara Ridge y Random Forest contra `naive_lag1` y produce MAE, RMSE, R2 y WAPE por categoria. `tests/test_historical_regression.py` verifica separacion temporal, baseline, estabilidad de predicciones pasadas ante cambios futuros, limites de degradacion y metricas finitas.
 
 Ejemplo de uso:
 
 ```python
-from boreal.data_loader import DataLoader
-from boreal.cleaning import Cleaning
-from boreal.Featurebuilder import FeatureBuilder
-from boreal.backtesting import HistoricalBacktester
+from src.data_loader import DataLoader
+from src.cleaning import Cleaning
+from src.Featurebuilder import FeatureBuilder
+from src.backtesting import HistoricalBacktester
 
 raw = DataLoader().load('data/ventas_demo.csv')
 features = FeatureBuilder().build(Cleaning().run(raw))
@@ -45,13 +45,13 @@ metricas.to_csv('output/backtest_metricas.csv', index=False)
 
 ## Backtesting recursivo para horizontes de 3 y 6 meses
 
-`boreal/recursive_backtesting.py` implementa `RecursiveBacktester` con origen movil y ventana de entrenamiento expansiva. En cada corte, entrena exclusivamente con el pasado y genera 6 pasos recursivos: el siguiente rezago usa la **prediccion previa**, nunca la venta real futura. Calcula MAE, RMSE, R2 y WAPE por categoria, modelo, horizonte y paso. Compara contra `naive_last` (ultima venta observada repetida).
+`src/recursive_backtesting.py` implementa `RecursiveBacktester` con origen movil y ventana de entrenamiento expansiva. En cada corte, entrena exclusivamente con el pasado y genera 6 pasos recursivos: el siguiente rezago usa la **prediccion previa**, nunca la venta real futura. Calcula MAE, RMSE, R2 y WAPE por categoria, modelo, horizonte y paso. Compara contra `naive_last` (ultima venta observada repetida).
 
 ```python
-from boreal.data_loader import DataLoader
-from boreal.cleaning import Cleaning
-from boreal.Featurebuilder import FeatureBuilder
-from boreal.recursive_backtesting import RecursiveBacktester
+from src.data_loader import DataLoader
+from src.cleaning import Cleaning
+from src.Featurebuilder import FeatureBuilder
+from src.recursive_backtesting import RecursiveBacktester
 
 features = FeatureBuilder().build(Cleaning().run(DataLoader().load('data/ventas_demo.csv')))
 predicciones, metricas, por_paso = RecursiveBacktester(
@@ -75,11 +75,11 @@ python -m pytest -q
 
 ## Generador de datos sinteticos
 
-El modulo `boreal/generate_sample_data.py` produce series mensuales reproducibles de cuatro categorias con tendencia, estacionalidad, pico de diciembre y ruido configurable. **Son datos dummy, no ventas reales**. Incluye inyeccion opcional de faltantes, duplicados y valores atipicos para validar el tratamiento de datos.
+El modulo `generate_sample_data.py` produce registros diarios reproducibles para cuatro categorias, con tendencia, estacionalidad, pico de diciembre y ruido configurable. `months` conserva la duracion del periodo y el volumen mensual base se distribuye entre sus dias; el pipeline agrega las ventas por mes para el pronostico. **Son datos dummy, no ventas reales**. Incluye inyeccion opcional de faltantes, duplicados, valores atipicos, categorias invalidas (nulas o vacias) y fechas invalidas (nulas o no parseables). Activar estas ultimas con `--invalid-date-rate` (por defecto, 0%).
 
 ```bash
-python -m boreal.generate_sample_data --output data/ventas_demo.csv --months 48 --seed 42
-python -m boreal.generate_sample_data --output data/ventas_calidad.csv --months 48 --missing-rate 0.03 --duplicate-rate 0.02 --outlier-rate 0.01
+python generate_sample_data.py --output data/ventas_demo.csv --months 48 --seed 42
+python generate_sample_data.py --output data/ventas_calidad.csv --months 48 --missing-rate 0.03 --duplicate-rate 0.02 --outlier-rate 0.01 --invalid-category-rate 0.05 --invalid-date-rate 0.05
 python main.py --input data/ventas_demo.csv
 python -m pytest -q
 ```

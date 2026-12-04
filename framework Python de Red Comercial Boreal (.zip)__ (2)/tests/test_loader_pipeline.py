@@ -1,8 +1,8 @@
 import pandas as pd
 import pytest
-from boreal.data_loader import DataLoader
-from boreal.pipeline import Pipeline
-from boreal.config import Config
+from src.data_loader import DataLoader
+from src.pipeline import Pipeline
+from src.config import Config
 
 def test_csv_loader(tmp_path):
     file=tmp_path/'ventas.csv'

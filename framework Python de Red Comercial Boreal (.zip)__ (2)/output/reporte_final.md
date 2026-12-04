@@ -1,19 +1,19 @@
 # Reporte final de pronostico por categoria
 
 ## Calidad de datos
-{'filas': 211, 'duplicados': 19, 'faltantes': {'fecha': 0, 'categoria': 0, 'unidades': 105}, 'fechas_invalidas': 0, 'categorias_invalidas': 0, 'unidades_no_numericas_o_faltantes': 105, 'unidades_negativas': 0, 'unidades_infinitas': 0}
+{'filas': 6136, 'duplicados': 292, 'faltantes': {'fecha': 0, 'categoria': 307, 'unidades': 310}, 'fechas_invalidas': 0, 'categorias_invalidas': 307, 'unidades_no_numericas_o_faltantes': 310, 'unidades_negativas': 0, 'unidades_infinitas': 0}
 
 ## Comparacion de modelos
-| categoria        | modelo        |    MAE |   RMSE |         R2 |   WAPE |
-|:-----------------|:--------------|-------:|-------:|-----------:|-------:|
-| Abarrotes        | ridge         | 524.45 | 665.06 |       0.16 |  56.26 |
-| Abarrotes        | random_forest | 889.44 | 898.07 |      -0.53 |  95.42 |
-| Bebidas          | ridge         | 396.55 | 400.89 | -128571    |  92.54 |
-| Bebidas          | random_forest | 596.09 | 615.38 | -302956    | 139.11 |
-| Cuidado Personal | ridge         | 253.83 | 311.05 |     -97.89 | 102.59 |
-| Cuidado Personal | random_forest | 284.75 | 301.88 |     -92.15 | 115.09 |
-| Limpieza         | ridge         | 352.91 | 616.49 |      -0.04 |  57.78 |
-| Limpieza         | random_forest | 413.19 | 685.43 |      -0.28 |  67.64 |
+| categoria        | modelo        |   MAE |   RMSE |    R2 |   WAPE |
+|:-----------------|:--------------|------:|-------:|------:|-------:|
+| Abarrotes        | ridge         | 81.58 |  95.2  |  0.21 |  12.84 |
+| Abarrotes        | random_forest | 90.46 | 105.37 |  0.03 |  14.23 |
+| Bebidas          | ridge         | 81.71 | 104.34 |  0.23 |  17.84 |
+| Bebidas          | random_forest | 86.26 | 110.39 |  0.14 |  18.84 |
+| Cuidado Personal | ridge         | 63.04 |  75.73 | -0.2  |  20.89 |
+| Cuidado Personal | random_forest | 51.75 |  63.1  |  0.17 |  17.15 |
+| Limpieza         | ridge         | 28.18 |  37.45 | -0.14 |   8.29 |
+| Limpieza         | random_forest | 30.44 |  40.09 | -0.31 |   8.95 |
 
 ## Interpretacion
 MAE mide el error promedio en unidades; RMSE penaliza errores grandes; R2 mide ajuste respecto a la media y WAPE el error porcentual agregado.

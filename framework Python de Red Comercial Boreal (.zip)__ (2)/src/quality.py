@@ -49,3 +49,4 @@ class Quality:
 
         logger.info("Data quality check complete for %d rows", len(data))
         return report
+    

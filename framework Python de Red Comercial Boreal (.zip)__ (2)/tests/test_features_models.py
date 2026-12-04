@@ -1,10 +1,10 @@
 import numpy as np
 import pandas as pd
 import pytest
-from boreal.Featurebuilder import FeatureBuilder,FEATURES
-from boreal.modeling import Modeling
-from boreal.evaluation import Evaluation
-from boreal.config import Config
+from src.Featurebuilder import FeatureBuilder,FEATURES
+from src.modeling import Modeling
+from src.evaluation import Evaluation
+from src.config import Config
 
 def history(n=30):
     dates=pd.date_range('2022-01-01',periods=n,freq='MS')

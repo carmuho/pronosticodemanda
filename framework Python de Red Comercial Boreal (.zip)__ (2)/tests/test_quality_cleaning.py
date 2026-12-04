@@ -1,7 +1,7 @@
 import pandas as pd
 import pytest
-from boreal.quality import Quality
-from boreal.cleaning import Cleaning
+from src.quality import Quality
+from src.cleaning import Cleaning
 
 def sample():
     return pd.DataFrame({'fecha':['2024-01-01','2024-01-01','2024-02-01','mala','2024-03-01'],

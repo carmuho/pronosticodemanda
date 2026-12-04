@@ -2,7 +2,7 @@ import logging
 
 import pytest
 
-from boreal.data_loader import DataLoader
+from src.data_loader import DataLoader
 
 
 def test_loader_logs_errors_and_preserves_exception(caplog, tmp_path):

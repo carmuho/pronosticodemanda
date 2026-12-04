@@ -1,3 +1,4 @@
+import json, joblib
 import logging
 from pathlib import Path
 
@@ -63,3 +64,28 @@ class Reporting:
         report_path.write_text("\n".join(report_lines), encoding="utf-8")
 
         logger.info("Forecast reports saved to %s", output_dir)
+
+    def json(self, name, data):
+        try:
+            output_path = self.root / "reports" / name
+            with output_path.open("w", encoding="utf-8") as output_file:
+                json.dump(
+                    data,
+                    output_file,
+                    ensure_ascii=False,
+                    indent=2,
+                    default=str,
+                )
+            logger.info("Reporte JSON guardado: %s", output_path)
+        except (OSError, TypeError, ValueError) as exc:
+            logger.exception("Error al guardar el reporte JSON: %s", name)
+            """raise ReportingError(str(exc)) from exc"""
+
+    def save_model(self, name, model):
+        try:
+            output_path = self.root / "models" / f"{name}.joblib"
+            joblib.dump(model, output_path)
+            logger.info("Modelo guardado: %s", output_path)
+        except (OSError, TypeError, ValueError) as exc:
+            logger.exception("Error al guardar el modelo: %s", name)
+            """raise ReportingError(str(exc)) from exc   """

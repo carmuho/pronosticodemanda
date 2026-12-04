@@ -28,9 +28,11 @@ class SampleDataConfig:
     noise: float = 0.08
     trend: float = 0.004
     seasonal_amplitude: float = 0.15
-    missing_rate: float = 0.5
-    duplicate_rate: float = 0.10
-    outlier_rate: float = 0.20
+    missing_rate: float = 0.05
+    duplicate_rate: float = 0.05
+    outlier_rate: float = 0.05
+    invalid_category_rate: float = 0.05
+    invalid_date_rate: float = 0.0
 
     def __post_init__(self):
         if type(self.months) is not int or self.months < 27:
@@ -47,7 +49,13 @@ class SampleDataConfig:
         if not np.isfinite(self.trend) or self.trend < -0.01 or self.trend > 0.1:
             raise ValueError("trend debe estar entre -0.01 y 0.1")
 
-        for name in ("missing_rate", "duplicate_rate", "outlier_rate"):
+        for name in (
+            "missing_rate",
+            "duplicate_rate",
+            "outlier_rate",
+            "invalid_category_rate",
+            "invalid_date_rate",
+        ):
             value = getattr(self, name)
             if not np.isfinite(value) or not 0 <= value < 1:
                 raise ValueError(
@@ -63,42 +71,52 @@ class SampleDataConfig:
 
 
 def generate_sample_data(config: SampleDataConfig | None = None) -> pd.DataFrame:
-    """Genera una fila por categoria/mes, con tendencia, estacionalidad y ruido.
+    """Genera registros diarios para cada categoria durante los meses configurados.
 
     Faltantes y outliers son anomalías opcionales para probar limpieza.
     Duplicados se agregan después, para probar deduplicación.
     """
     settings = config or SampleDataConfig()
     rng = np.random.default_rng(settings.seed)
-    months = pd.date_range(settings.start, periods=settings.months, freq="MS")
+    month_starts = pd.date_range(
+        settings.start,
+        periods=settings.months,
+        freq="MS",
+    )
     rows = []
     for category, baseline in CATEGORY_BASE.items():
-        for month_index, month in enumerate(months):
+        for month_index, month_start in enumerate(month_starts):
             seasonal_factor = 1 + settings.seasonal_amplitude * np.sin(
-                2 * np.pi * (month.month - 1) / 12
+                2 * np.pi * (month_start.month - 1) / 12
             )
-            holiday_factor = 1.25 if month.month == 12 else 1.0
+            holiday_factor = 1.25 if month_start.month == 12 else 1.0
             trend_factor = 1 + settings.trend * month_index
-            noise_factor = rng.lognormal(0, settings.noise)
-            units = max(
-                0,
-                int(
-                    round(
-                        baseline
-                        * seasonal_factor
-                        * holiday_factor
-                        * trend_factor
-                        * noise_factor
-                    )
-                ),
+            monthly_volume = (
+                baseline
+                * seasonal_factor
+                * holiday_factor
+                * trend_factor
             )
-            rows.append(
-                {
-                    "fecha": month.strftime("%Y-%m-%d"),
-                    "categoria": category,
-                    "unidades": units,
-                }
+
+            # Repartir el nivel mensual entre los días conserva una escala
+            # comparable al volver a agregar los registros por mes.
+            days_in_month = month_start.days_in_month
+            daily_baseline = monthly_volume / days_in_month
+            days = pd.date_range(
+                month_start,
+                periods=days_in_month,
+                freq="D",
             )
+            for day in days:
+                daily_noise = rng.lognormal(0, settings.noise)
+                units = max(0, int(round(daily_baseline * daily_noise)))
+                rows.append(
+                    {
+                        "fecha": day.strftime("%Y-%m-%d"),
+                        "categoria": category,
+                        "unidades": units,
+                    }
+                )
 
     data = pd.DataFrame(rows)
     row_count = len(data)
@@ -116,6 +134,24 @@ def generate_sample_data(config: SampleDataConfig | None = None) -> pd.DataFrame
         )
         data["unidades"] = data["unidades"].astype(float)
         data.loc[indices, "unidades"] = np.nan
+    if settings.invalid_category_rate:
+        invalid_count = int(row_count * settings.invalid_category_rate)
+        indices = rng.choice(row_count, size=invalid_count, replace=False)
+
+        # Alternar nulos y cadenas vacías para cubrir ambos casos inválidos.
+        invalid_categories = np.full(invalid_count, None, dtype=object)
+        invalid_categories[1::2] = ""
+        rng.shuffle(invalid_categories)
+        data.loc[indices, "categoria"] = invalid_categories
+    if settings.invalid_date_rate:
+        invalid_count = int(row_count * settings.invalid_date_rate)
+        indices = rng.choice(row_count, size=invalid_count, replace=False)
+
+        # Combinar fechas nulas con texto no interpretable como fecha.
+        invalid_dates = np.full(invalid_count, None, dtype=object)
+        invalid_dates[1::2] = "fecha-invalida"
+        rng.shuffle(invalid_dates)
+        data.loc[indices, "fecha"] = invalid_dates
     if settings.duplicate_rate:
         indices = rng.choice(
             row_count, size=int(row_count * settings.duplicate_rate), replace=False
@@ -160,6 +196,8 @@ def main(argv=None):
     parser.add_argument("--missing-rate", type=float, default=0.0)
     parser.add_argument("--duplicate-rate", type=float, default=0.0)
     parser.add_argument("--outlier-rate", type=float, default=0.0)
+    parser.add_argument("--invalid-category-rate", type=float, default=0.0)
+    parser.add_argument("--invalid-date-rate", type=float, default=0.0)
     args = parser.parse_args(argv)
     config = SampleDataConfig(
         start=args.start,
@@ -169,6 +207,8 @@ def main(argv=None):
         missing_rate=args.missing_rate,
         duplicate_rate=args.duplicate_rate,
         outlier_rate=args.outlier_rate,
+        invalid_category_rate=args.invalid_category_rate,
+        invalid_date_rate=args.invalid_date_rate,
     )
     path = save_sample_data(args.output, config)
     print(f"Datos sinteticos guardados en {path}")
